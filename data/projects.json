@@ -1,0 +1,42 @@
+[
+  {
+    "id": "geoclimate",
+    "title": "GeoSpatial Climate Impact Modeling and Real-Time Hazard Simulation Tool (GeoClimate)",
+    "category": "Climate & Hazards",
+    "date": "December 2025",
+    "summary": "Interactive land-climate risk simulation platform featuring dynamic flood and urban heat modelling using geospatial and climate datasets. Achieved 3rd place internationally at the VCSP Hackathon 2025 ($500 award).",
+    "detailPage": "previous-work/geoclimate.html",
+    "github": "https://github.com/rabsss/FIG-VCSP",
+    "status": "Confirmed (CV); awaiting screenshots and detailed methodology"
+  },
+  {
+    "id": "flood-landslide-unet",
+    "title": "Flood and Landslide Hazard Mapping Using UAV Imagery, Multi-Source Satellite Data, and Advanced Deep Learning Techniques",
+    "category": "GeoAI & Hazard Modelling",
+    "date": "August 2025",
+    "summary": "Applied advanced deep-learning models (U-Net) to UAV imagery and multi-source satellite data for flood and landslide hazard mapping, achieving 85% accuracy.",
+    "detailPage": "previous-work/flood-landslide-unet.html",
+    "github": "",
+    "status": "Confirmed (CV); awaiting study area, validation metrics, and visuals"
+  },
+  {
+    "id": "rusle-kavre",
+    "title": "Soil Erosion Estimation Using RUSLE Model: A Case Study of the Kavrepalanchowk District",
+    "category": "Geospatial Projects",
+    "date": "December 2022",
+    "summary": "Applied the Revised Universal Soil Loss Equation (RUSLE) model to conduct quantitative soil-erosion estimation supporting sustainable land management.",
+    "detailPage": "previous-work/rusle-kavrepalanchowk.html",
+    "github": "",
+    "status": "Confirmed (CV); awaiting maps and report"
+  },
+  {
+    "id": "mcda-palpa",
+    "title": "Suitability Analysis for a Suitable Dumpsite in Palpa District Using MCDA Analysis in GIS",
+    "category": "Geospatial Projects",
+    "date": "May 2022",
+    "summary": "Implemented Analytic Hierarchy Process (AHP) and Multi-Criteria Decision Analysis (MCDA) in GIS to identify a suitable dumpsite using environmental and social factors.",
+    "detailPage": "previous-work/dumpsite-mcda-palpa.html",
+    "github": "",
+    "status": "Confirmed (CV); awaiting maps, criteria weights, and report"
+  }
+]

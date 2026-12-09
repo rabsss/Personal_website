@@ -1,0 +1,56 @@
+[
+  {
+    "id": "ainha-2025",
+    "title": "2025 Advanced Institute on Natural Hazards",
+    "category": "Short Intensive Programmes",
+    "location": "Bohol, Philippines",
+    "date": "July 2025",
+    "role": "Funded Participant",
+    "description": "Attended focusing on GIS and Remote Sensing applications for hazard assessment and mitigation."
+  },
+  {
+    "id": "sotm-asia-2024",
+    "title": "State of the Map Asia 2024",
+    "category": "Conferences & Presentations",
+    "location": "Cox's Bazar, Bangladesh",
+    "date": "December 2024",
+    "role": "Grant-Funded Participant & Presenter",
+    "presentation": "OSM: Women Mapping POIs - Emergency Care Mapping"
+  },
+  {
+    "id": "fig-rc-2024",
+    "title": "FIG Regional Conference 2024",
+    "category": "Conferences & Presentations",
+    "location": "Kathmandu, Nepal",
+    "date": "November 2024",
+    "role": "Scholarship-Funded Participant & Presenter",
+    "presentation": "Monitoring Coral Reefs and Correlating it with SST and Chlorophyll-A"
+  },
+  {
+    "id": "sotm-2024",
+    "title": "State of the Map 2024",
+    "category": "Conferences & Presentations",
+    "location": "Nairobi, Kenya",
+    "date": "September 2024",
+    "role": "Grant Awardee & Presenter",
+    "presentation": "Usability of OSM in Nepal (OSM Spectrum)"
+  },
+  {
+    "id": "igss-2024",
+    "title": "2024 International GeoInformatics Summer School (IGSS)",
+    "category": "Short Intensive Programmes",
+    "location": "Wuhan, China",
+    "date": "June 2024",
+    "role": "Scholarship-Awarded Participant & Presenter",
+    "presentation": "Sustainable approaches to the impact of urban expansion on forest cover using LULC, NDVI, and NDBI"
+  },
+  {
+    "id": "cligeos-2024",
+    "title": "CLImbing for CLImate GEOspatial School (CLIGEOS-2024)",
+    "category": "Short Intensive Programmes",
+    "location": "Lumle, Nepal",
+    "date": "April 2024",
+    "role": "Participant",
+    "organisers": "ISPRS, LJ University, Università degli Studi di Udine, and CSSGS"
+  }
+]

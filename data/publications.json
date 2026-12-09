@@ -1,0 +1,32 @@
+[
+  {
+    "id": "coral-reefs",
+    "title": "Assessing Coral Reef Changes through Supervised Classification and correlating it with SST and Chlorophyll-A: A Remote Sensing Approach.",
+    "date": "May 2024",
+    "venue": "Remote Sensing Applications: Society and Environment (Elsevier, Q1)",
+    "summary": "Applied supervised classification (SVM, Random Forest, CART) on Landsat 8 and Sentinel-2 imagery to map coral reefs and used ARIMA for Sea Surface Temperature (SST) trend prediction; found a weak negative correlation with SST and weak positive correlation with Chlorophyll-A.",
+    "localPdf": "project/final_project.pdf",
+    "url": "https://doi.org/10.1016/j.rsase.2026.101976",
+    "urlNote": "DOI provided in chat; confirm final publication date/DOI alignment"
+  },
+  {
+    "id": "mekong-turbidity",
+    "title": "Monitoring Water Turbidity in the Chiang Rai Reach of the Mekong River Using Sentinel-2 NDTI.",
+    "date": "December 2025",
+    "venue": "RMUTL Engineering Journal, Vol. 10 No. 2 (2025)",
+    "summary": "Conducted the first satellite-based turbidity assessment of the upper Mekong River using Sentinel-2 NDTI, integrating multi-temporal data to establish a 2019–2024 baseline for basin-scale water-quality monitoring.",
+    "localPdf": "",
+    "url": "",
+    "urlNote": "Paper link awaiting owner verification"
+  },
+  {
+    "id": "kathmandu-lulc",
+    "title": "Assessing the Impact of Urban Expansion on Forest Cover Using LULC Maps, NDVI, and NDBI: A Case Study of Kathmandu District.",
+    "date": "November 2023 (Published May/June 2024)",
+    "venue": "Journal on Geoinformatics, Survey Department, Number 23 (ISSN 2717-5022)",
+    "summary": "Conducted a comprehensive analysis of urban expansion (2013–2021), identifying rapid growth in built-up areas and significant forest loss.",
+    "localPdf": "project/lulc.pdf",
+    "url": "https://www.nepjol.info/index.php/NJG/article/view/66045",
+    "urlNote": "Verified NepJOL URL supplied by owner"
+  }
+]
