@@ -1,32 +1,35 @@
 [
   {
+    "id": "meghna-estuary-water-quality",
+    "title": "Monsoon-Driven Variability and Long-Term Monitoring of Estuarine Water Quality in the Meghna Estuary, Coastal Bangladesh, Using Geospatial Techniques",
+    "authors": "Khan Mohammad Ibtehal, Md Ashikur Rahman, Sheikh Fahim Faysal Sowrav, Mohammad Azharul Islam, Rabina Poudyal",
+    "venue": "Bangladesh Maritime Journal, Vol. 10, Issue 01",
+    "summary": "Remote sensing and GIS-based seasonal and long-term estuarine water quality assessment (1990–2023).",
+    "url": "https://doi.org/10.70279/bmj-v1-1099",
+    "articlePage": "https://bmj.bmu.edu.bd/article-single.php?Articleid=144"
+  },
+  {
     "id": "coral-reefs",
-    "title": "Assessing Coral Reef Changes through Supervised Classification and correlating it with SST and Chlorophyll-A: A Remote Sensing Approach.",
-    "date": "May 2024",
+    "title": "Assessing Coral Reef Changes through Supervised Classification and Correlating It with SST and Chlorophyll-A",
+    "authors": "A. K. Bhomi, Y. R. Kawar, P. Prajuli, R. Poudyal, P. K. Upadhyay",
     "venue": "Remote Sensing Applications: Society and Environment (Elsevier, Q1)",
-    "summary": "Applied supervised classification (SVM, Random Forest, CART) on Landsat 8 and Sentinel-2 imagery to map coral reefs and used ARIMA for Sea Surface Temperature (SST) trend prediction; found a weak negative correlation with SST and weak positive correlation with Chlorophyll-A.",
-    "localPdf": "project/final_project.pdf",
-    "url": "https://doi.org/10.1016/j.rsase.2026.101976",
-    "urlNote": "DOI provided in chat; confirm final publication date/DOI alignment"
+    "summary": "Supervised ML coral reef mapping correlated with ARIMA Sea Surface Temperature and Chlorophyll-A trends.",
+    "url": "https://doi.org/10.1016/j.rsase.2026.101976"
   },
   {
     "id": "mekong-turbidity",
-    "title": "Monitoring Water Turbidity in the Chiang Rai Reach of the Mekong River Using Sentinel-2 NDTI.",
-    "date": "December 2025",
+    "title": "Monitoring Water Turbidity in the Chiang Rai Reach of the Mekong River Using Sentinel-2 NDTI",
+    "authors": "J. Nontapon, P. Kummuang, N. Srihanu, A. K. Bhomi, R. Shrestha, R. Poudyal et al.",
     "venue": "RMUTL Engineering Journal, Vol. 10 No. 2 (2025)",
-    "summary": "Conducted the first satellite-based turbidity assessment of the upper Mekong River using Sentinel-2 NDTI, integrating multi-temporal data to establish a 2019–2024 baseline for basin-scale water-quality monitoring.",
-    "localPdf": "",
-    "url": "",
-    "urlNote": "Paper link awaiting owner verification"
+    "summary": "Multi-temporal Sentinel-2 NDTI turbidity monitoring in the upper Mekong River (2019–2024).",
+    "url": "https://scholar.google.com/citations?user=l0q3UoMAAAAJ&hl=en"
   },
   {
     "id": "kathmandu-lulc",
-    "title": "Assessing the Impact of Urban Expansion on Forest Cover Using LULC Maps, NDVI, and NDBI: A Case Study of Kathmandu District.",
-    "date": "November 2023 (Published May/June 2024)",
-    "venue": "Journal on Geoinformatics, Survey Department, Number 23 (ISSN 2717-5022)",
-    "summary": "Conducted a comprehensive analysis of urban expansion (2013–2021), identifying rapid growth in built-up areas and significant forest loss.",
-    "localPdf": "project/lulc.pdf",
-    "url": "https://www.nepjol.info/index.php/NJG/article/view/66045",
-    "urlNote": "Verified NepJOL URL supplied by owner"
+    "title": "Assessing the Impact of Urban Expansion on Forest Cover Using LULC Maps, NDVI, and NDBI",
+    "authors": "A. K. Bhomi, R. Poudyal, S. K. Tolange, S. Chaudhary",
+    "venue": "Journal on Geoinformatics, Survey Department, Number 23",
+    "summary": "Landsat 8 LULC, NDVI, and NDBI assessment of built-up expansion and forest loss in Kathmandu District.",
+    "url": "https://www.nepjol.info/index.php/NJG/article/view/66045"
   }
 ]

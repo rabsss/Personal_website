@@ -1,21 +1,14 @@
 [
   {
-    "id": "ainha-2025",
-    "title": "2025 Advanced Institute on Natural Hazards",
-    "category": "Short Intensive Programmes",
-    "location": "Bohol, Philippines",
-    "date": "July 2025",
-    "role": "Funded Participant",
-    "description": "Attended focusing on GIS and Remote Sensing applications for hazard assessment and mitigation."
-  },
-  {
     "id": "sotm-asia-2024",
     "title": "State of the Map Asia 2024",
     "category": "Conferences & Presentations",
     "location": "Cox's Bazar, Bangladesh",
     "date": "December 2024",
-    "role": "Grant-Funded Participant & Presenter",
-    "presentation": "OSM: Women Mapping POIs - Emergency Care Mapping"
+    "role": "Speaker (Grant-Funded Participant)",
+    "presentation": "Improving OpenStreetMap accessibility to essential services for women in marginalised communities",
+    "diaryTitle": "Charting New Paths: Insights from SotM Asia 2024",
+    "diaryUrl": "https://www.openstreetmap.org/user/Rabina%20Poudyal/diary/405811"
   },
   {
     "id": "fig-rc-2024",
@@ -32,25 +25,58 @@
     "category": "Conferences & Presentations",
     "location": "Nairobi, Kenya",
     "date": "September 2024",
-    "role": "Grant Awardee & Presenter",
-    "presentation": "Usability of OSM in Nepal (OSM Spectrum)"
+    "role": "Co-Presenter (OpenStreetMap Foundation Travel Grant)",
+    "coPresenter": "Pragya Pant",
+    "presentation": "OSM: Spectrum",
+    "diaryTitle": "A Memorable Journey at SotM 2024: My First Global OpenStreetMap Conference",
+    "diaryUrl": "https://www.openstreetmap.org/user/Rabina%20Poudyal/diary/405810"
+  },
+  {
+    "id": "ainha-2025",
+    "title": "2025 Advanced Institute on Natural Hazards",
+    "category": "Workshops",
+    "location": "Bohol, Philippines",
+    "date": "July 7–11, 2025",
+    "role": "Funded Participant",
+    "description": "Natural Hazards in Western Pacific Islands (IRDR ICoE-Taipei & Academia Sinica).",
+    "certificate": "assets/certificates/ai-natural-hazards-2025.jpg"
+  },
+  {
+    "id": "fig-ysn-2024",
+    "title": "5th FIG Young Surveyors Network Asia and the Pacific Meeting",
+    "category": "Workshops",
+    "location": "Dhulikhel, Nepal",
+    "date": "November 13, 2024",
+    "role": "Participant",
+    "certificate": "assets/certificates/fig-ysn-2024.jpg"
+  },
+  {
+    "id": "mapillary-osm-2022",
+    "title": "Mapillary and OSM Tracker Training",
+    "category": "Workshops",
+    "location": "Dhulikhel, Nepal",
+    "date": "July 21, 2022",
+    "role": "Participant",
+    "certificate": "assets/certificates/mapillary-osm-2022.jpg"
   },
   {
     "id": "igss-2024",
     "title": "2024 International GeoInformatics Summer School (IGSS)",
-    "category": "Short Intensive Programmes",
+    "category": "Summer Schools",
     "location": "Wuhan, China",
-    "date": "June 2024",
+    "date": "June–July 2024",
     "role": "Scholarship-Awarded Participant & Presenter",
-    "presentation": "Sustainable approaches to the impact of urban expansion on forest cover using LULC, NDVI, and NDBI"
+    "presentation": "Sustainable approaches to the impact of urban expansion on forest cover using LULC, NDVI, and NDBI",
+    "certificate": "assets/certificates/china-summerschool-2024.jpg"
   },
   {
     "id": "cligeos-2024",
     "title": "CLImbing for CLImate GEOspatial School (CLIGEOS-2024)",
-    "category": "Short Intensive Programmes",
-    "location": "Lumle, Nepal",
-    "date": "April 2024",
+    "category": "Summer Schools",
+    "location": "Annapurna-3, Lumle, Nepal",
+    "date": "April 7–11, 2024",
     "role": "Participant",
-    "organisers": "ISPRS, LJ University, Università degli Studi di Udine, and CSSGS"
+    "organisers": "ISPRS Student Consortium, LJ University, Università degli Studi di Udine, and CSSGS",
+    "certificate": "assets/certificates/cligeos-2024.jpg"
   }
 ]

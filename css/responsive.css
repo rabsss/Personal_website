@@ -71,8 +71,18 @@
   }
 
   .intro-grid,
-  .grid-3 {
+  .grid-3,
+  .mobility-track,
+  .skills-categories {
     grid-template-columns: 1fr;
+  }
+
+  .hero-panel {
+    padding: 1.35rem;
+  }
+
+  .skill-tiles-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 
   .portrait-card {
@@ -86,8 +96,19 @@
   }
 
   .grid-2,
+  .edu-grid,
+  .cde-institutions-grid,
+  .form-grid,
   .detail-grid {
     grid-template-columns: 1fr;
+  }
+
+  .skill-tiles-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .map-canvas {
+    height: 310px;
   }
 }
 

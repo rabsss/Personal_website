@@ -4,7 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Research &amp; Publications | Rabina Poudyal</title>
-  <meta name="description" content="Research interests and published remote sensing and GIS articles by Rabina Poudyal.">
+  <meta name="description" content="Research interests and peer-reviewed remote sensing, GIS, and water-quality publications by Rabina Poudyal.">
+  <link rel="canonical" href="https://rabinapoudyal.com.np/research/">
   <link rel="icon" type="image/svg+xml" href="../assets/images/favicon.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -29,13 +30,12 @@
       <div class="sidebar-profile">
         <img class="sidebar-avatar" src="../assets/images/profile-portrait.jpg" alt="Portrait of Rabina Poudyal">
         <div class="sidebar-name">Rabina Poudyal</div>
-        <div class="sidebar-role">Geomatics Engineer | GeoData Science Master's Student</div>
+        <div class="sidebar-role">Geomatics Engineer | Geodata Science Master's Student</div>
       </div>
 
       <nav class="sidebar-nav">
         <ul class="nav-list">
           <li><a class="nav-link" href="../index.html">Home</a></li>
-          <li><a class="nav-link" href="../about.html">About Me</a></li>
           <li>
             <a class="nav-link" href="../cde-journey/index.html">CDE Journey</a>
             <ul class="nav-sublist">
@@ -46,6 +46,7 @@
           <li><a class="nav-link" href="../previous-work/index.html">Previous Work</a></li>
           <li><a class="nav-link is-active" href="index.html" aria-current="page">Research &amp; Publications</a></li>
           <li><a class="nav-link" href="../engagements/index.html">Conferences &amp; Engagements</a></li>
+          <li><a class="nav-link" href="../certificates/index.html">Certificates</a></li>
           <li><a class="nav-link" href="../awards/index.html">Awards &amp; Recognition</a></li>
           <li><a class="nav-link" href="../skills/index.html">Skills</a></li>
           <li><a class="nav-link" href="../contact.html">Contact</a></li>
@@ -53,94 +54,129 @@
       </nav>
 
       <div class="sidebar-foot">
-        Personal academic ePortfolio &bull; Erasmus Mundus CDE (GeoDSc)
+        Copernicus Master in Digital Earth
       </div>
     </aside>
 
     <div class="main-wrap">
       <main class="page-container" id="main-content">
-        <section class="section">
+        <section class="section" id="research-overview">
           <span class="eyebrow">Academic Output</span>
           <h1 class="page-title">Research &amp; Publications</h1>
-          <p class="lead">
-            Published peer-reviewed and journal articles in remote sensing, Earth observation, water-quality monitoring, and urban land-use change.
-          </p>
 
-          <div class="timeline" data-json-source="../data/publications.json">
-            <!-- Publication 1 -->
-            <article class="timeline-item">
-              <div class="badge-row">
-                <span class="badge badge--blue">Published</span>
-                <span class="badge">May 2024</span>
+          <!-- Research Profiles -->
+          <div class="btn-row" aria-label="Research profile links" style="margin-top: 0.75rem;">
+            <a class="btn btn-primary btn-sm" href="https://scholar.google.com/citations?user=l0q3UoMAAAAJ&hl=en" target="_blank" rel="noopener">Google Scholar Profile &nearr;</a>
+            <span class="badge badge--pending" aria-label="ResearchGate profile placeholder">ResearchGate Profile &mdash; URL to be added</span>
+          </div>
+        </section>
+
+        <!-- Research Interests Section -->
+        <section class="section" id="research-interests">
+          <h2 class="subsection-title">Research Interests</h2>
+          <div class="badge-row" style="margin-bottom: 0;">
+            <span class="badge badge--blue">GeoAI</span>
+            <span class="badge badge--blue">Disaster Risk Reduction</span>
+            <span class="badge badge--blue">Geographic Information Systems (GIS)</span>
+            <span class="badge badge--blue">Remote Sensing &amp; Earth Observation</span>
+            <span class="badge badge--blue">LiDAR</span>
+            <span class="badge badge--blue">Flood &amp; Hazard Modelling</span>
+            <span class="badge badge--blue">Environmental Monitoring</span>
+          </div>
+        </section>
+
+        <!-- Publications (Minimal Compact Cards) -->
+        <section class="section" id="publications">
+          <h2 class="subsection-title">Publications</h2>
+          <div class="grid-2" data-json-source="../data/publications.json">
+            <!-- Publication 1: Meghna Estuary (Bangladesh Maritime Journal) -->
+            <article class="card card--pub">
+              <div class="card-thumb">
+                <svg viewBox="0 0 400 220" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Meghna Estuary 1990-2023 water quality monitoring illustration">
+                  <rect width="400" height="220" fill="#102D50"/>
+                  <path d="M0 145 Q95 110 190 148 T400 128 L400 220 L0 220 Z" fill="#1689B8" fill-opacity="0.34"/>
+                  <path d="M0 172 Q110 140 215 170 T400 156" stroke="#E7A936" stroke-width="2.4" fill="none"/>
+                  <text x="24" y="46" fill="#E7A936" font-family="monospace" font-size="12" font-weight="700">BANGLADESH MARITIME JOURNAL</text>
+                  <text x="24" y="80" fill="#FFFFFF" font-family="sans-serif" font-size="19" font-weight="700">Meghna Estuary Water Quality</text>
+                  <text x="24" y="106" fill="#CBD5E1" font-family="sans-serif" font-size="13">Landsat (1990&ndash;2023) &bull; CCME-WQI &bull; PCA</text>
+                </svg>
               </div>
-              <h2 class="card-title">Assessing Coral Reef Changes through Supervised Classification and correlating it with SST and Chlorophyll-A: A Remote Sensing Approach.</h2>
-              <p class="timeline-org">Remote Sensing Applications: Society and Environment (Elsevier, Q1)</p>
-              <p>
-                Applied supervised classification (SVM, Random Forest, CART) on Landsat 8 and Sentinel-2 imagery to map coral reefs and used ARIMA for Sea Surface Temperature (SST) trend prediction; found a weak negative correlation with SST and weak positive correlation with Chlorophyll-A.
-              </p>
-              <div class="btn-row">
-                <a class="btn btn-primary btn-sm" href="https://doi.org/10.1016/j.rsase.2026.101976" target="_blank" rel="noopener">DOI Link</a>
-                <a class="btn btn-outline btn-sm" href="../project/final_project.pdf" target="_blank" rel="noopener">View Poster (PDF)</a>
-              </div>
-              <details class="expand-details">
-                <summary>Citation &amp; Methodological Notes</summary>
-                <div class="detail-grid">
-                  <div>
-                    <h4>Datasets &amp; Classifiers</h4>
-                    <p>Landsat 8, Sentinel-2, and NOAA SST data; SVM, Random Forest, and CART supervised classification; ARIMA SST trend prediction.</p>
-                  </div>
-                  <div>
-                    <h4>Key Findings (from supplied poster)</h4>
-                    <p>SVM achieved the highest classification accuracy (91.81%, Kappa 0.90); coral area ranged from 25.94 km&sup2; to 31.06 km&sup2; (2016&ndash;2023) with &minus;0.270 SST correlation.</p>
-                  </div>
+              <h3 class="card-title">
+                <a class="org-link-title" href="https://doi.org/10.70279/bmj-v1-1099" target="_blank" rel="noopener">
+                  Monsoon-Driven Variability and Long-Term Monitoring of Estuarine Water Quality in the Meghna Estuary, Coastal Bangladesh, Using Geospatial Techniques
+                </a>
+              </h3>
+              <p class="pub-authors">Khan Mohammad Ibtehal, Md Ashikur Rahman, Sheikh Fahim Faysal Sowrav, Mohammad Azharul Islam, <strong>Rabina Poudyal</strong></p>
+              <p class="card-body">Remote sensing and GIS-based seasonal and long-term estuarine water quality assessment (1990&ndash;2023).</p>
+              <div class="pub-card-footer">
+                <div class="pub-actions-row">
+                  <a class="pub-action-btn pub-action-btn--primary" href="https://doi.org/10.70279/bmj-v1-1099" target="_blank" rel="noopener">View DOI &nearr;</a>
                 </div>
-              </details>
+              </div>
             </article>
 
-            <!-- Publication 2 -->
-            <article class="timeline-item">
-              <div class="badge-row">
-                <span class="badge badge--blue">Published</span>
-                <span class="badge">December 2025</span>
+            <!-- Publication 2: Coral Reefs -->
+            <article class="card card--pub">
+              <div class="card-thumb">
+                <img src="../assets/images/coral-reefs-map.jpg" alt="Supervised classification maps of coral reefs using Random Forest, SVM, and CART">
               </div>
-              <h2 class="card-title">Monitoring Water Turbidity in the Chiang Rai Reach of the Mekong River Using Sentinel-2 NDTI.</h2>
-              <p class="timeline-org">RMUTL Engineering Journal, Vol. 10 No. 2 (2025)</p>
-              <p>
-                Conducted the first satellite-based turbidity assessment of the upper Mekong River using Sentinel-2 NDTI, integrating multi-temporal data to establish a 2019&ndash;2024 baseline for basin-scale water-quality monitoring.
-              </p>
-              <div class="badge-row" style="margin-top: 0.75rem;">
-                <span class="badge badge--pending">Paper / DOI link awaiting owner verification</span>
+              <h3 class="card-title">
+                <a class="org-link-title" href="https://doi.org/10.1016/j.rsase.2026.101976" target="_blank" rel="noopener">
+                  Assessing Coral Reef Changes through Supervised Classification and Correlating It with SST and Chlorophyll-A
+                </a>
+              </h3>
+              <p class="pub-authors">A. K. Bhomi, Y. R. Kawar, P. Prajuli, <strong>R. Poudyal</strong>, P. K. Upadhyay</p>
+              <p class="card-body">Supervised ML coral reef mapping correlated with ARIMA Sea Surface Temperature and Chlorophyll-A trends.</p>
+              <div class="pub-card-footer">
+                <div class="pub-actions-row">
+                  <a class="pub-action-btn pub-action-btn--primary" href="https://doi.org/10.1016/j.rsase.2026.101976" target="_blank" rel="noopener">View DOI &nearr;</a>
+                </div>
               </div>
             </article>
 
-            <!-- Publication 3 -->
-            <article class="timeline-item">
-              <div class="badge-row">
-                <span class="badge badge--blue">Published</span>
-                <span class="badge">November 2023 (Published May/June 2024)</span>
+            <!-- Publication 3: Mekong River NDTI -->
+            <article class="card card--pub">
+              <div class="card-thumb">
+                <svg viewBox="0 0 400 220" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Sentinel-2 NDTI turbidity monitoring illustration">
+                  <rect width="400" height="220" fill="#EBF5FA"/>
+                  <path d="M0 135 C85 95, 145 168, 235 122 C305 88, 355 130, 400 108 L400 220 L0 220 Z" fill="#1689B8" fill-opacity="0.22"/>
+                  <path d="M0 155 C90 118, 160 182, 250 140 C320 110, 365 145, 400 130" stroke="#1689B8" stroke-width="3" fill="none"/>
+                  <path d="M0 176 C95 145, 165 196, 260 162 C330 136, 370 165, 400 154" stroke="#102D50" stroke-width="2" stroke-dasharray="6 5" fill="none"/>
+                  <text x="24" y="42" fill="#102D50" font-family="sans-serif" font-size="14" font-weight="700">Mekong River &bull; Chiang Rai Reach</text>
+                  <text x="24" y="64" fill="#1689B8" font-family="monospace" font-size="12">Sentinel-2 NDTI Baseline (2019&ndash;2024)</text>
+                </svg>
               </div>
-              <h2 class="card-title">Assessing the Impact of Urban Expansion on Forest Cover Using LULC Maps, NDVI, and NDBI: A Case Study of Kathmandu District.</h2>
-              <p class="timeline-org">Journal on Geoinformatics, Survey Department, Number 23, May/June 2024 (ISSN 2717-5022)</p>
-              <p>
-                Conducted a comprehensive analysis of urban expansion (2013&ndash;2021), identifying rapid growth in built-up areas and significant forest loss across Kathmandu District.
-              </p>
-              <div class="btn-row">
-                <a class="btn btn-primary btn-sm" href="https://www.nepjol.info/index.php/NJG/article/view/66045" target="_blank" rel="noopener">Publisher Page (NepJOL)</a>
-                <a class="btn btn-outline btn-sm" href="../project/lulc.pdf" target="_blank" rel="noopener">Full Paper (PDF)</a>
-              </div>
-              <details class="expand-details">
-                <summary>Citation &amp; Methodological Notes</summary>
-                <div class="detail-grid">
-                  <div>
-                    <h4>Datasets &amp; Methods</h4>
-                    <p>Landsat 8 OLI (30 m, 2013, 2016, 2021), WGS-84, Maximum Likelihood LULC classification, NDVI, and NDBI spectral indices.</p>
-                  </div>
-                  <div>
-                    <h4>Key Findings (from supplied PDF)</h4>
-                    <p>Built-up area increased by 108 km&sup2; (31% to 57%), forest area decreased by 21.2 km&sup2; (47% to 41%), and vacant land decreased by 87.2 km&sup2; (22% to 2%) between 2013 and 2021.</p>
-                  </div>
+              <h3 class="card-title">
+                <a class="org-link-title" href="https://scholar.google.com/citations?user=l0q3UoMAAAAJ&hl=en" target="_blank" rel="noopener">
+                  Monitoring Water Turbidity in the Chiang Rai Reach of the Mekong River Using Sentinel-2 NDTI
+                </a>
+              </h3>
+              <p class="pub-authors">J. Nontapon, P. Kummuang, N. Srihanu, A. K. Bhomi, R. Shrestha, <strong>R. Poudyal</strong> et al.</p>
+              <p class="card-body">Multi-temporal Sentinel-2 NDTI turbidity monitoring in the upper Mekong River (2019&ndash;2024).</p>
+              <div class="pub-card-footer">
+                <div class="pub-actions-row">
+                  <a class="pub-action-btn pub-action-btn--primary" href="https://scholar.google.com/citations?user=l0q3UoMAAAAJ&hl=en" target="_blank" rel="noopener">View on Google Scholar &nearr;</a>
                 </div>
-              </details>
+              </div>
+            </article>
+
+            <!-- Publication 4: Kathmandu LULC -->
+            <article class="card card--pub">
+              <div class="card-thumb">
+                <img src="../assets/images/kathmandu-lulc-map.jpg" alt="NDVI and NDBI spatial maps of Kathmandu District across 2013, 2016, and 2021">
+              </div>
+              <h3 class="card-title">
+                <a class="org-link-title" href="https://www.nepjol.info/index.php/NJG/article/view/66045" target="_blank" rel="noopener">
+                  Assessing the Impact of Urban Expansion on Forest Cover Using LULC Maps, NDVI, and NDBI
+                </a>
+              </h3>
+              <p class="pub-authors">A. K. Bhomi, <strong>R. Poudyal</strong>, S. K. Tolange, S. Chaudhary</p>
+              <p class="card-body">Landsat 8 LULC, NDVI, and NDBI assessment of built-up expansion and forest loss in Kathmandu District.</p>
+              <div class="pub-card-footer">
+                <div class="pub-actions-row">
+                  <a class="pub-action-btn pub-action-btn--primary" href="https://www.nepjol.info/index.php/NJG/article/view/66045" target="_blank" rel="noopener">View Publication &nearr;</a>
+                </div>
+              </div>
             </article>
           </div>
         </section>
@@ -148,11 +184,11 @@
 
       <footer class="site-footer">
         <div class="footer-inner">
-          <span>&copy; 2026 Rabina Poudyal &bull; Personal Academic ePortfolio</span>
+          <span>&copy; 2026 Rabina Poudyal</span>
           <div class="footer-links">
             <a href="../index.html">Home</a>
             <a href="../previous-work/index.html">Previous Work</a>
-            <a href="../cde-journey/index.html">CDE Journey</a>
+            <a href="../certificates/index.html">Certificates</a>
             <a href="../contact.html">Contact</a>
           </div>
         </div>

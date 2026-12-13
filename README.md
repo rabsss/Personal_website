@@ -7,42 +7,43 @@ Static, responsive academic ePortfolio for **Rabina Poudyal** (Geomatics Enginee
 - **Hosting Setup:** GitHub Pages (`origin`: `https://github.com/rabsss/Personal_website.git`, `CNAME`: `rabinapoudyal.com.np`).
 - **Present in Repo:**
   - `assets/images/profile-portrait.jpg` (copied safely from `assets/img/profile1.jpg`)
-  - `assets/logos/eu-cofunded.jpg` (Co-funded by the European Union logo)
-  - `assets/logos/plus-salzburg.png` (Paris-Lodron University of Salzburg logo)
-  - `assets/logos/ubs-france.png` (Université Bretagne Sud logo)
+  - `assets/documents/Poudyal_Rabina_CV.pdf` (copied from `Assests/Poudyal_Rabina_CV.pdf` for direct Download CV)
+  - `assets/images/graduation-ku.jpg` (upright web-optimised Kathmandu University graduation photo)
+  - `assets/images/fig-rc-2024.jpg` (FIG Regional Conference 2024 photo)
+  - `assets/images/coral-reefs-map.jpg` and `assets/images/kathmandu-lulc-map.jpg` (research map thumbnails)
+  - `assets/logos/cde-logo.jpg` (Copernicus Master in Digital Earth logo), `assets/logos/eu-cofunded.jpg`, `assets/logos/plus-salzburg.png`, `assets/logos/ubs-france.png`
+  - `assets/certificates/` (all 11 verified certificates from `prot/` plus rendered PNG previews for PDFs)
   - `project/final_project.pdf` (Coral Reefs research poster PDF)
   - `project/lulc.pdf` (Kathmandu District LULC *Journal on Geoinformatics* PDF)
-  - `assets/img/20240830_160039.jpg` (graduation photo — 6.88 MB, sideways; kept untouched, not embedded until rotated/compressed)
+  - `assets/img/20240830_160039.jpg` (raw graduation archive; upright web copy placed in `assets/images/graduation-ku.jpg`)
   - `project/uav.pdf` (kept untouched; Rabina Poudyal is not listed as an author on that PDF, so it is not attributed)
-- **Still Needed from Owner:**
-  - `Poudyal_Rabina_CV.pdf` (place in `assets/documents/` if approved for public CV download)
-  - Official **CDE circular programme logo** (and Palacký University Olomouc logo, if you wish to show all 3 consortium universities alongside PLUS and UBS)
+- **Confirmation / Media Queue (For Owner Review):**
+  - Direct article URL/DOI for *RMUTL Engineering Journal* Mekong River NDTI paper (Dec 2025)
+  - Event photographs for SOTM Asia 2024, SOTM 2024 Nairobi, IGSS 2024 Wuhan, CLIGEOS-2024, and AINHA 2025 Bohol (if available)
   - Semester 1 course names, slides/reports, and personal reflections (`cde-journey/semester-1.html`)
-  - Confirmed **KLL** full organisation name and responsibilities (`March–May 2024` Geospatial Analyst Intern)
-  - Paper link/DOI for *RMUTL Engineering Journal* Mekong River NDTI (December 2025)
-  - Project screenshots/maps, conference photos/slides, and ICIMOD/OSM certificate classifications
-  - Confirmation of exact final hostname (`rabinapoudyal.com.np` vs. subdomain such as `cde.rabinapoudyal.com.np`)
+  - Project screenshots/maps for GeoClimate, Flood & Landslide U-Net, RUSLE, and MCDA case studies
+  - Confirm if `poudyalrabina@gmail.com` vs `rabinapoudyal815@gmail.com` should both be listed or one kept canonical (currently using `poudyalrabina@gmail.com` per CV)
 
 ## Folder Structure
 
 ```text
 /
-├── index.html                  # Home: Intro, Portrait, Quick Links, Selected Work & Publications
-├── about.html                  # About Me, Research Interests, Education, Career Timeline
-├── contact.html                # Email (mailto:), LinkedIn, GitHub
+├── index.html                  # Home: Intro, Salzburg Location, Dual Education, Mobility Map, Download CV, Skills
+├── contact.html                # Email (mailto: & copy), LinkedIn, GitHub, Google Scholar, Message Form
 ├── cde-journey/
-│   ├── index.html              # CDE Progression Overview (Semesters 1–4, Placement)
+│   ├── index.html              # Two-Year Mobility Timeline, CDE GeoData Science, Semester Stages, Bottom Logos, Placements
 │   ├── semester-1.html         # Semester 1 Coursework & Reflection Template
 │   └── thesis.html             # Future Master's Thesis Placeholder
 ├── previous-work/
-│   ├── index.html              # Professional Experience, Internships (KLL), Filterable Projects
+│   ├── index.html              # KMC, Genesis, KLL, KU Foundation & Filterable Projects
 │   ├── geoclimate.html         # GeoClimate / VCSP Hackathon 2025 Case Study
 │   ├── flood-landslide-unet.html
 │   ├── rusle-kavrepalanchowk.html
 │   └── dumpsite-mcda-palpa.html
-├── research/index.html         # Publications (expandable citations & PDF/DOI links)
-├── engagements/index.html      # Conferences, Workshops, SIPs & Funded Participation
-├── awards/index.html           # Awards, Scholarships, Recognitions & Certifications
+├── research/index.html         # Research Interests & 3-Column Visual Publication Cards (Authors, Maps, Tags, DOI/Scholar)
+├── engagements/index.html      # Interactive Conference & Summer School Gallery (Lightbox)
+├── certificates/index.html     # 11 Filterable Verified Certificates from PROT Folder (Lightbox + Original PDFs)
+├── awards/index.html           # Visual Awards & Recognition Cards
 ├── skills/index.html           # Grouped Technical & Language Skills (no percentage bars)
 ├── css/                        # tokens.css, style.css, components.css, responsive.css
 ├── js/                         # navigation.js, projects.js, content.js, main.js
@@ -52,15 +53,15 @@ Static, responsive academic ePortfolio for **Rabina Poudyal** (Geomatics Enginee
 ## Local Preview & Deployment
 
 - **Local Preview:** Open `index.html` directly in any browser, or run a static server (e.g., `npx serve .` or `python -m http.server 8000`) from the project root.
-- **Deployment & Domain Note:**
-  - `CNAME` currently points to `rabinapoudyal.com.np`.
-  - If you prefer hosting this CDE ePortfolio on a subdomain (e.g., `cde.rabinapoudyal.com.np` or `eportfolio.rabinapoudyal.com.np`), create a separate GitHub Pages repository with its own `CNAME` and add a DNS `CNAME` record pointing that host to `rabsss.github.io`. (Do not modify DNS until you confirm the final hostname.)
+- **Deployment & Domain:**
+  - Confirmed final hostname: `rabinapoudyal.com.np` (configured in `CNAME` and canonical links across all 15 HTML pages).
+  - Push `cde-eportfolio-v1` to `origin/main` when you are ready to publish live to GitHub Pages.
 
 ## Self-Review Checklist (Mapped to `CDE_ePortfolio_regulations.pdf` & `ePortfolio_assessment_criteria_CDE.xlsx`)
 
 ### A. CDE Content Regulations (`CDE_ePortfolio_regulations.pdf`)
 - [x] **Web-friendly & Clear Structure:** Short, concise copy with informative headings and consistent navigation across all pages.
-- [x] **Funding & Partner University Attribution:** Included *“Co-funded by the European Union. Erasmus Mundus Joint Master (EMJM) ‘Copernicus Master in Digital Earth’: www.master-cde.eu”* with supplied EU, PLUS Salzburg, and UBS logos on `index.html` and `cde-journey/index.html`.
+- [x] **Funding & Partner University Attribution:** Linked EU Erasmus Mundus, PLUS Salzburg, Université Bretagne Sud, and CDE logo slot arranged on `cde-journey/index.html`.
 - [x] **Respect Privacy & Anti-Harassment:** Private referee contacts, birthday, and private address excluded; respectful academic tone maintained.
 - [ ] **Document & Critically Assess Learning Experience:** Add Semester 1 reflections in `cde-journey/semester-1.html` (*“Reflect in a respectful manner and provide either information or bring in constructive feedback or proposals”*).
 - [ ] **Copyrights & Excerpts:** As you add coursework artifacts, post excerpts only, avoid exam-content plagiarism, and cite every external source/figure.
