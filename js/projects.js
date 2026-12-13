@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Filterable Project & Engagement Cards
+   Filterable Project, Engagement & Searchable Certificate Cards
    ========================================================================== */
 
 (function () {
@@ -10,31 +10,62 @@
 
     filterGroups.forEach(function (group) {
       const targetName = group.getAttribute("data-filter-group");
-      const buttons = group.querySelectorAll("[data-filter]");
-      const items = document.querySelectorAll("[data-filter-target='" + targetName + "']");
+      const buttons = Array.from(group.querySelectorAll("[data-filter]"));
+      const items = Array.from(document.querySelectorAll("[data-filter-target='" + targetName + "']"));
+      const searchInput = document.querySelector("[data-filter-search='" + targetName + "']");
+      const hasAllButton = buttons.some(function (b) {
+        return b.getAttribute("data-filter") === "all";
+      });
 
       if (!buttons.length || !items.length) return;
+
+      let activeFilter = hasAllButton ? "all" : null;
+      const initialBtn = buttons.find(function (b) {
+        return b.classList.contains("is-active");
+      });
+      if (initialBtn) {
+        activeFilter = initialBtn.getAttribute("data-filter");
+      }
+
+      function applyFilters() {
+        const query = searchInput ? searchInput.value.trim().toLowerCase() : "";
+
+        items.forEach(function (item) {
+          const categories = (item.getAttribute("data-category") || "").split(",").map(function (c) {
+            return c.trim();
+          });
+          const categoryMatch = !activeFilter || activeFilter === "all" || categories.includes(activeFilter);
+          const textMatch = !query || item.textContent.toLowerCase().includes(query);
+          item.classList.toggle("is-hidden", !(categoryMatch && textMatch));
+        });
+      }
 
       buttons.forEach(function (btn) {
         btn.addEventListener("click", function () {
           const selected = btn.getAttribute("data-filter");
 
-          buttons.forEach(function (b) {
-            const active = b === btn;
-            b.classList.toggle("is-active", active);
-            b.setAttribute("aria-pressed", String(active));
-          });
+          if (!hasAllButton && activeFilter === selected) {
+            activeFilter = null;
+            btn.classList.remove("is-active");
+            btn.setAttribute("aria-pressed", "false");
+          } else {
+            activeFilter = selected;
+            buttons.forEach(function (b) {
+              const isMatch = b === btn;
+              b.classList.toggle("is-active", isMatch);
+              b.setAttribute("aria-pressed", String(isMatch));
+            });
+          }
 
-          items.forEach(function (item) {
-            if (selected === "all") {
-              item.classList.remove("is-hidden");
-              return;
-            }
-            const categories = (item.getAttribute("data-category") || "").split(",");
-            item.classList.toggle("is-hidden", !categories.includes(selected));
-          });
+          applyFilters();
         });
       });
+
+      if (searchInput) {
+        searchInput.addEventListener("input", applyFilters);
+      }
+
+      applyFilters();
     });
   }
 

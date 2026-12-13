@@ -6,7 +6,12 @@
   <title>Previous Work | Rabina Poudyal</title>
   <meta name="description" content="Professional GIS engineering roles, Kathmandu Living Labs internship, B.E. Geomatics foundation, and technical projects of Rabina Poudyal.">
   <link rel="canonical" href="https://rabinapoudyal.com.np/previous-work/">
-  <link rel="icon" type="image/svg+xml" href="../assets/images/favicon.svg">
+  <meta property="og:image" content="https://rabinapoudyal.com.np/assets/images/profile-portrait.jpg">
+  <meta property="og:image:alt" content="Portrait of Rabina Poudyal">
+  <link rel="icon" type="image/png" sizes="32x32" href="../assets/images/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="64x64" href="../assets/images/favicon-64.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="../assets/images/favicon-192.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="../assets/images/apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Newsreader:opsz,wght@6..72,500;6..72,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -76,7 +81,7 @@
           <h2 class="subsection-title">Organisations &amp; Engineering Experience</h2>
           <div class="grid-3">
             <!-- Kathmandu Metropolitan City -->
-            <article class="card">
+            <article class="card work-card">
               <div class="org-card-head">
                 <span class="org-logo-frame">
                   <img src="../assets/logos/kmc-logo.png" alt="Kathmandu Metropolitan City official logo">
@@ -87,21 +92,20 @@
                   <div class="card-meta" style="margin:0.15rem 0 0;">Jan 2025 &ndash; Sept 2026 &bull; Kathmandu</div>
                 </div>
               </div>
-              <ul class="clean-list" style="font-size:0.86rem; margin-bottom: 0.9rem;">
-                <li>GIS-based house numbering mapping and GeoAI research for automated house digitisation.</li>
-                <li>Flood modelling with Google Earth Engine &amp; HEC-RAS, critical infrastructure mapping, and Leaflet Web GIS dashboarding.</li>
+              <ul class="clean-list" style="font-size:0.84rem; margin-bottom: 0.75rem;">
+                <li>GIS house numbering, GeoAI house digitisation research, GEE/HEC-RAS flood modelling &amp; Leaflet Web GIS.</li>
               </ul>
               <div class="org-subproject-box">
                 <div class="org-subproject-title">House Numbering System</div>
-                <p style="font-size:0.8rem;color:var(--color-muted);line-height:1.45;margin-bottom:0.6rem;">
-                  Metric-based house numbering using building locations and road network distances along KMC road hierarchies, outputting GIS shapefiles.
+                <p style="font-size:0.79rem;color:var(--color-muted);line-height:1.42;margin-bottom:0.5rem;">
+                  Metric-based house numbering using building locations and road distances along KMC road networks.
                 </p>
                 <a class="btn btn-primary btn-sm" href="https://github.com/rabsss/House-Numbering-System" target="_blank" rel="noopener">GitHub Repository &nearr;</a>
               </div>
             </article>
 
             <!-- Genesis Consultancy Pvt. Ltd. -->
-            <article class="card">
+            <article class="card work-card">
               <div class="org-card-head">
                 <span class="org-logo-frame">
                   <img src="../assets/logos/genesis-logo.jpg" alt="Genesis Consultancy Pvt. Ltd. official logo">
@@ -112,14 +116,14 @@
                   <div class="card-meta" style="margin:0.15rem 0 0;">Aug 2024 &ndash; Jan 2025 &bull; Kathmandu</div>
                 </div>
               </div>
-              <ul class="clean-list" style="font-size:0.86rem;">
+              <ul class="clean-list" style="font-size:0.84rem;">
                 <li>Developed PHP Web GIS applications for the WASH project in Birendranagar.</li>
                 <li>Integrated municipal water and sanitation datasets into IMIS for evidence-based planning.</li>
               </ul>
             </article>
 
             <!-- Kathmandu Living Labs (KLL) -->
-            <article class="card">
+            <article class="card work-card">
               <div class="org-card-head">
                 <span class="org-logo-frame">
                   <img src="../assets/logos/kll-logo.png" alt="Kathmandu Living Labs official logo">
@@ -130,21 +134,10 @@
                   <div class="card-meta" style="margin:0.15rem 0 0;">Mar &ndash; May 2024 &bull; Kathmandu</div>
                 </div>
               </div>
-              <ul class="clean-list" style="font-size:0.86rem; margin-bottom: 0.9rem;">
+              <ul class="clean-list" style="font-size:0.84rem;">
                 <li>Designed the Light Map cartographic style for &ldquo;Baato&rdquo; applications.</li>
                 <li>Performed spatial location analysis for EV charging stations in Nepal.</li>
               </ul>
-              <div class="org-photo-thumb gallery-card" tabindex="0"
-                data-lightbox-title="Kathmandu Living Labs — Team & Internship"
-                data-lightbox-meta="Kathmandu Living Labs (KLL) • Mar–May 2024"
-                data-lightbox-desc="Team photograph at Kathmandu Living Labs (KLL) during the Geospatial Data Analyst internship."
-                data-lightbox-img="../assets/images/kll-intern.jpg"
-                data-lightbox-alt="Rabina Poudyal and colleagues outside Kathmandu Living Labs"
-                data-lightbox-file="../assets/images/kll-intern.jpg"
-                data-lightbox-file-label="Open Full Photo">
-                <img src="../assets/images/kll-intern.jpg" alt="Kathmandu Living Labs team and internship photo">
-                <span class="thumb-zoom-hint">View</span>
-              </div>
             </article>
           </div>
         </section>
@@ -155,30 +148,31 @@
 
           <div class="filter-bar" data-filter-group="projects" role="group" aria-label="Filter projects">
             <button class="filter-btn is-active" type="button" data-filter="all" aria-pressed="true">All Projects</button>
-            <button class="filter-btn" type="button" data-filter="geoai" aria-pressed="false">GeoAI &amp; Hazard Modelling</button>
+            <button class="filter-btn" type="button" data-filter="geoai" aria-pressed="false">GeoAI</button>
             <button class="filter-btn" type="button" data-filter="hackathons" aria-pressed="false">Hackathons</button>
             <button class="filter-btn" type="button" data-filter="geospatial" aria-pressed="false">Geospatial Projects</button>
+            <button class="filter-btn" type="button" data-filter="opensource" aria-pressed="false">Open Source</button>
           </div>
 
           <div class="grid-2" data-json-source="../data/projects.json">
-            <!-- 1. GeoClimate (VCSP Hackathon 2025 — 2-Photo Automatic + Manual Slider) -->
-            <article class="card" data-filter-target="projects" data-category="hackathons,geoai">
+            <!-- 1. GeoClimate (VCSP Hackathon 2025 â€” 2-Photo Automatic + Manual Slider) -->
+            <article class="card work-card" data-filter-target="projects" data-category="hackathons">
               <div class="photo-slider" data-slider data-slider-interval="4000" aria-label="GeoClimate VCSP Hackathon 2025 photo slider">
                 <div class="slider-viewport">
                   <div class="slider-track" data-slider-track>
                     <div class="slider-slide gallery-card" data-slider-slide tabindex="0"
-                      data-lightbox-title="GeoClimate — VCSP Hackathon 2025 (3rd Place)"
-                      data-lightbox-meta="December 5, 2025 • Team Geovator - Nepal ($500 Award)"
-                      data-lightbox-desc="VCSP Hackathon 2025 3rd Position recognition for Team Geovator (Arun Kumar Bhomi, Amit Poudyal, Rabina Poudyal)."
+                      data-lightbox-title="GeoClimate â€” VCSP Hackathon 2025 (Third Place Worldwide)"
+                      data-lightbox-meta="December 5, 2025 â€¢ Team Geovator - Nepal ($500 Award)"
+                      data-lightbox-desc="VCSP Hackathon 2025 Third Place Worldwide recognition for Team Geovator (Arun Kumar Bhomi, Amit Poudyal, Rabina Poudyal)."
                       data-lightbox-img="../assets/images/vcsp-team-geovator.jpg"
-                      data-lightbox-alt="VCSP Hackathon 2025 Team Geovator 3rd Position graphic"
+                      data-lightbox-alt="VCSP Hackathon 2025 Team Geovator Third Place Worldwide graphic"
                       data-lightbox-file="../assets/certificates/vcsp-hackathon-2025.pdf"
                       data-lightbox-file-label="Open Certificate PDF">
-                      <img src="../assets/images/vcsp-team-geovator.jpg" alt="VCSP Hackathon 2025 Team Geovator 3rd Position">
+                      <img src="../assets/images/vcsp-team-geovator.jpg" alt="VCSP Hackathon 2025 Team Geovator Third Place Worldwide">
                     </div>
                     <div class="slider-slide slider-slide--contain gallery-card" data-slider-slide tabindex="0"
-                      data-lightbox-title="VCSP Hackathon 2025 — Certificate of Achievement"
-                      data-lightbox-meta="December 5, 2025 • Second Runner Up (Team Geovator)"
+                      data-lightbox-title="VCSP Hackathon 2025 â€” Certificate of Achievement"
+                      data-lightbox-meta="December 5, 2025 â€¢ Third Place Worldwide (Team Geovator)"
                       data-lightbox-desc="Official Certificate of Achievement awarded to Team Geovator at the VCSP Hackathon 2025."
                       data-lightbox-img="../assets/images/vcsp-certificate-2025.png"
                       data-lightbox-alt="Certificate of Achievement for Team Geovator at VCSP Hackathon 2025"
@@ -197,18 +191,18 @@
                 </div>
               </div>
               <h3 class="card-title"><a class="org-link-title" href="geoclimate.html">GeoClimate: Real-Time Hazard Simulation Tool</a></h3>
-              <p class="card-meta-bold">December 2025 &bull; VCSP Hackathon 2025 (3rd Place)</p>
-              <p class="card-body">Interactive land&ndash;climate risk simulation platform for dynamic flood and urban heat modelling using geospatial and climate datasets.</p>
+              <p class="card-meta-bold">Dec 2025 &bull; VCSP Hackathon 2025 (Third Place Worldwide)</p>
+              <p class="card-body">Interactive land&ndash;climate risk simulation platform for dynamic flood and urban heat modelling.</p>
               <div class="pill-tags">
                 <span class="pill-tag">Flood &amp; Urban Heat</span>
-                <span class="pill-tag">Climate Risk</span>
+                <span class="pill-tag">Hackathon</span>
               </div>
               <a class="btn-pill-full" href="geoclimate.html">View Project</a>
               <a class="card-sublink" href="https://github.com/rabsss/FIG-VCSP" target="_blank" rel="noopener">GitHub Repository (FIG-VCSP) &nearr;</a>
             </article>
 
-            <!-- 2. GeoTrace (Open-Source Android GPS Logger — Supported by NLnet Foundation) -->
-            <article class="card" data-filter-target="projects" data-category="geospatial">
+            <!-- 2. GeoTrace (Open Source â€” Supported by NLnet Foundation) -->
+            <article class="card work-card" data-filter-target="projects" data-category="opensource">
               <div class="card-thumb">
                 <svg viewBox="0 0 400 220" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="GeoTrace open-source Android GPS logging app illustration">
                   <rect width="400" height="220" fill="#102D50"/>
@@ -220,19 +214,19 @@
                   <text x="24" y="176" fill="#7CC6E6" font-family="monospace" font-size="11">Supported by NLnet Foundation</text>
                 </svg>
               </div>
-              <h3 class="card-title"><a class="org-link-title" href="geotrace.html">GeoTrace &mdash; Open-Source Android GPS Logger</a></h3>
+              <h3 class="card-title"><a class="org-link-title" href="geotrace.html">GeoTrace</a></h3>
               <p class="card-meta-bold">LambdaNative (Scheme) &bull; <a href="https://nlnet.nl/" target="_blank" rel="noopener">Supported by NLnet Foundation &nearr;</a></p>
-              <p class="card-body">Open-source Android GPS logging application built with LambdaNative for real-time latitude/longitude recording, timestamped local storage, and GIS export.</p>
+              <p class="card-body">Open-source Android GPS logger with real-time coordinates, timestamps, local storage, and GIS export.</p>
               <div class="pill-tags">
+                <span class="pill-tag">Open Source</span>
                 <span class="pill-tag">LambdaNative</span>
-                <span class="pill-tag">GPS &amp; Android</span>
               </div>
               <a class="btn-pill-full" href="https://github.com/rabsss/GeoTrace" target="_blank" rel="noopener">GitHub Repository &nearr;</a>
               <a class="card-sublink" href="geotrace.html">Project Details &rarr;</a>
             </article>
 
-            <!-- 3. Women in Geospatial Mentorship Output (ArcGIS StoryMap) -->
-            <article class="card" data-filter-target="projects" data-category="geospatial,geoai">
+            <!-- 3. Women in Geospatial Mentorship Output (ArcGIS StoryMap â€” Geospatial Projects) -->
+            <article class="card work-card" data-filter-target="projects" data-category="geospatial">
               <div class="card-thumb">
                 <svg viewBox="0 0 400 220" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Mumbai Urban Heat Vulnerability Assessment illustration">
                   <rect width="400" height="220" fill="#1E293B"/>
@@ -244,8 +238,8 @@
                 </svg>
               </div>
               <h3 class="card-title"><a class="org-link-title" href="https://storymaps.arcgis.com/stories/6990149ce1c04cd3ae4d35ffa744caa1" target="_blank" rel="noopener">Mumbai Urban Heat Vulnerability Assessment in Global Context</a></h3>
-              <p class="card-meta-bold">2025/2026 &bull; Women in Geospatial Mentorship Program Output</p>
-              <p class="card-body">Six-year (2020&ndash;2025) urban heat vulnerability study across the Mumbai Metropolitan Region using Google Earth Engine and Fuzzy AHP.</p>
+              <p class="card-meta-bold">2025/2026 &bull; Women in Geospatial Mentorship Output</p>
+              <p class="card-body">Urban heat vulnerability study across Mumbai (2020&ndash;2025) using Google Earth Engine and Fuzzy AHP.</p>
               <div class="pill-tags">
                 <span class="pill-tag">Google Earth Engine</span>
                 <span class="pill-tag">ArcGIS StoryMaps</span>
@@ -254,8 +248,8 @@
               <a class="card-sublink" href="../assets/certificates/women-in-geospatial-mentorship.pdf" target="_blank" rel="noopener">Mentorship Certificate (PDF) &nearr;</a>
             </article>
 
-            <!-- 4. U-Net Flood & Landslide Hazard Mapping (Accuracy claim removed) -->
-            <article class="card" data-filter-target="projects" data-category="geoai">
+            <!-- 4. U-Net Flood & Landslide Hazard Mapping (ONLY project under GeoAI; also under Geospatial Projects) -->
+            <article class="card work-card" data-filter-target="projects" data-category="geoai,geospatial">
               <div class="card-thumb">
                 <svg viewBox="0 0 400 220" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Flood and Landslide U-Net Deep Learning illustration">
                   <rect width="400" height="220" fill="#EBF5FA"/>
@@ -268,19 +262,19 @@
               </div>
               <h3 class="card-title"><a class="org-link-title" href="flood-landslide-unet.html">Flood and Landslide Hazard Mapping (U-Net)</a></h3>
               <p class="card-meta-bold">August 2025 &bull; UAV &amp; Multi-Source Satellite Data</p>
-              <p class="card-body">Deep-learning U-Net segmentation combining UAV imagery and multi-source satellite data for flood and landslide hazard mapping.</p>
+              <p class="card-body">Deep-learning U-Net segmentation combining UAV imagery and multi-source satellite data.</p>
               <div class="pill-tags">
+                <span class="pill-tag">GeoAI</span>
                 <span class="pill-tag">U-Net</span>
-                <span class="pill-tag">UAV &amp; Satellite</span>
               </div>
               <a class="btn-pill-full" href="flood-landslide-unet.html">View Project</a>
             </article>
 
-            <!-- 5. FMTM Hackathon -->
-            <article class="card gallery-card" data-filter-target="projects" data-category="hackathons,geospatial" tabindex="0"
-              data-lightbox-title="FMTM Hackathon — Field Mapping Task-Splitting Algorithm"
-              data-lightbox-meta="May 20–21, 2023 • NAXA, KLL, NGES, Open Mapping Hub AP & HOT"
-              data-lightbox-desc="Awarded “Most Creative Idea” in the Hackathon for Field Mapping Task-Splitting Algorithm."
+            <!-- 5. FMTM Hackathon (Hackathons only) -->
+            <article class="card work-card gallery-card" data-filter-target="projects" data-category="hackathons" tabindex="0"
+              data-lightbox-title="FMTM Hackathon â€” Field Mapping Task-Splitting Algorithm"
+              data-lightbox-meta="May 20â€“21, 2023 â€¢ NAXA, KLL, NGES, Open Mapping Hub AP & HOT"
+              data-lightbox-desc="Awarded â€œMost Creative Ideaâ€ in the Hackathon for Field Mapping Task-Splitting Algorithm."
               data-lightbox-img="../assets/images/fmtm-hackathon-2023.jpg"
               data-lightbox-alt="FMTM Hackathon Certificate of Appreciation for Most Creative Idea"
               data-lightbox-file="../assets/certificates/fmtm-hackathon-2023.jpg"
@@ -293,16 +287,16 @@
               </div>
               <h3 class="card-title"><a class="org-link-title" href="fmtm-hackathon.html">FMTM Hackathon &mdash; Task-Splitting Algorithm</a></h3>
               <p class="card-meta-bold">May 2023 &bull; NAXA, KLL, NGES, HOT &amp; Open Mapping AP-HUB</p>
-              <p class="card-body">Developed a field mapping task-splitting algorithm concept with the FMTM Hackathon team, awarded &ldquo;Most Creative Idea&rdquo;.</p>
+              <p class="card-body">Field mapping task-splitting algorithm concept awarded &ldquo;Most Creative Idea&rdquo;.</p>
               <div class="pill-tags">
                 <span class="pill-tag">Field Mapping</span>
-                <span class="pill-tag">Task Splitting</span>
+                <span class="pill-tag">Hackathon</span>
               </div>
               <a class="btn-pill-full" href="fmtm-hackathon.html">View Project</a>
             </article>
 
             <!-- 6. RUSLE Soil Erosion Model -->
-            <article class="card" data-filter-target="projects" data-category="geospatial">
+            <article class="card work-card" data-filter-target="projects" data-category="geospatial">
               <div class="card-thumb">
                 <svg viewBox="0 0 400 220" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="RUSLE Soil Erosion modelling contour illustration">
                   <rect width="400" height="220" fill="#F6F9FC"/>
@@ -314,7 +308,7 @@
               </div>
               <h3 class="card-title"><a class="org-link-title" href="rusle-kavrepalanchowk.html">Soil Erosion Estimation Using RUSLE Model</a></h3>
               <p class="card-meta-bold">December 2022 &bull; Kavrepalanchowk District</p>
-              <p class="card-body">Quantitative soil-erosion assessment using the Revised Universal Soil Loss Equation (RUSLE) for sustainable land management.</p>
+              <p class="card-body">Quantitative soil-erosion estimation using the RUSLE model for sustainable land management.</p>
               <div class="pill-tags">
                 <span class="pill-tag">RUSLE</span>
                 <span class="pill-tag">GIS Modelling</span>
@@ -323,7 +317,7 @@
             </article>
 
             <!-- 7. Dumpsite Suitability Analysis -->
-            <article class="card" data-filter-target="projects" data-category="geospatial">
+            <article class="card work-card" data-filter-target="projects" data-category="geospatial">
               <div class="card-thumb">
                 <svg viewBox="0 0 400 220" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Palpa MCDA AHP suitability analysis illustration">
                   <rect width="400" height="220" fill="#F6F9FC"/>
@@ -335,7 +329,7 @@
               </div>
               <h3 class="card-title"><a class="org-link-title" href="dumpsite-mcda-palpa.html">Dumpsite Suitability Analysis Using MCDA</a></h3>
               <p class="card-meta-bold">May 2022 &bull; Palpa District</p>
-              <p class="card-body">Analytic Hierarchy Process (AHP) and Multi-Criteria Decision Analysis (MCDA) in GIS evaluating environmental and social factors.</p>
+              <p class="card-body">Analytic Hierarchy Process (AHP) and Multi-Criteria Decision Analysis (MCDA) in GIS.</p>
               <div class="pill-tags">
                 <span class="pill-tag">MCDA</span>
                 <span class="pill-tag">AHP</span>

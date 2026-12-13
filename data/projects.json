@@ -4,17 +4,17 @@
     "title": "GeoSpatial Climate Impact Modeling and Real-Time Hazard Simulation Tool (GeoClimate)",
     "category": "Hackathons",
     "date": "December 2025",
-    "summary": "Interactive land-climate risk simulation platform featuring dynamic flood and urban heat modelling using geospatial and climate datasets. Achieved 3rd place internationally at the VCSP Hackathon 2025 ($500 award).",
+    "summary": "Interactive land-climate risk simulation platform featuring dynamic flood and urban heat modelling. Achieved Third Place Worldwide at the VCSP Hackathon 2025 ($500 award).",
     "detailPage": "previous-work/geoclimate.html",
     "github": "https://github.com/rabsss/FIG-VCSP",
     "status": "Confirmed (CV & VCSP certificate); 2-slide gallery live"
   },
   {
     "id": "geotrace",
-    "title": "GeoTrace — Open-Source Android GPS Logger",
-    "category": "Geospatial Projects",
+    "title": "GeoTrace",
+    "category": "Open Source",
     "date": "Open Source",
-    "summary": "Open-source Android GPS logging application built using LambdaNative for real-time latitude/longitude capture, timestamped entries, local CSV storage, and GIS export. Supported by the NLnet Foundation.",
+    "summary": "Open-source Android GPS logger built using LambdaNative for real-time coordinate recording, timestamped local storage, and GIS export. Supported by the NLnet Foundation.",
     "detailPage": "previous-work/geotrace.html",
     "github": "https://github.com/rabsss/GeoTrace",
     "status": "Confirmed (GitHub repository & NLnet Foundation attribution)"
@@ -22,7 +22,7 @@
   {
     "id": "mumbai-urban-heat-storymap",
     "title": "Mumbai Urban Heat Vulnerability Assessment in Global Context",
-    "category": "GeoAI & Hazard Modelling",
+    "category": "Geospatial Projects",
     "date": "2025/2026",
     "summary": "Women in Geospatial Mentorship Program output assessing urban heat vulnerability across the Mumbai Metropolitan Region (2020–2025) using Landsat 8/9, Sentinel-2, Google Earth Engine, and Fuzzy AHP.",
     "detailPage": "https://storymaps.arcgis.com/stories/6990149ce1c04cd3ae4d35ffa744caa1",
@@ -32,7 +32,7 @@
   {
     "id": "flood-landslide-unet",
     "title": "Flood and Landslide Hazard Mapping Using UAV Imagery, Multi-Source Satellite Data, and Advanced Deep Learning Techniques",
-    "category": "GeoAI & Hazard Modelling",
+    "category": "GeoAI, Geospatial Projects",
     "date": "August 2025",
     "summary": "Applied advanced deep-learning models (U-Net) to UAV imagery and multi-source satellite data for flood and landslide hazard mapping.",
     "detailPage": "previous-work/flood-landslide-unet.html",
@@ -44,7 +44,7 @@
     "title": "FMTM Hackathon — Field Mapping Task-Splitting Algorithm",
     "category": "Hackathons",
     "date": "May 2023",
-    "summary": "Awarded “Most Creative Idea” in the Hackathon for Field Mapping Task-Splitting Algorithm organised by NAXA, KLL, NGES, Open Mapping Hub Asia-Pacific, and HOT.",
+    "summary": "Awarded “Most Creative Idea” in the Hackathon for Field Mapping Task-Splitting Algorithm organised by NAXA, KLL, NGES, HOT, and Open Mapping AP-HUB.",
     "detailPage": "previous-work/fmtm-hackathon.html",
     "github": "",
     "status": "Confirmed (CV & FMTM certificate image)"
