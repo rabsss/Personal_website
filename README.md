@@ -1,76 +1,107 @@
-# Rabina Poudyal — CDE Academic & Professional ePortfolio
+# Rabina Poudyal — Academic & Professional ePortfolio
 
-Static, responsive academic ePortfolio for **Rabina Poudyal** (Geomatics Engineer & Erasmus Mundus Scholar, Copernicus Master in Digital Earth — GeoData Science track).
+Live website: **[https://rabinapoudyal.com.np/](https://rabinapoudyal.com.np/)**
 
-## Workspace & Asset Inventory
+Personal academic and professional ePortfolio for **Rabina Poudyal** — Geomatics Engineer, GIS & Remote Sensing Specialist, and GeoData Science Master's Student in the Erasmus Mundus Joint Master **Copernicus Master in Digital Earth (CDE)**.
 
-- **Hosting Setup:** GitHub Pages (`origin`: `https://github.com/rabsss/Personal_website.git`, `CNAME`: `rabinapoudyal.com.np`).
-- **Present in Repo:**
-  - `assets/images/profile-portrait.jpg` (copied safely from `assets/img/profile1.jpg`)
-  - `assets/documents/Poudyal_Rabina_CV.pdf` (copied from `Assests/Poudyal_Rabina_CV.pdf` for direct Download CV)
-  - `assets/images/graduation-ku.jpg` (upright web-optimised Kathmandu University graduation photo)
-  - `assets/images/fig-rc-2024.jpg` (FIG Regional Conference 2024 photo)
-  - `assets/images/coral-reefs-map.jpg` and `assets/images/kathmandu-lulc-map.jpg` (research map thumbnails)
-  - `assets/logos/cde-logo.jpg` (Copernicus Master in Digital Earth logo), `assets/logos/eu-cofunded.jpg`, `assets/logos/plus-salzburg.png`, `assets/logos/ubs-france.png`
-  - `assets/certificates/` (all 11 verified certificates from `prot/` plus rendered PNG previews for PDFs)
-  - `project/final_project.pdf` (Coral Reefs research poster PDF)
-  - `project/lulc.pdf` (Kathmandu District LULC *Journal on Geoinformatics* PDF)
-  - `assets/img/20240830_160039.jpg` (raw graduation archive; upright web copy placed in `assets/images/graduation-ku.jpg`)
-  - `project/uav.pdf` (kept untouched; Rabina Poudyal is not listed as an author on that PDF, so it is not attributed)
-- **Confirmation / Media Queue (For Owner Review):**
-  - Direct article URL/DOI for *RMUTL Engineering Journal* Mekong River NDTI paper (Dec 2025)
-  - Event photographs for SOTM Asia 2024, SOTM 2024 Nairobi, IGSS 2024 Wuhan, CLIGEOS-2024, and AINHA 2025 Bohol (if available)
-  - Semester 1 course names, slides/reports, and personal reflections (`cde-journey/semester-1.html`)
-  - Project screenshots/maps for GeoClimate, Flood & Landslide U-Net, RUSLE, and MCDA case studies
-  - Confirm if `poudyalrabina@gmail.com` vs `rabinapoudyal815@gmail.com` should both be listed or one kept canonical (currently using `poudyalrabina@gmail.com` per CV)
+---
 
-## Folder Structure
+## Tech Stack
+
+- **Markup & Styling:** Semantic HTML5 and modular CSS3 (`tokens.css`, `style.css`, `components.css`, `responsive.css`)
+- **Typography:** Google Fonts (`Bricolage Grotesque` & `Figtree`)
+- **Interactivity:** Vanilla JavaScript (section navigation, mobile menu drawer, project category filters, skills category tabs, image sliders, and full-size certificate/photo lightbox)
+- **Data:** Structured JSON (`data/`)
+- **Build Step:** None — pure static site served directly on GitHub Pages
+
+---
+
+## Portfolio Sections
+
+The main entry point (`index.html`) is a responsive single-page layout with a sticky top navigation bar and anchor links, supported by dedicated detail pages and clean section redirects:
+
+1. **Home & Education (`#home`, `#education`):** Profile overview, quick links, and academic background (Copernicus Master in Digital Earth — GeoData Science track; B.E. in Geomatics Engineering, Kathmandu University).
+2. **CDE Journey (`#cde-journey`):** Semester progression across Year 1 (Paris-Lodron University of Salzburg, Austria), Year 2 (Université Bretagne Sud, Vannes, France), and Master's Thesis (`cde-journey/semester-1.html` – `semester-3.html`, `thesis.html`).
+3. **Previous Work & Projects (`#previous-work`):** Experience with Kathmandu Metropolitan City, Genesis Consultancy, and Kathmandu Living Labs alongside filterable projects (`All Projects`, `GeoAI`, `Hackathons`, `Geospatial Projects`, `Open Source`) and dedicated case-study pages under `previous-work/`.
+4. **Research & Publications (`#research`):** Research interests and peer-reviewed publications with verified DOI links.
+5. **Conferences & Engagements (`#engagements`):** Conferences & presentations (including State of the Map), workshops, summer schools, and volunteer community work.
+6. **Certificates (`#certificates`):** Verified academic, technical, and workshop credentials with lightbox previews.
+7. **Awards & Recognition (`#awards`):** Hackathon achievements (VCSP Hackathon 2025, FMTM Hackathon), scholarships, and honours.
+8. **Skills (`#skills`):** Categorized technical skills across GIS, Remote Sensing, Surveying, Programming/Web GIS, and Data/Tools.
+9. **Contact (`#contact`):** Direct email and academic/professional links.
+
+---
+
+## Project Structure
 
 ```text
 /
-├── index.html                  # Single page: Home, CDE Journey, Previous Work, Research, Engagements,
-│                               #   Certificates, Awards, Skills (tabbed icons), Contact — header links use #anchors
-├── contact.html                # Redirect to index.html#contact
+├── index.html                  # Single-page portfolio (#home through #contact)
+├── CNAME                       # Custom domain configuration (rabinapoudyal.com.np)
+├── robots.txt                  # Search crawler instructions
+├── sitemap.xml                 # Sitemap for search engines
+├── contact.html                # Redirects to index.html#contact
 ├── cde-journey/
-│   ├── index.html              # Redirect to index.html#cde-journey
-│   ├── semester-1.html         # Semester 1 Coursework & Reflection Template
-│   └── thesis.html             # Future Master's Thesis Placeholder
+│   ├── index.html              # Redirects to index.html#cde-journey
+│   ├── semester-1.html         # Semester 1 coursework & reflections
+│   ├── semester-2.html         # Semester 2 coursework
+│   ├── semester-3.html         # Semester 3 coursework
+│   └── thesis.html             # Master's Thesis page
 ├── previous-work/
-│   ├── index.html              # Redirect to index.html#previous-work
-│   ├── geoclimate.html         # GeoClimate / VCSP Hackathon 2025 Case Study
+│   ├── index.html              # Redirects to index.html#previous-work
+│   ├── geoclimate.html         # GeoClimate / VCSP Hackathon 2025
+│   ├── fmtm-hackathon.html     # FMTM Hackathon — Task-Splitting Algorithm
+│   ├── geotrace.html           # GeoTrace open-source Android GPS logger
 │   ├── flood-landslide-unet.html
 │   ├── rusle-kavrepalanchowk.html
 │   └── dumpsite-mcda-palpa.html
-├── research/, engagements/,    # Redirects to the matching #section of index.html
-│   certificates/, awards/, skills/
-├── css/                        # tokens.css, style.css, components.css, responsive.css
-├── js/                         # navigation.js (header menu), interactions.js (skills tabs, section reveal), projects.js, content.js, main.js
-├── assets/images/skills/icons/ # Skill icons: Devicon & Simple Icons (brand logos), Tabler Icons (generic), official JOSM, pgAdmin & GeoServer logos
-└── data/                       # projects.json, publications.json, engagements.json, awards.json
+├── awards/, certificates/,     # Section redirect pages (19 total .html files)
+│   engagements/, research/, skills/
+├── css/
+│   ├── tokens.css              # Colour, spacing, and typography tokens
+│   ├── style.css               # Base layout and section styles
+│   ├── components.css          # Cards, sliders, lightbox, filters, and buttons
+│   └── responsive.css          # Tablet and mobile breakpoints
+├── js/
+│   ├── main.js                 # Entry initialization
+│   ├── navigation.js           # Top navigation & mobile hamburger menu
+│   ├── interactions.js         # Section reveal & skills category tabs
+│   ├── projects.js             # Project category filtering
+│   ├── slider.js               # Hackathon/project photo sliders
+│   ├── lightbox.js             # Full-size image & certificate modal
+│   ├── content.js              # Structured content helpers
+│   └── map.js                  # Spatial utilities
+├── data/
+│   ├── awards.json
+│   ├── engagements.json
+│   ├── projects.json
+│   └── publications.json
+├── assets/
+│   ├── certificates/           # Certificates and PDF preview images
+│   ├── documents/              # Downloadable CV
+│   ├── images/                 # Portrait, event photos, maps, and skills/icons/
+│   ├── img/                    # Supporting media assets
+│   └── logos/                  # Institutional & partner logos
+└── project/                    # Supporting research posters and papers
 ```
 
-## Local Preview & Deployment
+---
 
-- **Local Preview:** Open `index.html` directly in any browser, or run a static server (e.g., `npx serve .` or `python -m http.server 8000`) from the project root.
-- **Deployment & Domain:**
-  - Confirmed final hostname: `rabinapoudyal.com.np` (configured in `CNAME` and canonical links across all 15 HTML pages).
-  - Push `cde-eportfolio-v1` to `origin/main` when you are ready to publish live to GitHub Pages.
+## Local Preview
 
-## Self-Review Checklist (Mapped to `CDE_ePortfolio_regulations.pdf` & `ePortfolio_assessment_criteria_CDE.xlsx`)
+Because the portfolio fetches data and redirects relative paths cleanly over HTTP, run a lightweight local static server from the project root rather than opening HTML files directly via `file://`:
 
-### A. CDE Content Regulations (`CDE_ePortfolio_regulations.pdf`)
-- [x] **Web-friendly & Clear Structure:** Short, concise copy with informative headings and consistent navigation across all pages.
-- [x] **Funding & Partner University Attribution:** Linked EU Erasmus Mundus, PLUS Salzburg, Université Bretagne Sud, and CDE logo slot arranged on `cde-journey/index.html`.
-- [x] **Respect Privacy & Anti-Harassment:** Private referee contacts, birthday, and private address excluded; respectful academic tone maintained.
-- [ ] **Document & Critically Assess Learning Experience:** Add Semester 1 reflections in `cde-journey/semester-1.html` (*“Reflect in a respectful manner and provide either information or bring in constructive feedback or proposals”*).
-- [ ] **Copyrights & Excerpts:** As you add coursework artifacts, post excerpts only, avoid exam-content plagiarism, and cite every external source/figure.
+```bash
+python -m http.server 8000 --bind 127.0.0.1
+```
 
-### B. Assessment Rubric — Exemplary Criteria (after Joan Vandervelde, `ePortfolio_assessment_criteria_CDE.xlsx`)
-- [ ] **1. Selection of Artifacts:** Confirm a wide variety of relevant Semester 1 & portfolio artifacts (maps, code, slides, reports) are linked directly to learning goals.
-- [ ] **2. Descriptive Text:** Every uploaded artifact includes a caption explaining its importance with **title, author, and date**.
-- [ ] **3. Reflective Commentary:** Reflections clearly show growth, competencies, accomplishments, **short- and long-term learning goals**, and **constructive critique / practical alternatives**.
-- [ ] **4. Citations:** All external images, media, and text include properly formatted citations.
-- [x] **5. Navigation:** Single page with a sticky header menu (#anchor links, collapsible on mobile); detail pages share the same header.
-- [x] **6. Usability & Accessibility (Text Elements, Layout, Color):** Clear typographic hierarchy, consistent whitespace, readable contrast, and `alt` text on all images.
-- [x] **7. Writing Conventions:** British/international English checked across all static pages (re-check whenever you add new text).
-- [ ] **8. Multimedia Elements (Optional):** Add project screenshots, concept maps, or conference photos with descriptive `alt` text.
+Then open [http://localhost:8000/](http://localhost:8000/) in your browser.
+
+---
+
+## Deployment & Custom Domain
+
+- **Hosting:** Deployed automatically via **GitHub Pages** from the `main` branch (`https://github.com/rabsss/Personal_website`).
+- **Custom Domain & HTTPS:** Configured via `CNAME` (`rabinapoudyal.com.np`) with **Cloudflare** DNS/HTTPS proxy in front of GitHub Pages.
+- **Asset Paths:** All stylesheets, scripts, JSON files, and media use relative paths with exact-case filenames for Linux/GitHub Pages compatibility.
+- **Browser Cache Note:** After pushing updates to `main`, wait 1–2 minutes for the GitHub Pages build (`pages build and deployment`) to finish, then perform a hard refresh (`Ctrl + F5` on Windows / `Cmd + Shift + R` on macOS) if a previously visited browser tab shows cached styles.
