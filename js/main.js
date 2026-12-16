@@ -9,6 +9,7 @@ document.addEventListener("DOMContentLoaded", function () {
   if (window.PortfolioSliders) window.PortfolioSliders.init();
   if (window.PortfolioLightbox) window.PortfolioLightbox.init();
   if (window.PortfolioMap) window.PortfolioMap.init();
+  if (window.PortfolioInteractions) window.PortfolioInteractions.init();
 
   document.querySelectorAll("[data-cv-download]").forEach(function (btn) {
     btn.addEventListener("click", async function (e) {

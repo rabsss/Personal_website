@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+  <script>document.documentElement.classList.add("js");</script>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Rabina Poudyal | Geomatics Engineer &amp; GeoData Science ePortfolio</title>
@@ -38,7 +39,7 @@
   </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Newsreader:opsz,wght@6..72,500;6..72,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..700&family=Figtree:wght@400..700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/tokens.css">
   <link rel="stylesheet" href="css/style.css">
   <link rel="stylesheet" href="css/components.css">
@@ -47,55 +48,39 @@
 <body>
   <a class="skip-link" href="#main-content">Skip to main content</a>
 
-  <header class="mobile-bar">
-    <a class="mobile-brand" href="index.html">Rabina Poudyal</a>
-    <button class="menu-btn" type="button" data-menu-toggle aria-controls="sidebar-nav" aria-expanded="false">Menu</button>
-  </header>
-
-  <div class="sidebar-backdrop" data-sidebar-backdrop></div>
-
-  <div class="site-shell">
-    <aside class="sidebar" id="sidebar-nav" data-sidebar aria-label="Primary navigation">
-      <div class="sidebar-profile">
-        <img class="sidebar-avatar" src="assets/images/profile-portrait.jpg" alt="Portrait of Rabina Poudyal">
-        <div class="sidebar-name">Rabina Poudyal</div>
-        <div class="sidebar-role">Geomatics Engineer | Geodata Science Master's Student</div>
-      </div>
-
-      <nav class="sidebar-nav">
+  <header class="site-header" data-site-header>
+    <div class="header-inner">
+      <a class="site-brand" href="#home" aria-label="Rabina Poudyal, back to top">Rabina</a>
+      <button class="nav-toggle" type="button" data-nav-toggle aria-controls="site-nav" aria-expanded="false">
+        <span class="nav-toggle-bars" aria-hidden="true"></span>
+        <span class="visually-hidden">Menu</span>
+      </button>
+      <nav class="site-nav" id="site-nav" data-site-nav aria-label="Primary">
         <ul class="nav-list">
-          <li><a class="nav-link is-active" href="index.html" aria-current="page">Home</a></li>
-          <li>
-            <a class="nav-link" href="cde-journey/index.html">CDE Journey</a>
-            <ul class="nav-sublist">
-              <li><a class="nav-sublink" href="cde-journey/semester-1.html">Semester 1</a></li>
-              <li><a class="nav-sublink" href="cde-journey/thesis.html">Master's Thesis</a></li>
-            </ul>
-          </li>
-          <li><a class="nav-link" href="previous-work/index.html">Previous Work</a></li>
-          <li><a class="nav-link" href="research/index.html">Research &amp; Publications</a></li>
-          <li><a class="nav-link" href="engagements/index.html">Conferences &amp; Engagements</a></li>
-          <li><a class="nav-link" href="certificates/index.html">Certificates</a></li>
-          <li><a class="nav-link" href="awards/index.html">Awards &amp; Recognition</a></li>
-          <li><a class="nav-link" href="skills/index.html">Skills</a></li>
-          <li><a class="nav-link" href="contact.html">Contact</a></li>
+          <li><a class="nav-link is-active" href="#home" aria-current="true">Home</a></li>
+          <li><a class="nav-link" href="#cde-journey">CDE Journey</a></li>
+          <li><a class="nav-link" href="#previous-work">Previous Work</a></li>
+          <li><a class="nav-link" href="#research">Research</a></li>
+          <li><a class="nav-link" href="#engagements">Engagements</a></li>
+          <li><a class="nav-link" href="#certificates">Certificates</a></li>
+          <li><a class="nav-link" href="#awards">Awards</a></li>
+          <li><a class="nav-link" href="#skills">Skills</a></li>
+          <li><a class="nav-link" href="#contact">Contact</a></li>
         </ul>
       </nav>
+    </div>
+  </header>
 
-      <div class="sidebar-foot">
-        Copernicus Master in Digital Earth
-      </div>
-    </aside>
-
-    <div class="main-wrap">
-      <main class="page-container" id="main-content">
+  <main id="main-content" tabindex="-1">
+    <section class="page-section page-section--home" id="home" aria-labelledby="home-title" data-reveal>
+      <div class="page-container">
         <!-- Redesigned Hero Panel: Introduction + Portrait & 2x2 Quick Links -->
         <section class="section">
           <div class="hero-panel">
             <div class="intro-grid">
               <div>
                 <span class="eyebrow">Academic &amp; Professional ePortfolio</span>
-                <h1 class="page-title">Hello, I&rsquo;m Rabina Poudyal</h1>
+                <h1 class="page-title" id="home-title">Hello, I&rsquo;m Rabina Poudyal</h1>
                 <p class="intro-descriptor">Geomatics Engineer &nbsp;|&nbsp; GIS &amp; Remote Sensing Specialist &nbsp;|&nbsp; Geodata Science Master&rsquo;s Student</p>
 
                 <p class="intro-bio">
@@ -103,8 +88,6 @@
                 </p>
 
                 <div class="btn-row">
-                  <a class="btn btn-primary" href="previous-work/index.html">Previous Work</a>
-                  <a class="btn btn-outline" href="certificates/index.html">Certificates</a>
                   <a class="btn btn-outline" href="assets/documents/Poudyal_Rabina_CV.pdf" data-cv-download="assets/documents/Poudyal_Rabina_CV.pdf" download>Download CV</a>
                 </div>
                 <p data-cv-status hidden style="margin-top: 0.65rem; font-size: 0.82rem; color: var(--color-muted);"></p>
@@ -112,32 +95,12 @@
 
               <aside class="portrait-card" aria-label="Portrait and quick links">
                 <img class="portrait-photo" src="assets/images/profile-portrait.jpg" alt="Rabina Poudyal at the FIG Regional Conference 2024 in Kathmandu">
-                <div class="quick-links-heading">Quick Links</div>
-                <ul class="quick-links-list">
-                  <li>
-                    <a class="quick-link-item" href="https://www.linkedin.com/in/rabina-poudyal/" target="_blank" rel="noopener">
-                      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
-                      <span>LinkedIn</span>
-                    </a>
-                  </li>
-                  <li>
-                    <a class="quick-link-item" href="https://github.com/rabsss" target="_blank" rel="noopener">
-                      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"/></svg>
-                      <span>GitHub</span>
-                    </a>
-                  </li>
-                  <li>
-                    <a class="quick-link-item" href="https://scholar.google.com/citations?user=l0q3UoMAAAAJ&hl=en" target="_blank" rel="noopener">
-                      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3L1 9l4 2.18v6L12 21l7-3.82v-6l2-1.09V17h2V9L12 3zm6.82 6L12 12.72 5.18 9 12 5.28 18.82 9zM17 15.99l-5 2.73-5-2.73v-3.72L12 15l5-2.73v3.72z"/></svg>
-                      <span>Google Scholar</span>
-                    </a>
-                  </li>
-                  <li>
-                    <a class="quick-link-item" href="mailto:poudyalrabina@gmail.com">
-                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
-                      <span>Email</span>
-                    </a>
-                  </li>
+                <div class="quick-links-heading" id="hero-profiles-heading">Quick Links</div>
+                <ul class="social-links" aria-labelledby="hero-profiles-heading">
+                  <li><a class="social-link social-link--linkedin" href="https://www.linkedin.com/in/rabina-poudyal/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn (opens in a new tab)" title="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg></a></li>
+                  <li><a class="social-link social-link--github" href="https://github.com/rabsss" target="_blank" rel="noopener noreferrer" aria-label="GitHub (opens in a new tab)" title="GitHub"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"/></svg></a></li>
+                  <li><a class="social-link social-link--scholar" href="https://scholar.google.com/citations?user=l0q3UoMAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer" aria-label="Google Scholar (opens in a new tab)" title="Google Scholar"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12 3L1 9l4 2.18v6L12 21l7-3.82v-6l2-1.09V17h2V9L12 3zm6.82 6L12 12.72 5.18 9 12 5.28 18.82 9zM17 15.99l-5 2.73-5-2.73v-3.72L12 15l5-2.73v3.72z"/></svg></a></li>
+                  <li><a class="social-link social-link--email" href="mailto:poudyalrabina@gmail.com" aria-label="Email poudyalrabina@gmail.com" title="Email"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 7l9 6 9-6" fill="none" stroke="currentColor" stroke-width="2"/></svg></a></li>
                 </ul>
               </aside>
             </div>
@@ -177,7 +140,7 @@
                 </a>
               </div>
               <div class="card-actions">
-                <a class="text-link" href="cde-journey/index.html">View CDE Journey &rarr;</a>
+                <a class="text-link" href="#cde-journey">View CDE Journey &rarr;</a>
               </div>
             </article>
 
@@ -209,30 +172,1245 @@
                 </a>
               </div>
               <div class="card-actions">
-                <a class="text-link" href="previous-work/index.html#projects-technical-work">Projects &amp; Technical Work &rarr;</a>
+                <a class="text-link" href="#projects-technical-work">Projects &amp; Technical Work &rarr;</a>
               </div>
             </article>
           </div>
         </section>
-      </main>
+      </div>
+    </section>
 
-      <footer class="site-footer">
-        <div class="footer-inner">
-          <span>&copy; 2026 Rabina Poudyal</span>
-          <div class="footer-links">
-            <a href="cde-journey/index.html">CDE Journey</a>
-            <a href="previous-work/index.html">Previous Work</a>
-            <a href="certificates/index.html">Certificates</a>
-            <a href="contact.html">Contact</a>
+    <section class="page-section" id="cde-journey" aria-labelledby="cde-journey-title" data-reveal>
+      <div class="page-container">
+        <!-- Four-Tab Semester Progression -->
+        <section class="section" id="semester-progression">
+          <span class="eyebrow">Copernicus Master in Digital Earth</span>
+          <h2 class="page-title" id="cde-journey-title">CDE Journey</h2>
+
+          <div class="mobility-track" role="navigation" aria-label="Semester progression tabs" style="margin-top: 1.25rem;">
+            <a class="mobility-step mobility-step--active" href="cde-journey/semester-1.html">
+              <span class="mobility-phase">Semester 1</span>
+              <span class="mobility-title">Semester 1</span>
+              <span class="mobility-place">Paris-Lodron University of Salzburg</span>
+              <span class="mobility-desc">Coursework, seminar presentations, and learning reflections.</span>
+              <span class="mobility-cta">Open Semester 1 &rarr;</span>
+            </a>
+
+            <a class="mobility-step" href="cde-journey/semester-2.html">
+              <span class="mobility-phase">Semester 2</span>
+              <span class="mobility-title">Semester 2</span>
+              <span class="mobility-place">Paris-Lodron University of Salzburg</span>
+              <span class="mobility-desc">Prepared space for Semester 2 coursework, labs, and reflections.</span>
+              <span class="mobility-cta">Open Semester 2 &rarr;</span>
+            </a>
+
+            <a class="mobility-step" href="cde-journey/semester-3.html">
+              <span class="mobility-phase">Semester 3</span>
+              <span class="mobility-title">Semester 3</span>
+              <span class="mobility-place">Universit&eacute; Bretagne Sud</span>
+              <span class="mobility-desc">Prepared space for GeoData Science (GeoDSc) specialisation coursework.</span>
+              <span class="mobility-cta">Open Semester 3 &rarr;</span>
+            </a>
+
+            <a class="mobility-step" href="cde-journey/thesis.html">
+              <span class="mobility-phase">Semester 4</span>
+              <span class="mobility-title">Semester 4 &amp; Master&rsquo;s Thesis</span>
+              <span class="mobility-place">Master&rsquo;s Thesis</span>
+              <span class="mobility-desc">Dedicated space for thesis research question, methodology, and findings.</span>
+              <span class="mobility-cta">Open Thesis Space &rarr;</span>
+            </a>
           </div>
-        </div>
-      </footer>
+
+          <!-- Official Logos Preserved Cleanly Below Semester Progression -->
+          <div class="cde-logos-footer" style="margin-top: 2rem;">
+            <div class="cde-logos-label">Funding Organisation, Programme &amp; Participating Consortium Partners</div>
+            <div class="cde-logos-grid" aria-label="Official European Union, CDE, and Partner University Logos">
+              <a class="cde-logo-item" href="https://erasmus-plus.ec.europa.eu/opportunities/opportunities-for-individuals/students/erasmus-mundus-joint-masters" target="_blank" rel="noopener" title="Co-funded by the European Union — Erasmus Mundus Joint Masters">
+                <img src="assets/logos/eu-cofunded.jpg" alt="Co-funded by the European Union">
+              </a>
+              <a class="cde-logo-item" href="https://www.master-cde.eu/" target="_blank" rel="noopener" title="Copernicus Master in Digital Earth Official Website">
+                <img src="assets/logos/cde-logo.jpg" alt="Copernicus Master in Digital Earth (CDE)">
+              </a>
+              <a class="cde-logo-item" href="https://www.plus.ac.at/" target="_blank" rel="noopener" title="Paris-Lodron University of Salzburg">
+                <img src="assets/logos/plus-salzburg.png" alt="Paris-Lodron University of Salzburg">
+              </a>
+              <a class="cde-logo-item" href="https://www.univ-ubs.fr/" target="_blank" rel="noopener" title="Université Bretagne Sud">
+                <img src="assets/logos/ubs-france.png" alt="Universite Bretagne Sud">
+              </a>
+            </div>
+            <p class="cde-attribution-line">
+              Co-funded by the European Union &bull; Erasmus Mundus Joint Master (EMJM) &ldquo;Copernicus Master in Digital Earth&rdquo;:
+              <a href="https://www.master-cde.eu/" target="_blank" rel="noopener">www.master-cde.eu</a>
+              &bull; GeoData Science track consortium partner: <a href="https://www.univ-ubs.fr/" target="_blank" rel="noopener">University of South Brittany (Universit&eacute; Bretagne Sud), France</a>.
+            </p>
+          </div>
+        </section>
+      </div>
+    </section>
+
+    <section class="page-section" id="previous-work" aria-labelledby="previous-work-title" data-reveal>
+      <div class="page-container">
+        <section class="section">
+          <span class="eyebrow">Experience &amp; Engineering</span>
+          <h2 class="page-title" id="previous-work-title">Previous Work</h2>
+        </section>
+
+        <!-- Professional Experience & Internships (Visual Organization Cards with Verified Logos & Links) -->
+        <section class="section" id="professional-experience">
+          <h3 class="subsection-title">Organisations &amp; Engineering Experience</h3>
+          <div class="grid-3">
+            <!-- Kathmandu Metropolitan City -->
+            <article class="card work-card">
+              <div class="org-card-head">
+                <span class="org-logo-frame">
+                  <img src="assets/logos/kmc-logo.png" alt="Kathmandu Metropolitan City official logo">
+                </span>
+                <div>
+                  <h4 class="card-title" style="margin-bottom:0.15rem;">GIS Engineer</h4>
+                  <a class="org-link-title" href="https://kathmandu.gov.np/" target="_blank" rel="noopener">Kathmandu Metropolitan City&nbsp;&nearr;</a>
+                  <div class="card-meta" style="margin:0.15rem 0 0;">Jan 2025 &ndash; Sept 2026 &bull; Kathmandu</div>
+                </div>
+              </div>
+              <ul class="clean-list" style="font-size:0.84rem; margin-bottom: 0.75rem;">
+                <li>GIS house numbering, GeoAI house digitisation research, GEE/HEC-RAS flood modelling &amp; Leaflet Web GIS.</li>
+              </ul>
+              <div class="org-subproject-box">
+                <div class="org-subproject-head">
+                  <div class="org-subproject-title">House Numbering System</div>
+                  <a class="org-subproject-github" href="https://github.com/rabsss/House-Numbering-System" target="_blank" rel="noopener noreferrer" aria-label="House Numbering System on GitHub (opens in a new tab)" title="GitHub repository"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"/></svg></a>
+                </div>
+                <p style="font-size:0.79rem;color:var(--color-muted);line-height:1.42;margin-bottom:0;">
+                  Metric-based house numbering using building locations and road distances along KMC road networks.
+                </p>
+              </div>
+            </article>
+
+            <!-- Genesis Consultancy Pvt. Ltd. -->
+            <article class="card work-card">
+              <div class="org-card-head">
+                <span class="org-logo-frame">
+                  <img src="assets/logos/genesis-logo.jpg" alt="Genesis Consultancy Pvt. Ltd. official logo">
+                </span>
+                <div>
+                  <h4 class="card-title" style="margin-bottom:0.15rem;">Geomatics Engineer</h4>
+                  <a class="org-link-title" href="https://www.genesis.com.np/" target="_blank" rel="noopener">Genesis Consultancy Pvt. Ltd.&nbsp;&nearr;</a>
+                  <div class="card-meta" style="margin:0.15rem 0 0;">Aug 2024 &ndash; Jan 2025 &bull; Kathmandu</div>
+                </div>
+              </div>
+              <ul class="clean-list" style="font-size:0.84rem;">
+                <li>Developed PHP Web GIS applications for the WASH project in Birendranagar.</li>
+                <li>Integrated municipal water and sanitation datasets into IMIS for evidence-based planning.</li>
+              </ul>
+            </article>
+
+            <!-- Kathmandu Living Labs (KLL) -->
+            <article class="card work-card">
+              <div class="org-card-head">
+                <span class="org-logo-frame">
+                  <img src="assets/logos/kll-logo.png" alt="Kathmandu Living Labs official logo">
+                </span>
+                <div>
+                  <h4 class="card-title" style="margin-bottom:0.15rem;">Geospatial Data Analyst Intern</h4>
+                  <a class="org-link-title" href="https://kathmandulivinglabs.org/" target="_blank" rel="noopener">Kathmandu Living Labs (KLL)&nbsp;&nearr;</a>
+                  <div class="card-meta" style="margin:0.15rem 0 0;">Mar &ndash; May 2024 &bull; Kathmandu</div>
+                </div>
+              </div>
+              <ul class="clean-list" style="font-size:0.84rem;">
+                <li>Designed the Light Map cartographic style for &ldquo;Baato&rdquo; applications.</li>
+                <li>Performed spatial location analysis for EV charging stations in Nepal.</li>
+              </ul>
+            </article>
+          </div>
+        </section>
+
+        <!-- Projects & Technical Work -->
+        <section class="section" id="projects-technical-work">
+          <h3 class="subsection-title">Projects &amp; Technical Work</h3>
+
+          <div class="filter-bar filter-bar--tabs" data-filter-group="projects" role="group" aria-label="Filter projects">
+            <button class="filter-btn is-active" type="button" data-filter="all" aria-pressed="true">All Projects</button>
+            <button class="filter-btn" type="button" data-filter="geoai" aria-pressed="false">GeoAI</button>
+            <button class="filter-btn" type="button" data-filter="hackathons" aria-pressed="false">Hackathons</button>
+            <button class="filter-btn" type="button" data-filter="geospatial" aria-pressed="false">Geospatial Projects</button>
+            <button class="filter-btn" type="button" data-filter="opensource" aria-pressed="false">Open Source</button>
+          </div>
+
+          <div class="project-grid" data-json-source="data/projects.json">
+            <article class="project-card" data-filter-target="projects" data-category="hackathons">
+              <div class="project-cover project-cover--photo"><img src="assets/images/vcsp-team-geovator.jpg" alt="Team Geovator, third place worldwide at the VCSP Hackathon 2025" loading="lazy" decoding="async"></div>
+              <div class="project-body">
+                <p class="project-meta">Dec 2025 &middot; VCSP Hackathon 2025 &middot; Third Place Worldwide</p>
+                <h4 class="project-title"><a class="project-link" href="previous-work/geoclimate.html">GeoClimate: Real-Time Hazard Simulation Tool</a></h4>
+                <p class="project-desc">Interactive land&ndash;climate risk simulation platform for dynamic flood and urban heat modelling.</p>
+                <p class="project-tags"><span class="visually-hidden">Tags: </span>Flood &amp; urban heat &middot; Hackathon</p>
+              </div>
+              <div class="project-actions">
+                <span class="project-more" aria-hidden="true">View project &rarr;</span>
+                <a class="project-github" href="https://github.com/rabsss/FIG-VCSP" target="_blank" rel="noopener noreferrer" aria-label="GeoClimate on GitHub (opens in a new tab)" title="GitHub repository"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"/></svg></a>
+              </div>
+            </article>
+
+            <article class="project-card" data-filter-target="projects" data-category="opensource">
+              <div class="project-cover" aria-hidden="true"><svg viewBox="0 0 400 220" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false" fill="none" xmlns="http://www.w3.org/2000/svg"><rect width="400" height="220" fill="#102D50"/><circle cx="315" cy="115" r="54" stroke="#1689B8" stroke-width="2" stroke-dasharray="5 4" fill="#1689B8" fill-opacity="0.14"/><circle cx="315" cy="115" r="14" fill="#E7A936"/><text x="24" y="54" fill="#E7A936" font-family="Figtree, sans-serif" letter-spacing="1" font-size="11.5" font-weight="700">OPEN SOURCE &bull; LAMBDANATIVE</text><text x="24" y="92" fill="#FFFFFF" font-family="Bricolage Grotesque, sans-serif" font-size="24" font-weight="700">GeoTrace</text><text x="24" y="118" fill="#CBD5E1" font-family="Figtree, sans-serif" font-size="13">Android GPS Logger</text><text x="24" y="176" fill="#7CC6E6" font-family="Figtree, sans-serif" letter-spacing="1" font-size="11">Supported by NLnet Foundation</text></svg></div>
+              <div class="project-body">
+                <p class="project-meta">Open source &middot; Supported by NLnet Foundation</p>
+                <h4 class="project-title"><a class="project-link" href="previous-work/geotrace.html">GeoTrace</a></h4>
+                <p class="project-desc">Open-source Android GPS logger with real-time coordinates, timestamps, local storage, and GIS export.</p>
+                <p class="project-tags"><span class="visually-hidden">Tags: </span>LambdaNative &middot; Scheme</p>
+              </div>
+              <div class="project-actions">
+                <span class="project-more" aria-hidden="true">View project &rarr;</span>
+                <a class="project-github" href="https://github.com/rabsss/GeoTrace" target="_blank" rel="noopener noreferrer" aria-label="GeoTrace on GitHub (opens in a new tab)" title="GitHub repository"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"/></svg></a>
+              </div>
+            </article>
+
+            <article class="project-card" data-filter-target="projects" data-category="geospatial">
+              <div class="project-cover" aria-hidden="true"><svg viewBox="0 0 400 220" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false" fill="none" xmlns="http://www.w3.org/2000/svg"><rect width="400" height="220" fill="#1E293B"/><circle cx="310" cy="60" r="80" fill="#E7A936" fill-opacity="0.22"/><path d="M0 165 Q100 135 205 160 T400 140 L400 220 L0 220 Z" fill="#E7A936" fill-opacity="0.25"/><text x="24" y="52" fill="#E7A936" font-family="Figtree, sans-serif" letter-spacing="1" font-size="11.5" font-weight="700">WOMEN+ IN GEOSPATIAL MENTORSHIP</text><text x="24" y="88" fill="#FFFFFF" font-family="Bricolage Grotesque, sans-serif" font-size="19" font-weight="700">Mumbai Urban Heat</text><text x="24" y="114" fill="#CBD5E1" font-family="Figtree, sans-serif" font-size="13">Landsat 8/9 &bull; Sentinel-2 &bull; GEE &bull; Fuzzy AHP</text></svg></div>
+              <div class="project-body">
+                <p class="project-meta">2025/2026 &middot; Women+ in Geospatial Mentorship</p>
+                <h4 class="project-title"><a class="project-link" href="https://storymaps.arcgis.com/stories/6990149ce1c04cd3ae4d35ffa744caa1" target="_blank" rel="noopener noreferrer">Mumbai Urban Heat Vulnerability Assessment in Global Context<span class="visually-hidden"> (opens in a new tab)</span></a></h4>
+                <p class="project-desc">Urban heat vulnerability study across Mumbai (2020&ndash;2025) using Google Earth Engine and Fuzzy AHP.</p>
+                <p class="project-tags"><span class="visually-hidden">Tags: </span>Google Earth Engine &middot; ArcGIS StoryMaps</p>
+              </div>
+              <div class="project-actions">
+                <span class="project-more" aria-hidden="true">View StoryMap &nearr;</span>
+              </div>
+            </article>
+
+            <article class="project-card" data-filter-target="projects" data-category="geoai,geospatial">
+              <div class="project-cover" aria-hidden="true"><svg viewBox="0 0 400 220" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false" fill="none" xmlns="http://www.w3.org/2000/svg"><rect width="400" height="220" fill="#EBF5FA"/><rect x="24" y="135" width="70" height="55" rx="6" fill="#1689B8" fill-opacity="0.22" stroke="#1689B8"/><rect x="115" y="120" width="70" height="70" rx="6" fill="#1689B8" fill-opacity="0.32" stroke="#1689B8"/><rect x="206" y="135" width="70" height="55" rx="6" fill="#102D50" fill-opacity="0.2" stroke="#102D50"/><text x="24" y="54" fill="#1689B8" font-family="Figtree, sans-serif" letter-spacing="1" font-size="12" font-weight="700">GEOAI &bull; U-NET SEGMENTATION</text><text x="24" y="90" fill="#102D50" font-family="Bricolage Grotesque, sans-serif" font-size="20" font-weight="700">U-Net Hazard Mapping</text></svg></div>
+              <div class="project-body">
+                <p class="project-meta">Aug 2025 &middot; UAV &amp; Multi-Source Satellite Data</p>
+                <h4 class="project-title"><a class="project-link" href="previous-work/flood-landslide-unet.html">Flood and Landslide Hazard Mapping (U-Net)</a></h4>
+                <p class="project-desc">Deep-learning U-Net segmentation combining UAV imagery and multi-source satellite data.</p>
+                <p class="project-tags"><span class="visually-hidden">Tags: </span>GeoAI &middot; U-Net</p>
+              </div>
+              <div class="project-actions">
+                <span class="project-more" aria-hidden="true">View project &rarr;</span>
+              </div>
+            </article>
+
+            <article class="project-card" data-filter-target="projects" data-category="hackathons">
+              <div class="project-cover project-cover--photo"><img src="assets/images/fmtm-hackathon-2023.jpg" alt="FMTM Hackathon certificate of appreciation for Most Creative Idea" loading="lazy" decoding="async"></div>
+              <div class="project-body">
+                <p class="project-meta">May 2023 &middot; NAXA, KLL, NGES, HOT &amp; Open Mapping AP-HUB</p>
+                <h4 class="project-title"><a class="project-link" href="previous-work/fmtm-hackathon.html">FMTM Hackathon &mdash; Task-Splitting Algorithm</a></h4>
+                <p class="project-desc">Field mapping task-splitting algorithm concept awarded &ldquo;Most Creative Idea&rdquo;.</p>
+                <p class="project-tags"><span class="visually-hidden">Tags: </span>Field mapping &middot; Hackathon</p>
+              </div>
+              <div class="project-actions">
+                <span class="project-more" aria-hidden="true">View project &rarr;</span>
+              </div>
+            </article>
+
+            <article class="project-card" data-filter-target="projects" data-category="geospatial">
+              <div class="project-cover" aria-hidden="true"><svg viewBox="0 0 400 220" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false" fill="none" xmlns="http://www.w3.org/2000/svg"><rect width="400" height="220" fill="#F6F9FC"/><path d="M0 165 C90 120, 180 185, 290 135 C340 112, 375 125, 400 115" stroke="#1689B8" stroke-width="2" fill="none"/><path d="M0 190 C100 145, 195 205, 305 160 C350 140, 380 150, 400 142" stroke="#102D50" stroke-width="1.5" stroke-dasharray="5 4" fill="none"/><text x="24" y="54" fill="#1689B8" font-family="Figtree, sans-serif" letter-spacing="1" font-size="12" font-weight="700">KAVREPALANCHOWK DISTRICT</text><text x="24" y="90" fill="#102D50" font-family="Bricolage Grotesque, sans-serif" font-size="20" font-weight="700">RUSLE Soil Erosion Model</text></svg></div>
+              <div class="project-body">
+                <p class="project-meta">Dec 2022 &middot; Kavrepalanchowk District</p>
+                <h4 class="project-title"><a class="project-link" href="previous-work/rusle-kavrepalanchowk.html">Soil Erosion Estimation Using RUSLE Model</a></h4>
+                <p class="project-desc">Quantitative soil-erosion estimation using the RUSLE model for sustainable land management.</p>
+                <p class="project-tags"><span class="visually-hidden">Tags: </span>RUSLE &middot; GIS modelling</p>
+              </div>
+              <div class="project-actions">
+                <span class="project-more" aria-hidden="true">View project &rarr;</span>
+              </div>
+            </article>
+
+            <article class="project-card" data-filter-target="projects" data-category="geospatial">
+              <div class="project-cover" aria-hidden="true"><svg viewBox="0 0 400 220" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false" fill="none" xmlns="http://www.w3.org/2000/svg"><rect width="400" height="220" fill="#F6F9FC"/><circle cx="300" cy="145" r="48" stroke="#1689B8" stroke-width="2" stroke-dasharray="4 4"/><circle cx="300" cy="145" r="18" fill="#1689B8" fill-opacity="0.25"/><text x="24" y="54" fill="#1689B8" font-family="Figtree, sans-serif" letter-spacing="1" font-size="12" font-weight="700">PALPA DISTRICT &bull; AHP + GIS</text><text x="24" y="90" fill="#102D50" font-family="Bricolage Grotesque, sans-serif" font-size="20" font-weight="700">Dumpsite Suitability (MCDA)</text></svg></div>
+              <div class="project-body">
+                <p class="project-meta">May 2022 &middot; Palpa District</p>
+                <h4 class="project-title"><a class="project-link" href="previous-work/dumpsite-mcda-palpa.html">Dumpsite Suitability Analysis Using MCDA</a></h4>
+                <p class="project-desc">Analytic Hierarchy Process (AHP) and Multi-Criteria Decision Analysis (MCDA) in GIS.</p>
+                <p class="project-tags"><span class="visually-hidden">Tags: </span>MCDA &middot; AHP</p>
+              </div>
+              <div class="project-actions">
+                <span class="project-more" aria-hidden="true">View project &rarr;</span>
+              </div>
+            </article>
+          </div>
+        </section>
+      </div>
+    </section>
+
+    <section class="page-section" id="research" aria-labelledby="research-title" data-reveal>
+      <div class="page-container">
+        <section class="section" id="research-overview">
+          <span class="eyebrow">Academic Output</span>
+          <h2 class="page-title" id="research-title">Research &amp; Publications</h2>
+
+          <!-- Research Interests (Positioned Prominence at Top) -->
+          <div id="research-interests" style="margin-top: 1rem;">
+            <h3 class="subsection-title" style="margin-bottom: 0.65rem;">Research Interests</h3>
+            <div class="badge-row" style="margin-bottom: 0;">
+              <span class="badge badge--blue">GeoAI</span>
+              <span class="badge badge--blue">Disaster Risk Reduction</span>
+              <span class="badge badge--blue">Geographic Information Systems (GIS)</span>
+              <span class="badge badge--blue">Remote Sensing &amp; Earth Observation</span>
+              <span class="badge badge--blue">LiDAR</span>
+              <span class="badge badge--blue">Flood &amp; Hazard Modelling</span>
+              <span class="badge badge--blue">Environmental Monitoring</span>
+            </div>
+          </div>
+        </section>
+
+        <!-- Publications (Minimal Compact Cards) -->
+        <section class="section" id="publications">
+          <h3 class="subsection-title">Publications</h3>
+          <div class="grid-2" data-json-source="data/publications.json">
+            <!-- Publication 1: Meghna Estuary (Bangladesh Maritime Journal) -->
+            <article class="project-card pub-card">
+              <div class="project-cover" aria-hidden="true"><svg viewBox="0 0 400 220" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <rect width="400" height="220" fill="#102D50"/>
+                  <path d="M0 145 Q95 110 190 148 T400 128 L400 220 L0 220 Z" fill="#1689B8" fill-opacity="0.34"/>
+                  <path d="M0 172 Q110 140 215 170 T400 156" stroke="#E7A936" stroke-width="2.4" fill="none"/>
+                  <text x="24" y="46" fill="#E7A936" font-family="Figtree, sans-serif" letter-spacing="1" font-size="12" font-weight="700">BANGLADESH MARITIME JOURNAL</text>
+                  <text x="24" y="80" fill="#FFFFFF" font-family="Bricolage Grotesque, sans-serif" font-size="19" font-weight="700">Meghna Estuary Water Quality</text>
+                  <text x="24" y="106" fill="#CBD5E1" font-family="Figtree, sans-serif" font-size="13">Landsat (1990&ndash;2023) &bull; CCME-WQI &bull; PCA</text>
+                </svg></div>
+              <div class="project-body">
+                <h4 class="project-title"><a class="project-link" href="https://doi.org/10.70279/bmj-v1-1099" target="_blank" rel="noopener noreferrer">Monsoon-Driven Variability and Long-Term Monitoring of Estuarine Water Quality in the Meghna Estuary, Coastal Bangladesh, Using Geospatial Techniques<span class="visually-hidden"> (opens in a new tab)</span></a></h4>
+                <p class="pub-authors">Khan Mohammad Ibtehal, Md Ashikur Rahman, Sheikh Fahim Faysal Sowrav, Mohammad Azharul Islam, <strong>Rabina Poudyal</strong></p>
+                <p class="project-desc">Remote sensing and GIS-based seasonal and long-term estuarine water quality assessment (1990&ndash;2023).</p>
+              </div>
+              <div class="project-actions">
+                <span class="project-more" aria-hidden="true">View DOI &nearr;</span>
+              </div>
+            </article>
+
+            <!-- Publication 2: Coral Reefs -->
+            <article class="project-card pub-card">
+              <div class="project-cover pub-cover--figure"><img loading="lazy" decoding="async" src="assets/images/coral-reefs-map.jpg" alt="Supervised classification maps of coral reefs using Random Forest, SVM, and CART"></div>
+              <div class="project-body">
+                <h4 class="project-title"><a class="project-link" href="https://doi.org/10.1016/j.rsase.2026.101976" target="_blank" rel="noopener noreferrer">Assessing Coral Reef Changes through Supervised Classification and Correlating It with SST and Chlorophyll-A<span class="visually-hidden"> (opens in a new tab)</span></a></h4>
+                <p class="pub-authors">A. K. Bhomi, Y. R. Kawar, P. Prajuli, <strong>R. Poudyal</strong>, P. K. Upadhyay</p>
+                <p class="project-desc">Supervised ML coral reef mapping correlated with ARIMA Sea Surface Temperature and Chlorophyll-A trends.</p>
+              </div>
+              <div class="project-actions">
+                <span class="project-more" aria-hidden="true">View DOI &nearr;</span>
+              </div>
+            </article>
+
+            <!-- Publication 3: Mekong River NDTI -->
+            <article class="project-card pub-card">
+              <div class="project-cover" aria-hidden="true"><svg viewBox="0 0 400 220" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <rect width="400" height="220" fill="#EBF5FA"/>
+                  <path d="M0 135 C85 95, 145 168, 235 122 C305 88, 355 130, 400 108 L400 220 L0 220 Z" fill="#1689B8" fill-opacity="0.22"/>
+                  <path d="M0 155 C90 118, 160 182, 250 140 C320 110, 365 145, 400 130" stroke="#1689B8" stroke-width="3" fill="none"/>
+                  <path d="M0 176 C95 145, 165 196, 260 162 C330 136, 370 165, 400 154" stroke="#102D50" stroke-width="2" stroke-dasharray="6 5" fill="none"/>
+                  <text x="24" y="42" fill="#102D50" font-family="Bricolage Grotesque, sans-serif" font-size="14" font-weight="700">Mekong River &bull; Chiang Rai Reach</text>
+                  <text x="24" y="64" fill="#1689B8" font-family="Figtree, sans-serif" letter-spacing="1" font-size="12">Sentinel-2 NDTI Baseline (2019&ndash;2024)</text>
+                </svg></div>
+              <div class="project-body">
+                <h4 class="project-title"><a class="project-link" href="https://scholar.google.com/citations?user=l0q3UoMAAAAJ&hl=en" target="_blank" rel="noopener noreferrer">Monitoring Water Turbidity in the Chiang Rai Reach of the Mekong River Using Sentinel-2 NDTI<span class="visually-hidden"> (opens in a new tab)</span></a></h4>
+                <p class="pub-authors">J. Nontapon, P. Kummuang, N. Srihanu, A. K. Bhomi, R. Shrestha, <strong>R. Poudyal</strong> et al.</p>
+                <p class="project-desc">Multi-temporal Sentinel-2 NDTI turbidity monitoring in the upper Mekong River (2019&ndash;2024).</p>
+              </div>
+              <div class="project-actions">
+                <span class="project-more" aria-hidden="true">View on Google Scholar &nearr;</span>
+              </div>
+            </article>
+
+            <!-- Publication 4: Kathmandu LULC -->
+            <article class="project-card pub-card">
+              <div class="project-cover pub-cover--figure"><img loading="lazy" decoding="async" src="assets/images/kathmandu-lulc-map.jpg" alt="NDVI and NDBI spatial maps of Kathmandu District across 2013, 2016, and 2021"></div>
+              <div class="project-body">
+                <h4 class="project-title"><a class="project-link" href="https://www.nepjol.info/index.php/NJG/article/view/66045" target="_blank" rel="noopener noreferrer">Assessing the Impact of Urban Expansion on Forest Cover Using LULC Maps, NDVI, and NDBI<span class="visually-hidden"> (opens in a new tab)</span></a></h4>
+                <p class="pub-authors">A. K. Bhomi, <strong>R. Poudyal</strong>, S. K. Tolange, S. Chaudhary</p>
+                <p class="project-desc">Landsat 8 LULC, NDVI, and NDBI assessment of built-up expansion and forest loss in Kathmandu District.</p>
+              </div>
+              <div class="project-actions">
+                <span class="project-more" aria-hidden="true">View Publication &nearr;</span>
+              </div>
+            </article>
+          </div>
+        </section>
+      </div>
+    </section>
+
+    <section class="page-section" id="engagements" aria-labelledby="engagements-title" data-reveal>
+      <div class="page-container">
+        <section class="section">
+          <span class="eyebrow">Academic &amp; Geospatial Exchange</span>
+          <h2 class="page-title" id="engagements-title">Conferences &amp; Engagements</h2>
+        </section>
+
+        <!-- 1. Conferences & Presentations -->
+        <section class="section" id="conferences-presentations" data-json-source="data/engagements.json">
+          <h3 class="subsection-title">Conferences &amp; Presentations</h3>
+          <div class="project-grid">
+            <!-- State of the Map Asia 2024 -->
+            <article class="project-card event-card">
+              <div class="project-cover" aria-hidden="true"><svg viewBox="0 0 400 240" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <rect width="400" height="240" fill="#102D50"/>
+                  <circle cx="340" cy="48" r="70" fill="#1689B8" fill-opacity="0.22"/>
+                  <text x="22" y="84" fill="#E7A936" font-family="Figtree, sans-serif" letter-spacing="1" font-size="12" font-weight="700">DEC 2024 &bull; COX&apos;S BAZAR, BANGLADESH</text>
+                  <text x="22" y="118" fill="#FFFFFF" font-family="Bricolage Grotesque, sans-serif" font-size="20" font-weight="700">State of the Map Asia 2024</text>
+                  <text x="22" y="146" fill="#CBD5E1" font-family="Figtree, sans-serif" font-size="12.5">Speaker &bull; Charting New Paths</text>
+                </svg></div>
+              <div class="project-body">
+                <p class="project-meta">December 2024 &middot; Cox&rsquo;s Bazar, Bangladesh</p>
+                <h4 class="project-title"><a class="project-link" href="https://www.openstreetmap.org/user/Rabina%20Poudyal/diary/405811" target="_blank" rel="noopener noreferrer">State of the Map Asia 2024<span class="visually-hidden"> (opens in a new tab)</span></a></h4>
+                <p class="event-role">Role: Speaker &middot; OpenStreetMap Asia</p>
+                <p class="project-desc">Shared insights on how OpenStreetMap improves accessibility to essential services for women in marginalised communities, alongside workshops applied to municipal WASH mapping.</p>
+              </div>
+              <div class="project-actions">
+                <span class="project-more" aria-hidden="true">Read My SotM Asia Experience &nearr;</span>
+              </div>
+            </article>
+
+            <!-- FIG Regional Conference 2024 (No personal photo in banner) -->
+            <article class="project-card event-card">
+              <div class="project-cover" aria-hidden="true"><svg viewBox="0 0 400 240" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <rect width="400" height="240" fill="#102D50"/>
+                  <circle cx="340" cy="48" r="70" fill="#E7A936" fill-opacity="0.2"/>
+                  <text x="22" y="84" fill="#E7A936" font-family="Figtree, sans-serif" letter-spacing="1" font-size="12" font-weight="700">NOV 2024 &bull; KATHMANDU, NEPAL</text>
+                  <text x="22" y="118" fill="#FFFFFF" font-family="Bricolage Grotesque, sans-serif" font-size="19.5" font-weight="700">FIG Regional Conference 2024</text>
+                  <text x="22" y="146" fill="#CBD5E1" font-family="Figtree, sans-serif" font-size="12.5">Presenter &bull; Coral Reefs, SST &amp; Chlorophyll-A</text>
+                </svg></div>
+              <div class="project-body">
+                <p class="project-meta">November 2024 &middot; Kathmandu, Nepal</p>
+                <h4 class="project-title"><a class="project-link" href="#research">FIG Regional Conference 2024</a></h4>
+                <p class="event-role">Role: Presenter &middot; Scholarship-Funded</p>
+                <p class="project-desc"><strong>Talk:</strong> &ldquo;Monitoring Coral Reefs and Correlating it with SST and Chlorophyll-A&rdquo;.</p>
+              </div>
+              <div class="project-actions">
+                <span class="project-more" aria-hidden="true">View Related Research &rarr;</span>
+              </div>
+            </article>
+
+            <!-- State of the Map 2024 (Global SotM) -->
+            <article class="project-card event-card">
+              <div class="project-cover" aria-hidden="true"><svg viewBox="0 0 400 240" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <rect width="400" height="240" fill="#1689B8"/>
+                  <circle cx="340" cy="48" r="70" fill="#102D50" fill-opacity="0.28"/>
+                  <text x="22" y="84" fill="#FFF3D1" font-family="Figtree, sans-serif" letter-spacing="1" font-size="12" font-weight="700">SEPT 2024 &bull; NAIROBI, KENYA</text>
+                  <text x="22" y="118" fill="#FFFFFF" font-family="Bricolage Grotesque, sans-serif" font-size="20" font-weight="700">State of the Map 2024</text>
+                  <text x="22" y="146" fill="#EBF5FA" font-family="Figtree, sans-serif" font-size="12.5">Co-Presenter (&ldquo;OSM: Spectrum&rdquo;) &bull; OSMF Grant</text>
+                </svg></div>
+              <div class="project-body">
+                <p class="project-meta">September 2024 &middot; Nairobi, Kenya</p>
+                <h4 class="project-title"><a class="project-link" href="https://www.openstreetmap.org/user/Rabina%20Poudyal/diary/405810" target="_blank" rel="noopener noreferrer">State of the Map 2024 (Global SotM)<span class="visually-hidden"> (opens in a new tab)</span></a></h4>
+                <p class="event-role">Role: Co-Presenter with Pragya Pant &middot; OSMF Travel Grant</p>
+                <p class="project-desc">First global OSM conference with OpenStreetMap Foundation travel grant support; co-presented &ldquo;OSM: Spectrum&rdquo; on diverse mapping practices and inclusivity in Nepal.</p>
+              </div>
+              <div class="project-actions">
+                <span class="project-more" aria-hidden="true">Read My SotM Experience &nearr;</span>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <!-- 2. Workshops -->
+        <section class="section" id="workshops">
+          <h3 class="subsection-title">Workshops</h3>
+          <div class="project-grid">
+            <!-- 2025 Advanced Institute on Natural Hazards -->
+            <article class="project-card gallery-card" tabindex="0"
+              data-lightbox-title="2025 Advanced Institute on Natural Hazards"
+              data-lightbox-meta="Bohol, Philippines • July 7–11, 2025 • IRDR ICoE-Taipei & Academia Sinica"
+              data-lightbox-desc="Certificate of Attendance for the 2025 Advanced Institute on Natural Hazards in Western Pacific Islands (7–11 July 2025, Bohol, Philippines)."
+              data-lightbox-img="assets/certificates/ai-natural-hazards-2025.jpg"
+              data-lightbox-alt="Certificate of Attendance — 2025 Advanced Institute on Natural Hazards, Bohol, Philippines"
+              data-lightbox-file="assets/certificates/ai-natural-hazards-2025.jpg"
+              data-lightbox-file-label="Open Certificate"
+              data-lightbox-page="previous-work/flood-landslide-unet.html"
+              data-lightbox-page-label="Hazard Mapping Work">
+              <div class="project-cover pub-cover--figure">
+                <img src="assets/certificates/ai-natural-hazards-2025.jpg" alt="2025 Advanced Institute on Natural Hazards Certificate" loading="lazy">
+              </div>
+              <div class="project-body">
+                <p class="project-meta">July 7&ndash;11, 2025 &middot; Bohol, Philippines</p>
+                <h4 class="project-title">2025 Advanced Institute on Natural Hazards</h4>
+                <p class="project-desc">Funded Participant &bull; Natural Hazards in Western Pacific Islands (IRDR ICoE-Taipei).</p>
+              </div>
+              <div class="project-actions">
+                <span class="project-more" aria-hidden="true">Open Certificate &rarr;</span>
+              </div>
+            </article>
+
+            <!-- 5th FIG Young Surveyors Network Asia & Pacific Meeting -->
+            <article class="project-card gallery-card" tabindex="0"
+              data-lightbox-title="5th FIG Young Surveyors Network Asia and the Pacific Meeting"
+              data-lightbox-meta="LMTC Dhulikhel, Nepal • November 13, 2024 • FIG YSN & LMTC"
+              data-lightbox-desc="Certificate of Attendance for participating in the 5th FIG Young Surveyors Network Asia and the Pacific Meeting held at the Land Management Training Center, Dhulikhel."
+              data-lightbox-img="assets/certificates/fig-ysn-2024.jpg"
+              data-lightbox-alt="Certificate of Attendance — 5th FIG Young Surveyors Network Asia and the Pacific Meeting"
+              data-lightbox-file="assets/certificates/fig-ysn-2024.jpg"
+              data-lightbox-file-label="Open Certificate">
+              <div class="project-cover pub-cover--figure">
+                <img src="assets/certificates/fig-ysn-2024.jpg" alt="5th FIG Young Surveyors Network Asia and Pacific Meeting Certificate" loading="lazy">
+              </div>
+              <div class="project-body">
+                <p class="project-meta">Nov 13, 2024 &middot; Dhulikhel, Nepal</p>
+                <h4 class="project-title">5th FIG Young Surveyors Asia &amp; Pacific Meeting</h4>
+                <p class="project-desc">Jointly organised by the Land Management Training Center (LMTC) and FIG Young Surveyors Network.</p>
+              </div>
+              <div class="project-actions">
+                <span class="project-more" aria-hidden="true">Open Certificate &rarr;</span>
+              </div>
+            </article>
+
+            <!-- Mapillary & OSM Tracker Training + Additional Workshops -->
+            <article class="project-card gallery-card" tabindex="0"
+              data-lightbox-title="Mapillary and OSM Tracker Training"
+              data-lightbox-meta="July 21, 2022 • GES, Open Mapping Hub Asia-Pacific, OSM Nepal & KLL"
+              data-lightbox-desc="Certificate of Participation for completing the Mapillary and OSM Tracker training held on July 21, 2022."
+              data-lightbox-img="assets/certificates/mapillary-osm-2022.jpg"
+              data-lightbox-alt="Certificate of Participation — Mapillary and OSM Tracker training"
+              data-lightbox-file="assets/certificates/mapillary-osm-2022.jpg"
+              data-lightbox-file-label="Open Certificate">
+              <div class="project-cover pub-cover--figure">
+                <img src="assets/certificates/mapillary-osm-2022.jpg" alt="Mapillary and OSM Tracker Training Certificate" loading="lazy">
+              </div>
+              <div class="project-body">
+                <p class="project-meta">July 21, 2022 &middot; OSM Training</p>
+                <h4 class="project-title">Mapillary &amp; OSM Tracker Training</h4>
+                <p class="project-desc">Organised by GES and supported by Open Mapping Hub Asia-Pacific, OSM Nepal, and KLL.</p>
+              </div>
+              <div class="project-actions">
+                <span class="project-more" aria-hidden="true">Open Certificate &rarr;</span>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <!-- 3. Summer Schools -->
+        <section class="section" id="summer-schools">
+          <h3 class="subsection-title">Summer Schools</h3>
+          <div class="project-grid">
+            <!-- Wuhan / IGSS 2024 -->
+            <article class="project-card gallery-card" tabindex="0"
+              data-lightbox-title="2024 International GeoInformatics Summer School (IGSS) — Wuhan University"
+              data-lightbox-meta="Wuhan, China • July 2024 • Certificate of Achievement"
+              data-lightbox-desc="Certificate of Achievement for the Wuhan University Luojia Global Summer School (International GeoInformatics Summer School 2024) in Wuhan, China."
+              data-lightbox-img="assets/certificates/china-summerschool-2024.jpg"
+              data-lightbox-alt="Wuhan University Luojia Global Summer School Certificate of Achievement"
+              data-lightbox-file="assets/certificates/china-summerschool-2024.jpg"
+              data-lightbox-file-label="Open Certificate"
+              data-lightbox-page="research/index.html"
+              data-lightbox-page-label="Kathmandu LULC Paper">
+              <div class="project-cover pub-cover--figure">
+                <img src="assets/certificates/china-summerschool-2024.jpg" alt="Wuhan University Luojia Global Summer School Certificate" loading="lazy">
+              </div>
+              <div class="project-body">
+                <p class="project-meta">June&ndash;July 2024 &middot; Wuhan, China</p>
+                <h4 class="project-title">2024 International GeoInformatics Summer School (IGSS)</h4>
+                <p class="project-desc"><strong>Presentation:</strong> Urban expansion &amp; forest cover (LULC, NDVI, NDBI) &bull; Wuhan University Luojia Global Summer School.</p>
+              </div>
+              <div class="project-actions">
+                <span class="project-more" aria-hidden="true">Open Certificate &rarr;</span>
+              </div>
+            </article>
+
+            <!-- CLIGEOS-2024 -->
+            <article class="project-card gallery-card" tabindex="0"
+              data-lightbox-title="CLImbing for CLImate GEOspatial School (CLIGEOS-2024)"
+              data-lightbox-meta="Annapurna-3, Lumle, Nepal • April 7–11, 2024 • ISPRS, LJ University, Univ. of Udine & CSSGS"
+              data-lightbox-desc="Certificate of Participation in CLIGEOS-2024 held at Annapurna-3, Lumle, Nepal (April 7–11, 2024)."
+              data-lightbox-img="assets/certificates/cligeos-2024.jpg"
+              data-lightbox-alt="Certificate of Participation — CLIGEOS-2024 Annapurna-3, Lumle, Nepal"
+              data-lightbox-file="assets/certificates/cligeos-2024.jpg"
+              data-lightbox-file-label="Open Certificate">
+              <div class="project-cover pub-cover--figure">
+                <img src="assets/certificates/cligeos-2024.jpg" alt="CLIGEOS-2024 Certificate of Participation" loading="lazy">
+              </div>
+              <div class="project-body">
+                <p class="project-meta">April 7&ndash;11, 2024 &middot; Lumle, Nepal</p>
+                <h4 class="project-title">CLImbing for CLImate GEOspatial School (CLIGEOS-2024)</h4>
+                <p class="project-desc">Organised by ISPRS Student Consortium, LJ University, Universit&agrave; degli Studi di Udine &amp; CSSGS.</p>
+              </div>
+              <div class="project-actions">
+                <span class="project-more" aria-hidden="true">Open Certificate &rarr;</span>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <!-- 4. Volunteer & Community Engagement -->
+        <section class="section" id="volunteer-community-engagement">
+          <h3 class="subsection-title">Volunteer &amp; Community Engagement</h3>
+
+          <!-- OpenStreetMap Profile & Community Involvement -->
+          <div class="osm-profile-banner">
+            <div class="osm-profile-head">
+              <span class="osm-icon-badge" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M12 22s8-4.5 8-11.8A8 8 0 0 0 4 10.2C4 17.5 12 22 12 22z"/>
+                  <circle cx="12" cy="10" r="3"/>
+                </svg>
+              </span>
+              <div>
+                <h4 class="osm-profile-title">OpenStreetMap &amp; Open Mapping Asia-Pacific</h4>
+                <p class="osm-profile-text">
+                  Active OpenStreetMap contributor and participant in OpenStreetMap Asia-Pacific community initiatives.
+                </p>
+              </div>
+            </div>
+            <a class="osm-profile-link" href="https://www.openstreetmap.org/user/Rabina%20Poudyal" target="_blank" rel="noopener noreferrer">OpenStreetMap Profile &nearr;<span class="visually-hidden"> (opens in a new tab)</span></a>
+          </div>
+
+          <div class="project-grid">
+            <!-- Banepa OSM Booster Grant -->
+            <article class="project-card gallery-card" tabindex="0"
+              data-lightbox-title="Mapping Banepa Municipality in OSM (Booster Grant Project)"
+              data-lightbox-meta="Feb – Oct 2022 • Geomatics Engineering Society, HOT Asia-Pacific, OSM Nepal & KLL"
+              data-lightbox-desc="Active Member contributing to Mapping Banepa Municipality in OSM and its Application in Mitigating Effects of Urbanization (Urban Rooftop Farming Booster Grant Project)."
+              data-lightbox-img="assets/certificates/ges-banepa-osm-2022.jpg"
+              data-lightbox-alt="Certificate of Appreciation — Banepa OSM Booster Grant Project"
+              data-lightbox-file="assets/certificates/ges-banepa-osm-2022.jpg"
+              data-lightbox-file-label="Open Certificate">
+              <div class="project-cover pub-cover--figure">
+                <img src="assets/certificates/ges-banepa-osm-2022.jpg" alt="Banepa OSM Booster Grant Certificate of Appreciation" loading="lazy">
+              </div>
+              <div class="project-body">
+                <p class="project-meta">Feb &ndash; Oct 2022 &middot; Active Member</p>
+                <h4 class="project-title">Banepa OSM &amp; Urban Rooftop Mapping Project</h4>
+                <p class="project-desc">Booster Grant Project led by Geomatics Engineering Society with HOT Asia-Pacific, OSM Nepal, and KLL.</p>
+              </div>
+              <div class="project-actions">
+                <span class="project-more" aria-hidden="true">Open Certificate &rarr;</span>
+              </div>
+            </article>
+
+            <!-- NEPGEOM 2023 Organizer -->
+            <article class="project-card gallery-card" tabindex="0"
+              data-lightbox-title="NEPGEOM 2023 — Event Organizer"
+              data-lightbox-meta="2023 • Kathmandu University & Geomatics Engineering Society (GES 2022–23)"
+              data-lightbox-desc="Certificate of Appreciation for serving as an organizer in NEPGEOM 2023."
+              data-lightbox-img="assets/certificates/nepgeom-2023.jpg"
+              data-lightbox-alt="NEPGEOM 2023 Organizer Certificate of Appreciation"
+              data-lightbox-file="assets/certificates/nepgeom-2023.jpg"
+              data-lightbox-file-label="Open Certificate">
+              <div class="project-cover pub-cover--figure">
+                <img src="assets/certificates/nepgeom-2023.jpg" alt="NEPGEOM 2023 Organizer Certificate" loading="lazy">
+              </div>
+              <div class="project-body">
+                <p class="project-meta">2023 &middot; Kathmandu University</p>
+                <h4 class="project-title">NEPGEOM 2023 &mdash; Organizer</h4>
+                <p class="project-desc">Organising committee member with Geomatics Engineering Society (GES 2022&ndash;23).</p>
+              </div>
+              <div class="project-actions">
+                <span class="project-more" aria-hidden="true">Open Certificate &rarr;</span>
+              </div>
+            </article>
+
+            <!-- GES Executive Member 2021-22 -->
+            <article class="project-card gallery-card" tabindex="0"
+              data-lightbox-title="Geomatics Engineering Society — Executive Member (2021–22)"
+              data-lightbox-meta="2021–2022 • Kathmandu University, Department of Geomatics Engineering"
+              data-lightbox-desc="Certificate of Appreciation for serving as an Executive Member of the Geomatics Engineering Society during 2021–22."
+              data-lightbox-img="assets/certificates/ges-executive-2021-22.jpg"
+              data-lightbox-alt="Geomatics Engineering Society Executive Member Certificate"
+              data-lightbox-file="assets/certificates/ges-executive-2021-22.jpg"
+              data-lightbox-file-label="Open Certificate">
+              <div class="project-cover pub-cover--figure">
+                <img src="assets/certificates/ges-executive-2021-22.jpg" alt="GES Executive Member 2021-22 Certificate" loading="lazy">
+              </div>
+              <div class="project-body">
+                <p class="project-meta">2021&ndash;2022 &middot; Kathmandu University</p>
+                <h4 class="project-title">Geomatics Engineering Society &mdash; Executive Member</h4>
+                <p class="project-desc">Department of Geomatics Engineering student society executive leadership term.</p>
+              </div>
+              <div class="project-actions">
+                <span class="project-more" aria-hidden="true">Open Certificate &rarr;</span>
+              </div>
+            </article>
+
+            <!-- NGES General Member -->
+            <article class="project-card gallery-card" tabindex="0"
+              data-lightbox-title="Nepal Geomatics Engineering Society (NGES) — General Member"
+              data-lightbox-meta="Issued May 3, 2025 • Nepal Geomatics Engineering Society"
+              data-lightbox-desc="Registered as a General Member of the Nepal Geomatics Engineering Society (NGES)."
+              data-lightbox-img="assets/certificates/nges-membership-2025.jpg"
+              data-lightbox-alt="Nepal Geomatics Engineering Society General Membership Certificate"
+              data-lightbox-file="assets/certificates/nges-membership-2025.jpg"
+              data-lightbox-file-label="Open Certificate">
+              <div class="project-cover pub-cover--figure">
+                <img src="assets/certificates/nges-membership-2025.jpg" alt="NGES Membership Certificate" loading="lazy">
+              </div>
+              <div class="project-body">
+                <p class="project-meta">May 3, 2025 &middot; Professional Membership</p>
+                <h4 class="project-title">Nepal Geomatics Engineering Society (NGES)</h4>
+                <p class="project-desc">Registered General Member (Er. Rabina Poudyal).</p>
+              </div>
+              <div class="project-actions">
+                <span class="project-more" aria-hidden="true">Open Certificate &rarr;</span>
+              </div>
+            </article>
+          </div>
+        </section>
+      </div>
+    </section>
+
+    <section class="page-section" id="certificates" aria-labelledby="certificates-title" data-reveal>
+      <div class="page-container">
+        <section class="section">
+          <span class="eyebrow">Verified Credentials (11)</span>
+          <h2 class="page-title" id="certificates-title">Certificates</h2>
+          <p class="lead">
+            Select any certificate card to view the full preview, credential metadata, or original file.
+          </p>
+
+
+          <div class="project-grid">
+            <!-- 1. GES Mapping Week 2025 Trainer -->
+            <article class="project-card gallery-card" tabindex="0"
+              data-lightbox-title="Certificate of Trainer — GES Mapping Week 2025"
+              data-lightbox-meta="TomTom & Geomatics Engineering Society (GES) • April 22, 2025"
+              data-lightbox-desc="Recognised for facilitating training sessions and guiding participants during GES Mapping Week 2025 at Kathmandu University, Nepal."
+              data-lightbox-img="assets/certificates/ges-tomtom-osm-trainer.jpg"
+              data-lightbox-alt="Certificate of Trainer awarded to Rabina Poudyal for GES Mapping Week 2025"
+              data-lightbox-file="assets/certificates/ges-tomtom-osm-trainer.jpg"
+              data-lightbox-file-label="Open Full Image">
+              <div class="project-cover pub-cover--figure">
+                <img src="assets/certificates/ges-tomtom-osm-trainer.jpg" alt="Certificate of Trainer for GES Mapping Week 2025" loading="lazy">
+              </div>
+              <div class="project-body">
+                <p class="project-meta">April 22, 2025 &middot; Kathmandu University</p>
+                <h3 class="project-title">Certificate of Trainer &mdash; GES Mapping Week 2025</h3>
+                <p class="event-role">TomTom &amp; Geomatics Engineering Society (GES)</p>
+              </div>
+              <div class="project-actions">
+                <a class="project-more" href="assets/certificates/ges-tomtom-osm-trainer.jpg" target="_blank" rel="noopener noreferrer">Open Original Image &nearr;<span class="visually-hidden"> (opens in a new tab)</span></a>
+              </div>
+            </article>
+
+            <!-- 2. Women+ in Geospatial Mentorship 2025/2026 -->
+            <article class="project-card gallery-card" tabindex="0"
+              data-lightbox-title="Mentorship Completion Certificate — 2025/2026"
+              data-lightbox-meta="Women+ in Geospatial • 2025/2026"
+              data-lightbox-desc="Certificate of completion for participating in and successfully completing the Women+ in Geospatial Mentorship Programme 2025/2026."
+              data-lightbox-img="assets/certificates/women-in-geospatial-mentorship-preview.png"
+              data-lightbox-alt="Women+ in Geospatial Mentorship Completion Certificate"
+              data-lightbox-file="assets/certificates/women-in-geospatial-mentorship.pdf"
+              data-lightbox-file-label="Open Original PDF">
+              <div class="project-cover pub-cover--figure">
+                <img src="assets/certificates/women-in-geospatial-mentorship-preview.png" alt="Women+ in Geospatial Mentorship Completion Certificate" loading="lazy">
+              </div>
+              <div class="project-body">
+                <p class="project-meta">2025/2026 &middot; Mentorship</p>
+                <h3 class="project-title">Women+ in Geospatial Mentorship Programme</h3>
+                <p class="event-role">Women+ in Geospatial</p>
+              </div>
+              <div class="project-actions">
+                <a class="project-more" href="assets/certificates/women-in-geospatial-mentorship.pdf" target="_blank" rel="noopener noreferrer">Open Original PDF &nearr;<span class="visually-hidden"> (opens in a new tab)</span></a>
+              </div>
+            </article>
+
+            <!-- 3. DataCamp: Understanding Machine Learning -->
+            <article class="project-card gallery-card" tabindex="0"
+              data-lightbox-title="Understanding Machine Learning"
+              data-lightbox-meta="DataCamp (#38,606,595) • March 03, 2025 • 2 Hours"
+              data-lightbox-desc="Statement of Accomplishment (#38,606,595) from DataCamp for completing Understanding Machine Learning."
+              data-lightbox-img="assets/certificates/datacamp-understanding-ml-preview.png"
+              data-lightbox-alt="DataCamp Understanding Machine Learning Statement of Accomplishment"
+              data-lightbox-file="assets/certificates/datacamp-understanding-ml.pdf"
+              data-lightbox-file-label="Open Original PDF">
+              <div class="project-cover pub-cover--figure">
+                <img src="assets/certificates/datacamp-understanding-ml-preview.png" alt="DataCamp Understanding Machine Learning certificate" loading="lazy">
+              </div>
+              <div class="project-body">
+                <p class="project-meta">March 03, 2025 &middot; #38,606,595</p>
+                <h3 class="project-title">Understanding Machine Learning</h3>
+                <p class="event-role">DataCamp</p>
+              </div>
+              <div class="project-actions">
+                <a class="project-more" href="assets/certificates/datacamp-understanding-ml.pdf" target="_blank" rel="noopener noreferrer">Open Original PDF &nearr;<span class="visually-hidden"> (opens in a new tab)</span></a>
+              </div>
+            </article>
+
+            <!-- 4. DataCamp: Understanding Data Science -->
+            <article class="project-card gallery-card" tabindex="0"
+              data-lightbox-title="Understanding Data Science"
+              data-lightbox-meta="DataCamp (#38,529,722) • January 29, 2025 • 2 Hours"
+              data-lightbox-desc="Statement of Accomplishment (#38,529,722) from DataCamp for completing Understanding Data Science."
+              data-lightbox-img="assets/certificates/datacamp-understanding-datascience-preview.png"
+              data-lightbox-alt="DataCamp Understanding Data Science Statement of Accomplishment"
+              data-lightbox-file="assets/certificates/datacamp-understanding-datascience.pdf"
+              data-lightbox-file-label="Open Original PDF">
+              <div class="project-cover pub-cover--figure">
+                <img src="assets/certificates/datacamp-understanding-datascience-preview.png" alt="DataCamp Understanding Data Science certificate" loading="lazy">
+              </div>
+              <div class="project-body">
+                <p class="project-meta">January 29, 2025 &middot; #38,529,722</p>
+                <h3 class="project-title">Understanding Data Science</h3>
+                <p class="event-role">DataCamp</p>
+              </div>
+              <div class="project-actions">
+                <a class="project-more" href="assets/certificates/datacamp-understanding-datascience.pdf" target="_blank" rel="noopener noreferrer">Open Original PDF &nearr;<span class="visually-hidden"> (opens in a new tab)</span></a>
+              </div>
+            </article>
+
+            <!-- 5. DataCamp: Working with Geospatial Data in Python -->
+            <article class="project-card gallery-card" tabindex="0"
+              data-lightbox-title="Working with Geospatial Data in Python"
+              data-lightbox-meta="DataCamp (#37,855,079) • January 04, 2025 • 4 Hours"
+              data-lightbox-desc="Statement of Accomplishment (#37,855,079) from DataCamp for completing Working with Geospatial Data in Python."
+              data-lightbox-img="assets/certificates/datacamp-geospatial-python-preview.png"
+              data-lightbox-alt="DataCamp Working with Geospatial Data in Python Statement of Accomplishment"
+              data-lightbox-file="assets/certificates/datacamp-geospatial-python.pdf"
+              data-lightbox-file-label="Open Original PDF">
+              <div class="project-cover pub-cover--figure">
+                <img src="assets/certificates/datacamp-geospatial-python-preview.png" alt="DataCamp Working with Geospatial Data in Python certificate" loading="lazy">
+              </div>
+              <div class="project-body">
+                <p class="project-meta">January 04, 2025 &middot; #37,855,079</p>
+                <h3 class="project-title">Working with Geospatial Data in Python</h3>
+                <p class="event-role">DataCamp</p>
+              </div>
+              <div class="project-actions">
+                <a class="project-more" href="assets/certificates/datacamp-geospatial-python.pdf" target="_blank" rel="noopener noreferrer">Open Original PDF &nearr;<span class="visually-hidden"> (opens in a new tab)</span></a>
+              </div>
+            </article>
+
+            <!-- 6. Aspire Leaders Program Module 3 -->
+            <article class="project-card gallery-card" tabindex="0"
+              data-lightbox-title="Module 3: Aspire Horizons Course (2024 Aspire Leaders Program)"
+              data-lightbox-meta="Aspire Institute • 2024 • 20 Hours"
+              data-lightbox-desc="Completed Module 3: Aspire Horizons Course (20 hours) of the 2024 Aspire Leaders Program."
+              data-lightbox-img="assets/certificates/aspire-module-3-badge-preview.png"
+              data-lightbox-alt="Aspire Institute Module 3 badge for Rabina Poudyal"
+              data-lightbox-file="assets/certificates/aspire-module-3-badge.pdf"
+              data-lightbox-file-label="Open Original PDF">
+              <div class="project-cover pub-cover--figure">
+                <img src="assets/certificates/aspire-module-3-badge-preview.png" alt="Aspire Leaders Program Module 3 badge" loading="lazy">
+              </div>
+              <div class="project-body">
+                <p class="project-meta">2024 &middot; 20 Hours</p>
+                <h3 class="project-title">Aspire Horizons Course &mdash; Module 3</h3>
+                <p class="event-role">Aspire Institute</p>
+              </div>
+              <div class="project-actions">
+                <a class="project-more" href="assets/certificates/aspire-module-3-badge.pdf" target="_blank" rel="noopener noreferrer">Open Original PDF &nearr;<span class="visually-hidden"> (opens in a new tab)</span></a>
+              </div>
+            </article>
+
+            <!-- 7. Open Mapping Emerging Star 2024 -->
+            <article class="project-card gallery-card" tabindex="0"
+              data-lightbox-title="Open Mapping Emerging Star of the Year (2024)"
+              data-lightbox-meta="Open Mapping Women Awards / Open Mapping Hub Asia-Pacific • March 28, 2024"
+              data-lightbox-desc="Recognised as Open Mapping Emerging Star of the Year at the Open Mapping Women Awards 2024 (Awarding Ceremony: 28 March 2024)."
+              data-lightbox-img="assets/certificates/open-mapping-emerging-star-2024.png"
+              data-lightbox-alt="Open Mapping Emerging Star of the Year 2024 recognition card for Rabina Poudyal"
+              data-lightbox-file="assets/certificates/open-mapping-emerging-star-2024.png"
+              data-lightbox-file-label="Open Full Image">
+              <div class="project-cover pub-cover--figure">
+                <img src="assets/certificates/open-mapping-emerging-star-2024.png" alt="Open Mapping Emerging Star 2024 card" loading="lazy">
+              </div>
+              <div class="project-body">
+                <p class="project-meta">March 28, 2024 &middot; Nepal</p>
+                <h3 class="project-title">Open Mapping Emerging Star of the Year</h3>
+                <p class="event-role">Open Mapping Hub Asia-Pacific &amp; HOT</p>
+              </div>
+              <div class="project-actions">
+                <a class="project-more" href="assets/certificates/open-mapping-emerging-star-2024.png" target="_blank" rel="noopener noreferrer">Open Original Image &nearr;<span class="visually-hidden"> (opens in a new tab)</span></a>
+              </div>
+            </article>
+
+            <!-- 8. Esri: GIS for Climate Action -->
+            <article class="project-card gallery-card" tabindex="0"
+              data-lightbox-title="GIS for Climate Action (MOOC)"
+              data-lightbox-meta="Esri Training • December 9, 2023 • 6 Weeks"
+              data-lightbox-desc="Attended the 6-week Esri MOOC on GIS for Climate Action, completed December 9, 2023."
+              data-lightbox-img="assets/certificates/esri-gis-for-climate-action-preview.png"
+              data-lightbox-alt="Esri GIS for Climate Action MOOC certificate"
+              data-lightbox-file="assets/certificates/esri-gis-for-climate-action.pdf"
+              data-lightbox-file-label="Open Original PDF">
+              <div class="project-cover pub-cover--figure">
+                <img src="assets/certificates/esri-gis-for-climate-action-preview.png" alt="Esri GIS for Climate Action certificate" loading="lazy">
+              </div>
+              <div class="project-body">
+                <p class="project-meta">December 9, 2023 &middot; 6 Weeks</p>
+                <h3 class="project-title">GIS for Climate Action (MOOC)</h3>
+                <p class="event-role">Esri Training</p>
+              </div>
+              <div class="project-actions">
+                <a class="project-more" href="assets/certificates/esri-gis-for-climate-action.pdf" target="_blank" rel="noopener noreferrer">Open Original PDF &nearr;<span class="visually-hidden"> (opens in a new tab)</span></a>
+              </div>
+            </article>
+
+            <!-- 9. Esri: Spatial Data Science -->
+            <article class="project-card gallery-card" tabindex="0"
+              data-lightbox-title="Spatial Data Science: The New Frontier in Analytics (MOOC)"
+              data-lightbox-meta="Esri Training • October 7, 2023 • 6 Weeks"
+              data-lightbox-desc="Attended the 6-week Esri MOOC Spatial Data Science: The New Frontier in Analytics, completed October 7, 2023."
+              data-lightbox-img="assets/certificates/esri-spatial-data-science-preview.png"
+              data-lightbox-alt="Esri Spatial Data Science MOOC certificate"
+              data-lightbox-file="assets/certificates/esri-spatial-data-science.pdf"
+              data-lightbox-file-label="Open Original PDF">
+              <div class="project-cover pub-cover--figure">
+                <img src="assets/certificates/esri-spatial-data-science-preview.png" alt="Esri Spatial Data Science certificate" loading="lazy">
+              </div>
+              <div class="project-body">
+                <p class="project-meta">October 7, 2023 &middot; 6 Weeks</p>
+                <h3 class="project-title">Spatial Data Science: The New Frontier in Analytics</h3>
+                <p class="event-role">Esri Training</p>
+              </div>
+              <div class="project-actions">
+                <a class="project-more" href="assets/certificates/esri-spatial-data-science.pdf" target="_blank" rel="noopener noreferrer">Open Original PDF &nearr;<span class="visually-hidden"> (opens in a new tab)</span></a>
+              </div>
+            </article>
+
+            <!-- 10. HOT / Open Mapping Hub AP: She Leads & She Inspires -->
+            <article class="project-card gallery-card" tabindex="0"
+              data-lightbox-title="She Leads & She Inspires Training Program"
+              data-lightbox-meta="Open Mapping Hub Asia-Pacific & HOT • Jan–Jun 2022"
+              data-lightbox-desc="Completed the She Leads & She Inspires training programme (1st January to 30th June) on geospatial data, digital leadership, and OpenStreetMap project planning."
+              data-lightbox-img="assets/certificates/hot-she-leads-she-inspires.png"
+              data-lightbox-alt="She Leads & She Inspires Certificate of Completion"
+              data-lightbox-file="assets/certificates/hot-she-leads-she-inspires.png"
+              data-lightbox-file-label="Open Full Image">
+              <div class="project-cover pub-cover--figure">
+                <img src="assets/certificates/hot-she-leads-she-inspires.png" alt="She Leads & She Inspires certificate" loading="lazy">
+              </div>
+              <div class="project-body">
+                <p class="project-meta">Jan &ndash; Jun 2022 &middot; Fellowship</p>
+                <h3 class="project-title">She Leads &amp; She Inspires</h3>
+                <p class="event-role">Open Mapping Hub Asia-Pacific &amp; HOT</p>
+              </div>
+              <div class="project-actions">
+                <a class="project-more" href="assets/certificates/hot-she-leads-she-inspires.png" target="_blank" rel="noopener noreferrer">Open Original Image &nearr;<span class="visually-hidden"> (opens in a new tab)</span></a>
+              </div>
+            </article>
+
+            <!-- 11. UN Global Service Centre / UN Mappers: OSM & Humanitarian Mapping -->
+            <article class="project-card gallery-card" tabindex="0"
+              data-lightbox-title="OpenStreetMap and Humanitarian Mapping (12-Hour Course)"
+              data-lightbox-meta="United Nations Global Service Centre / UN Mappers • March–April 2022"
+              data-lightbox-desc="Certificate of Attendance for the 12-hour UN Mappers / Unite Maps course covering JOSM imagery digitisation, field collection, and project governance."
+              data-lightbox-img="assets/certificates/un-mappers-osm-humanitarian-preview.png"
+              data-lightbox-alt="UN Global Service Centre OpenStreetMap and humanitarian mapping certificate"
+              data-lightbox-file="assets/certificates/un-mappers-osm-humanitarian.pdf"
+              data-lightbox-file-label="Open Original PDF">
+              <div class="project-cover pub-cover--figure">
+                <img src="assets/certificates/un-mappers-osm-humanitarian-preview.png" alt="UN Mappers OSM certificate" loading="lazy">
+              </div>
+              <div class="project-body">
+                <p class="project-meta">March &ndash; April 2022 &middot; 12 Hours</p>
+                <h3 class="project-title">OpenStreetMap &amp; Humanitarian Mapping</h3>
+                <p class="event-role">UN Global Service Centre / UN Mappers</p>
+              </div>
+              <div class="project-actions">
+                <a class="project-more" href="assets/certificates/un-mappers-osm-humanitarian.pdf" target="_blank" rel="noopener noreferrer">Open Original PDF &nearr;<span class="visually-hidden"> (opens in a new tab)</span></a>
+              </div>
+            </article>
+          </div>
+        </section>
+      </div>
+    </section>
+
+    <section class="page-section" id="awards" aria-labelledby="awards-title" data-reveal>
+      <div class="page-container">
+        <section class="section">
+          <span class="eyebrow">Scholarships, Hackathons &amp; Honours</span>
+          <h2 class="page-title" id="awards-title">Awards &amp; Recognition</h2>
+
+          <!-- Hackathon Achievements Subsection -->
+          <div class="awards-group">
+            <h3 class="subsection-title">Hackathon Achievements</h3>
+            <div class="project-grid project-grid--2">
+              <!-- VCSP Hackathon 2025 (2-Photo Automatic + Manual Slider) -->
+              <article class="project-card">
+                <div class="photo-slider project-slider" data-slider data-slider-interval="4000" aria-label="VCSP Hackathon 2025 photo slider">
+                  <div class="slider-viewport">
+                    <div class="slider-track" data-slider-track>
+                      <div class="slider-slide gallery-card" data-slider-slide tabindex="0"
+                        data-lightbox-title="VCSP Hackathon 2025 — Team Geovator (Third Place Worldwide, $500)"
+                        data-lightbox-meta="December 5, 2025 • GLTN, UN-Habitat & FIG Young Surveyors Network"
+                        data-lightbox-desc="Team Geovator (Arun Kumar Bhomi, Amit Poudyal, Rabina Poudyal) secured Third Place Worldwide and a $500 prize for GeoClimate."
+                        data-lightbox-img="assets/images/vcsp-team-geovator.jpg"
+                        data-lightbox-alt="VCSP Hackathon 2025 Team Geovator Third Place Worldwide announcement graphic"
+                        data-lightbox-file="assets/certificates/vcsp-hackathon-2025.pdf"
+                        data-lightbox-file-label="Open Certificate PDF">
+                        <img src="assets/images/vcsp-team-geovator.jpg" alt="VCSP Hackathon 2025 Team Geovator Third Place Worldwide ($500)">
+                      </div>
+                      <div class="slider-slide slider-slide--contain gallery-card" data-slider-slide tabindex="0"
+                        data-lightbox-title="VCSP Hackathon 2025 — Certificate of Achievement"
+                        data-lightbox-meta="December 5, 2025 • Third Place Worldwide (Team Geovator)"
+                        data-lightbox-desc="Official Certificate of Achievement awarded to Team Geovator (Amit Poudyal, Arun Kumar Bhomi & Rabina Poudyal) for Third Place Worldwide at VCSP Hackathon 2025."
+                        data-lightbox-img="assets/images/vcsp-certificate-2025.png"
+                        data-lightbox-alt="Certificate of Achievement for Team Geovator at VCSP Hackathon 2025"
+                        data-lightbox-file="assets/certificates/vcsp-hackathon-2025.pdf"
+                        data-lightbox-file-label="Open Original PDF">
+                        <img src="assets/images/vcsp-certificate-2025.png" alt="Certificate of Achievement — Team Geovator, VCSP Hackathon 2025">
+                      </div>
+                    </div>
+                  </div>
+                  <button class="slider-nav slider-nav--prev" type="button" data-slider-prev aria-label="Previous photo">&lsaquo;</button>
+                  <button class="slider-nav slider-nav--next" type="button" data-slider-next aria-label="Next photo">&rsaquo;</button>
+                  <div class="slider-dots">
+                    <button class="slider-dot is-active" type="button" data-slider-dot aria-label="Slide 1" aria-pressed="true"></button>
+                    <button class="slider-dot" type="button" data-slider-dot aria-label="Slide 2" aria-pressed="false"></button>
+                    <span class="slider-counter" data-slider-counter>1 / 2</span>
+                  </div>
+                </div>
+                <div class="project-body">
+                  <p class="project-meta">GLTN, UN-Habitat &amp; FIG Young Surveyors &middot; Dec 5, 2025</p>
+                  <h4 class="project-title">VCSP Hackathon 2025 &mdash; Team Geovator</h4>
+                  <p class="event-role">Third Place Worldwide &middot; $500 Award</p>
+                  <p class="project-desc">Third Place Worldwide internationally for building GeoClimate, a land&ndash;climate risk and flood/urban heat simulation tool.</p>
+                </div>
+                <div class="project-actions">
+                  <a class="project-more" href="previous-work/geoclimate.html">View Project &rarr;</a>
+                  <a class="project-more" href="assets/certificates/vcsp-hackathon-2025.pdf" target="_blank" rel="noopener noreferrer">Certificate PDF &nearr;<span class="visually-hidden"> (opens in a new tab)</span></a>
+                </div>
+              </article>
+
+              <!-- FMTM Hackathon 2023 -->
+              <article class="project-card gallery-card" tabindex="0"
+                data-lightbox-title="FMTM Hackathon — Most Creative Idea"
+                data-lightbox-meta="May 20–21, 2023 • NAXA, KLL, NGES, Open Mapping Hub Asia-Pacific & HOT"
+                data-lightbox-desc="Certificate of Appreciation awarded for the Most Creative Idea in the Hackathon for Field Mapping Task-Splitting Algorithm."
+                data-lightbox-img="assets/images/fmtm-hackathon-2023.jpg"
+                data-lightbox-alt="FMTM Hackathon Most Creative Idea Certificate of Appreciation"
+                data-lightbox-file="assets/certificates/fmtm-hackathon-2023.jpg"
+                data-lightbox-file-label="Open Full Image"
+                data-lightbox-page="previous-work/fmtm-hackathon.html"
+                data-lightbox-page-label="View Project Page">
+                <div class="project-cover pub-cover--figure">
+                  <img src="assets/images/fmtm-hackathon-2023.jpg" alt="FMTM Hackathon Certificate of Appreciation for Most Creative Idea" loading="lazy">
+                </div>
+                <div class="project-body">
+                  <p class="project-meta">NAXA, KLL, NGES, Open Mapping Hub AP &amp; HOT &middot; May 20&ndash;21, 2023</p>
+                  <h4 class="project-title">FMTM Hackathon &mdash; Task-Splitting Algorithm</h4>
+                  <p class="event-role">Most Creative Idea</p>
+                  <p class="project-desc">Awarded &ldquo;Most Creative Idea&rdquo; at the Hackathon for Field Mapping Task-Splitting Algorithm.</p>
+                </div>
+                <div class="project-actions">
+                  <a class="project-more" href="previous-work/fmtm-hackathon.html">View Project &rarr;</a>
+                  <a class="project-more" href="assets/certificates/fmtm-hackathon-2023.jpg" target="_blank" rel="noopener noreferrer">Full Photo &nearr;<span class="visually-hidden"> (opens in a new tab)</span></a>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <h3 class="subsection-title">Scholarships &amp; Honours</h3>
+          <div class="project-grid" data-json-source="data/awards.json">
+            <!-- 1. Erasmus Mundus Scholarship -->
+            <article class="project-card">
+              <div class="project-cover pub-cover--figure">
+                <img src="assets/logos/cde-logo.jpg" alt="Copernicus Master in Digital Earth logo" loading="lazy">
+              </div>
+              <div class="project-body">
+                <p class="project-meta">European Union &middot; Sept 2026 &ndash; Current</p>
+                <h4 class="project-title">Erasmus Mundus Scholarship</h4>
+                <p class="event-role">Scholarship</p>
+                <p class="project-desc">Competitive EU-funded scholarship for the Copernicus Master in Digital Earth (GeoData Science track).</p>
+              </div>
+              <div class="project-actions">
+                <a class="project-more" href="#cde-journey">View CDE Journey &rarr;</a>
+              </div>
+            </article>
+
+            <!-- 2. Women Mapping Emerging Star 2024 -->
+            <article class="project-card gallery-card" tabindex="0"
+              data-lightbox-title="Open Mapping Emerging Star of the Year (2024)"
+              data-lightbox-meta="Open Mapping Hub Asia-Pacific & HOT • March 28, 2024"
+              data-lightbox-desc="Recognised at the Open Mapping Women Awards 2024 on 28 March 2024."
+              data-lightbox-img="assets/certificates/open-mapping-emerging-star-2024.png"
+              data-lightbox-alt="Open Mapping Emerging Star of the Year 2024 recognition graphic"
+              data-lightbox-file="assets/certificates/open-mapping-emerging-star-2024.png"
+              data-lightbox-file-label="Open Full Image">
+              <div class="project-cover pub-cover--figure">
+                <img src="assets/certificates/open-mapping-emerging-star-2024.png" alt="Open Mapping Emerging Star 2024 award" loading="lazy">
+              </div>
+              <div class="project-body">
+                <p class="project-meta">Open Mapping Hub Asia-Pacific &amp; HOT &middot; Mar 28, 2024</p>
+                <h4 class="project-title">Open Mapping Emerging Star 2024</h4>
+                <p class="event-role">Recognition</p>
+                <p class="project-desc">Open Mapping Women Awards recognition for leadership and contributions in open mapping across Nepal.</p>
+              </div>
+              <div class="project-actions">
+                <a class="project-more" href="#certificates">View in Certificates &rarr;</a>
+              </div>
+            </article>
+
+            <!-- 3. 35% Government LMTC Scholarship -->
+            <article class="project-card">
+              <div class="project-cover project-cover--photo">
+                <img src="assets/images/graduation-ku.jpg" alt="Rabina Poudyal at Kathmandu University graduation" loading="lazy">
+              </div>
+              <div class="project-body">
+                <p class="project-meta">Kathmandu University / LMTC &middot; 2019&ndash;2024</p>
+                <h4 class="project-title">35% Government (LMTC) Scholarship</h4>
+                <p class="event-role">Undergraduate Scholarship</p>
+                <p class="project-desc">Undergraduate merit scholarship during B.E. in Geomatics Engineering (CGPA 3.59 / 4.00).</p>
+              </div>
+              <div class="project-actions">
+                <a class="project-more" href="#education">View Education &rarr;</a>
+              </div>
+            </article>
+
+            <!-- 4. She Leads, She Inspires Champion -->
+            <article class="project-card gallery-card" tabindex="0"
+              data-lightbox-title="She Leads, She Inspires Champion"
+              data-lightbox-meta="Open Mapping Hub Asia-Pacific & HOT • Jan–Jun 2022"
+              data-lightbox-desc="Certificate of Completion for the She Leads & She Inspires training program (1 Jan – 30 Jun 2022) and Champion recognition."
+              data-lightbox-img="assets/certificates/hot-she-leads-she-inspires.png"
+              data-lightbox-alt="She Leads & She Inspires Certificate of Completion"
+              data-lightbox-file="assets/certificates/hot-she-leads-she-inspires.png"
+              data-lightbox-file-label="Open Full Image">
+              <div class="project-cover pub-cover--figure">
+                <img src="assets/certificates/hot-she-leads-she-inspires.png" alt="She Leads & She Inspires certificate" loading="lazy">
+              </div>
+              <div class="project-body">
+                <p class="project-meta">Open Mapping Hub Asia-Pacific &amp; HOT &middot; Jan&ndash;Jun 2022</p>
+                <h4 class="project-title">&ldquo;She Leads, She Inspires Champion&rdquo;</h4>
+                <p class="event-role">Leadership Title</p>
+                <p class="project-desc">Completed geospatial leadership and community mapping programme with OpenStreetMap training.</p>
+              </div>
+              <div class="project-actions">
+                <a class="project-more" href="#certificates">View in Certificates &rarr;</a>
+              </div>
+            </article>
+          </div>
+        </section>
+      </div>
+    </section>
+
+    <section class="page-section" id="skills" aria-labelledby="skills-title" data-reveal>
+      <div class="page-container">
+        <section class="section">
+          <span class="eyebrow">Technical Capabilities</span>
+          <h2 class="page-title" id="skills-title">Skills</h2>
+          <div class="skills-tabs" data-tabs>
+            <div class="skills-tablist" role="tablist" aria-label="Skill categories">
+              <button class="skills-tab is-active" type="button" role="tab" id="skills-tab-geospatial" aria-controls="skills-panel-geospatial" aria-selected="true">Geospatial &amp; Visualization</button>
+              <button class="skills-tab" type="button" role="tab" id="skills-tab-software" aria-controls="skills-panel-software" aria-selected="false" tabindex="-1">Software</button>
+              <button class="skills-tab" type="button" role="tab" id="skills-tab-surveying" aria-controls="skills-panel-surveying" aria-selected="false" tabindex="-1">Surveying</button>
+              <button class="skills-tab" type="button" role="tab" id="skills-tab-programming" aria-controls="skills-panel-programming" aria-selected="false" tabindex="-1">Programming</button>
+              <button class="skills-tab" type="button" role="tab" id="skills-tab-libraries" aria-controls="skills-panel-libraries" aria-selected="false" tabindex="-1">Libraries &amp; Packages</button>
+            </div>
+            <div class="skills-panel is-active" role="tabpanel" id="skills-panel-geospatial" aria-labelledby="skills-tab-geospatial" tabindex="0">
+              <ul class="skill-grid">
+                <li class="skill-card" style="--i:0"><span class="skill-icon skill-icon--glyph" aria-hidden="true"><img src="assets/images/skills/icons/envi.svg" alt="" width="56" height="56" loading="lazy" decoding="async"></span><span class="skill-name">ENVI</span></li>
+                <li class="skill-card" style="--i:1"><span class="skill-icon skill-icon--glyph" aria-hidden="true"><img src="assets/images/skills/icons/hec-ras.svg" alt="" width="56" height="56" loading="lazy" decoding="async"></span><span class="skill-name">HEC-RAS</span></li>
+                <li class="skill-card" style="--i:2"><span class="skill-icon" aria-hidden="true"><img src="assets/images/skills/icons/postgresql.svg" alt="" width="56" height="56" loading="lazy" decoding="async"></span><span class="skill-name">PostgreSQL</span></li>
+                <li class="skill-card" style="--i:3"><span class="skill-icon" aria-hidden="true"><img src="assets/images/skills/icons/josm.svg" alt="" width="56" height="56" loading="lazy" decoding="async"></span><span class="skill-name">JOSM</span></li>
+                <li class="skill-card" style="--i:4"><span class="skill-icon skill-icon--glyph" aria-hidden="true"><img src="assets/images/skills/icons/web-gis.svg" alt="" width="56" height="56" loading="lazy" decoding="async"></span><span class="skill-name">Web-GIS</span></li>
+                <li class="skill-card" style="--i:5"><span class="skill-icon" aria-hidden="true"><img src="assets/images/skills/icons/google-earth-engine.svg" alt="" width="56" height="56" loading="lazy" decoding="async"></span><span class="skill-name">Google Earth Engine</span></li>
+              </ul>
+            </div>
+            <div class="skills-panel" role="tabpanel" id="skills-panel-software" aria-labelledby="skills-tab-software" tabindex="0" hidden>
+              <ul class="skill-grid">
+                <li class="skill-card" style="--i:0"><span class="skill-icon" aria-hidden="true"><img src="assets/images/skills/icons/arcgis.svg" alt="" width="56" height="56" loading="lazy" decoding="async"></span><span class="skill-name">ArcGIS</span></li>
+                <li class="skill-card" style="--i:1"><span class="skill-icon" aria-hidden="true"><img src="assets/images/skills/icons/qgis.svg" alt="" width="56" height="56" loading="lazy" decoding="async"></span><span class="skill-name">QGIS</span></li>
+                <li class="skill-card" style="--i:2"><span class="skill-icon" aria-hidden="true"><img src="assets/images/skills/icons/pgadmin.png" alt="" width="56" height="56" loading="lazy" decoding="async"></span><span class="skill-name">pgAdmin</span></li>
+              </ul>
+            </div>
+            <div class="skills-panel" role="tabpanel" id="skills-panel-surveying" aria-labelledby="skills-tab-surveying" tabindex="0" hidden>
+              <ul class="skill-grid">
+                <li class="skill-card" style="--i:0"><span class="skill-icon skill-icon--glyph" aria-hidden="true"><img src="assets/images/skills/icons/uav.svg" alt="" width="56" height="56" loading="lazy" decoding="async"></span><span class="skill-name">UAV Surveys</span></li>
+                <li class="skill-card" style="--i:1"><span class="skill-icon skill-icon--glyph" aria-hidden="true"><img src="assets/images/skills/icons/dgps.svg" alt="" width="56" height="56" loading="lazy" decoding="async"></span><span class="skill-name">DGPS</span></li>
+                <li class="skill-card" style="--i:2"><span class="skill-icon skill-icon--glyph" aria-hidden="true"><img src="assets/images/skills/icons/lidar.svg" alt="" width="56" height="56" loading="lazy" decoding="async"></span><span class="skill-name">LiDAR</span></li>
+                <li class="skill-card" style="--i:3"><span class="skill-icon skill-icon--glyph" aria-hidden="true"><img src="assets/images/skills/icons/cadastral.svg" alt="" width="56" height="56" loading="lazy" decoding="async"></span><span class="skill-name">Cadastral Surveys</span></li>
+                <li class="skill-card" style="--i:4"><span class="skill-icon skill-icon--glyph" aria-hidden="true"><img src="assets/images/skills/icons/road.svg" alt="" width="56" height="56" loading="lazy" decoding="async"></span><span class="skill-name">Road Surveys</span></li>
+                <li class="skill-card" style="--i:5"><span class="skill-icon skill-icon--glyph" aria-hidden="true"><img src="assets/images/skills/icons/hydropower.svg" alt="" width="56" height="56" loading="lazy" decoding="async"></span><span class="skill-name">Hydropower Surveys</span></li>
+              </ul>
+            </div>
+            <div class="skills-panel" role="tabpanel" id="skills-panel-programming" aria-labelledby="skills-tab-programming" tabindex="0" hidden>
+              <ul class="skill-grid">
+                <li class="skill-card" style="--i:0"><span class="skill-icon" aria-hidden="true"><img src="assets/images/skills/icons/python.svg" alt="" width="56" height="56" loading="lazy" decoding="async"></span><span class="skill-name">Python</span></li>
+                <li class="skill-card" style="--i:1"><span class="skill-icon" aria-hidden="true"><img src="assets/images/skills/icons/javascript.svg" alt="" width="56" height="56" loading="lazy" decoding="async"></span><span class="skill-name">JavaScript</span></li>
+                <li class="skill-card" style="--i:2"><span class="skill-icon" aria-hidden="true"><img src="assets/images/skills/icons/html5.svg" alt="" width="56" height="56" loading="lazy" decoding="async"></span><span class="skill-name">HTML</span></li>
+                <li class="skill-card" style="--i:3"><span class="skill-icon" aria-hidden="true"><img src="assets/images/skills/icons/css3.svg" alt="" width="56" height="56" loading="lazy" decoding="async"></span><span class="skill-name">CSS</span></li>
+                <li class="skill-card" style="--i:4"><span class="skill-icon" aria-hidden="true"><img src="assets/images/skills/icons/java.svg" alt="" width="56" height="56" loading="lazy" decoding="async"></span><span class="skill-name">Java</span></li>
+                <li class="skill-card" style="--i:5"><span class="skill-icon" aria-hidden="true"><img src="assets/images/skills/icons/latex.svg" alt="" width="56" height="56" loading="lazy" decoding="async"></span><span class="skill-name">LaTeX</span></li>
+              </ul>
+            </div>
+            <div class="skills-panel" role="tabpanel" id="skills-panel-libraries" aria-labelledby="skills-tab-libraries" tabindex="0" hidden>
+              <ul class="skill-grid">
+                <li class="skill-card" style="--i:0"><span class="skill-icon" aria-hidden="true"><img src="assets/images/skills/icons/openlayers.svg" alt="" width="56" height="56" loading="lazy" decoding="async"></span><span class="skill-name">OpenLayers</span></li>
+                <li class="skill-card" style="--i:1"><span class="skill-icon" aria-hidden="true"><img src="assets/images/skills/icons/leaflet.svg" alt="" width="56" height="56" loading="lazy" decoding="async"></span><span class="skill-name">Leaflet</span></li>
+                <li class="skill-card" style="--i:2"><span class="skill-icon" aria-hidden="true"><img src="assets/images/skills/icons/geoserver.svg" alt="" width="56" height="56" loading="lazy" decoding="async"></span><span class="skill-name">GeoServer</span></li>
+              </ul>
+            </div>
+          </div>
+        </section>
+      </div>
+    </section>
+
+    <section class="page-section" id="contact" aria-labelledby="contact-title" data-reveal>
+      <div class="page-container">
+        <section class="section">
+          <div class="location-pill">
+            <span class="location-dot" aria-hidden="true"></span>
+            <span>Salzburg, Austria</span>
+          </div>
+          <h2 class="page-title" id="contact-title">Contact</h2>
+          <p class="lead">
+            For academic collaborations, Earth observation research, or GeoData Science opportunities, reach out directly below.
+          </p>
+
+          <!-- Contact: email and profiles in one card -->
+          <div class="card contact-card">
+            <div class="contact-row">
+              <h3 class="contact-label">Email</h3>
+              <a class="profile-link profile-link--email" href="mailto:poudyalrabina@gmail.com"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg><span>poudyalrabina@gmail.com</span></a>
+            </div>
+            <div class="contact-row">
+              <h3 class="contact-label" id="contact-profiles-heading">Verified Profiles</h3>
+              <ul class="profile-list" aria-labelledby="contact-profiles-heading">
+                <li><a class="profile-link profile-link--linkedin" href="https://www.linkedin.com/in/rabina-poudyal/" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg><span>LinkedIn</span><span class="visually-hidden"> (opens in a new tab)</span></a></li>
+                <li><a class="profile-link profile-link--github" href="https://github.com/rabsss" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"/></svg><span>GitHub</span><span class="visually-hidden"> (opens in a new tab)</span></a></li>
+                <li><a class="profile-link profile-link--scholar" href="https://scholar.google.com/citations?user=l0q3UoMAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12 3L1 9l4 2.18v6L12 21l7-3.82v-6l2-1.09V17h2V9L12 3zm6.82 6L12 12.72 5.18 9 12 5.28 18.82 9zM17 15.99l-5 2.73-5-2.73v-3.72L12 15l5-2.73v3.72z"/></svg><span>Google Scholar</span><span class="visually-hidden"> (opens in a new tab)</span></a></li>
+                <li><a class="profile-link profile-link--website" href="https://rabinapoudyal.com.np/" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></g></svg><span>Website</span><span class="visually-hidden"> (opens in a new tab)</span></a></li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Send a Message form: hidden for now (uncomment to restore)
+          <section class="section" style="margin-top: 1.5rem; padding-top: 1.75rem;">
+            <h3 class="subsection-title">Send a Message</h3>
+            <form class="card" data-contact-form novalidate>
+              <div class="form-grid">
+                <div class="form-field">
+                  <label for="contact-name">Name</label>
+                  <input id="contact-name" name="name" type="text" required placeholder="Your name">
+                </div>
+                <div class="form-field">
+                  <label for="contact-email">Email</label>
+                  <input id="contact-email" name="email" type="email" required placeholder="you@example.com">
+                </div>
+                <div class="form-field form-field--full">
+                  <label for="contact-subject">Subject</label>
+                  <input id="contact-subject" name="subject" type="text" required placeholder="Research collaboration, CDE enquiry, or opportunity">
+                </div>
+                <div class="form-field form-field--full">
+                  <label for="contact-message">Message</label>
+                  <textarea id="contact-message" name="message" rows="4" required placeholder="Write your message..."></textarea>
+                </div>
+              </div>
+              <div class="btn-row" style="margin-top:1rem;">
+                <button class="btn btn-primary" type="submit">Compose Email</button>
+              </div>
+              <p data-form-status hidden style="margin-top:0.65rem;font-size:0.83rem;color:var(--color-blue);"></p>
+              <p style="margin-top:0.75rem;margin-bottom:0;font-size:0.78rem;color:var(--color-muted);">
+                Static GitHub Pages hosting opens your local mail client addressed to <code>poudyalrabina@gmail.com</code>. To enable silent server-side submission instead, connect a form endpoint (e.g., Formspree or Web3Forms) to this <code>&lt;form&gt;</code> element.
+              </p>
+            </form>
+          </section>
+          -->
+        </section>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p class="footer-name">Rabina Poudyal</p>
+      <p class="footer-text">Geomatics Engineer &middot; Copernicus Master in Digital Earth (GeoData Science)</p>
+      <p class="footer-copy">&copy; 2026 Rabina Poudyal. Personal Academic ePortfolio.</p>
     </div>
-  </div>
+  </footer>
 
   <script src="js/navigation.js"></script>
   <script src="js/projects.js"></script>
   <script src="js/content.js"></script>
+  <script src="js/slider.js"></script>
+  <script src="js/lightbox.js"></script>
+  <script src="js/interactions.js"></script>
   <script src="js/main.js"></script>
 </body>
 </html>

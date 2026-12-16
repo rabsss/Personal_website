@@ -4,12 +4,7 @@
 
 /* Home Intro Hero Panel + Compact Quick Links */
 .hero-panel {
-  background: linear-gradient(135deg, #FFFFFF 0%, #F4F9FD 100%);
-  border: 1px solid var(--border-subtle);
-  border-top: 3px solid var(--color-navy);
-  border-radius: 16px;
-  padding: 2rem;
-  box-shadow: 0 6px 24px rgba(16, 45, 80, 0.05);
+  padding: 0;
 }
 
 .intro-grid {
@@ -33,7 +28,6 @@
   border: 1px solid var(--border-subtle);
   border-radius: 14px;
   padding: 0.9rem;
-  box-shadow: 0 4px 16px rgba(16, 45, 80, 0.05);
 }
 
 .portrait-photo {
@@ -56,52 +50,55 @@
   margin-bottom: 0.5rem;
 }
 
-.quick-links-list {
+/* Icon-only profile links (LinkedIn, GitHub, Scholar, Email, Website) */
+.social-links {
   list-style: none;
   margin: 0;
   padding: 0;
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  grid-auto-rows: 1fr;
-  gap: 0.45rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
 }
 
-.quick-links-list li {
-  display: flex;
-  min-width: 0;
-}
-
-.quick-link-item {
-  display: flex;
+.social-link {
+  --brand: var(--color-navy);
+  display: inline-flex;
   align-items: center;
-  justify-content: flex-start;
-  width: 100%;
-  height: 100%;
-  min-height: 40px;
-  gap: 0.45rem;
-  padding: 0.42rem 0.52rem;
-  border-radius: var(--radius-sm);
+  justify-content: center;
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
   border: 1px solid var(--border-subtle);
-  background-color: var(--color-offwhite);
-  color: var(--color-navy);
-  font-size: 0.77rem;
-  font-weight: 500;
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
-  transition: border-color var(--transition-fast), background-color var(--transition-fast);
+  background-color: var(--color-white);
+  color: var(--brand);
+  box-shadow: 0 2px 8px rgba(16, 45, 80, 0.06);
+  transition: transform 200ms ease, background-color 200ms ease, color 200ms ease,
+    border-color 200ms ease, box-shadow 200ms ease;
 }
 
-.quick-link-item:hover {
-  border-color: var(--color-blue);
-  background-color: var(--color-light-blue);
+.social-link svg {
+  width: 20px;
+  height: 20px;
 }
 
-.quick-link-item svg {
-  width: 14px;
-  height: 14px;
-  color: var(--color-blue);
-  flex-shrink: 0;
+.social-link:hover,
+.social-link:focus-visible {
+  color: var(--color-white);
+  background-color: var(--brand);
+  border-color: var(--brand);
+  transform: translateY(-3px);
+  box-shadow: 0 8px 18px rgba(16, 45, 80, 0.16);
+}
+
+.social-link--linkedin { --brand: #0A66C2; }
+.social-link--github { --brand: #181717; }
+.social-link--scholar { --brand: #4285F4; }
+.social-link--website { --brand: var(--color-blue); }
+.social-link--email { --brand: var(--color-navy); }
+
+.portrait-card .social-links {
+  justify-content: flex-start;
+  gap: 0.75rem;
 }
 
 /* Buttons */
@@ -261,11 +258,9 @@
   gap: 0.85rem 1.25rem;
   padding: 1rem 1.15rem;
   border: 1px solid var(--border-subtle);
-  border-left: 3px solid var(--color-blue);
   border-radius: 12px;
   background-color: var(--color-white);
   margin-bottom: 1.25rem;
-  box-shadow: 0 2px 10px rgba(16, 45, 80, 0.04);
 }
 
 .osm-profile-head {
@@ -751,21 +746,11 @@
   display: flex;
   flex-direction: column;
   gap: 0.65rem;
-  box-shadow: 0 2px 10px rgba(16, 45, 80, 0.04);
-  transition: border-color var(--transition-fast), box-shadow var(--transition-fast);
+  transition: border-color var(--transition-fast);
 }
 
 .edu-card:hover {
   border-color: var(--color-blue);
-  box-shadow: 0 6px 20px rgba(16, 45, 80, 0.07);
-}
-
-.edu-card--current {
-  border-top: 3px solid var(--color-blue);
-}
-
-.edu-card--ug {
-  border-top: 3px solid var(--color-navy);
 }
 
 .edu-card-header {
@@ -981,6 +966,45 @@
   border-left: 3px solid var(--color-blue);
 }
 
+.org-subproject-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-bottom: 0.35rem;
+}
+
+.org-subproject-head .org-subproject-title {
+  margin-bottom: 0;
+}
+
+/* Icon link that blends with the sub-project box background */
+.org-subproject-github {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 34px;
+  height: 34px;
+  border-radius: 8px;
+  border: 1px solid var(--border-subtle);
+  background-color: var(--color-offwhite);
+  color: var(--color-navy);
+  transition: color var(--transition-fast), border-color var(--transition-fast), background-color var(--transition-fast);
+}
+
+.org-subproject-github svg {
+  width: 18px;
+  height: 18px;
+}
+
+.org-subproject-github:hover,
+.org-subproject-github:focus-visible {
+  color: var(--color-blue);
+  border-color: var(--color-blue);
+  background-color: var(--color-white);
+}
+
 .org-subproject-title {
   font-size: 0.86rem;
   font-weight: 600;
@@ -1162,6 +1186,13 @@
   font-weight: 600;
 }
 
+/* Organisation name in the experience card header: compact, wraps tidily */
+.org-card-head .org-link-title {
+  display: block;
+  font-size: 0.92rem;
+  line-height: 1.35;
+}
+
 .org-link-title:hover {
   color: var(--color-blue);
   text-decoration: underline;
@@ -1267,20 +1298,40 @@
   border-bottom: 1px solid var(--border-subtle);
 }
 
-.lightbox-close {
-  border: 1px solid var(--border-strong);
-  background-color: var(--color-white);
+/* Close and action buttons share the outlined link style used across the site */
+.lightbox-close,
+.lightbox-action {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.45rem 0.85rem;
+  border: 1px solid var(--border-subtle);
+  border-radius: 8px;
+  background-color: var(--color-offwhite);
   color: var(--color-navy);
-  border-radius: var(--radius-sm);
-  padding: 0.32rem 0.72rem;
+  font-family: var(--font-sans);
+  font-size: 0.86rem;
   font-weight: 600;
-  font-size: 0.82rem;
+  line-height: 1.3;
   cursor: pointer;
+  transition: color var(--transition-fast), border-color var(--transition-fast), background-color var(--transition-fast);
 }
 
-.lightbox-close:hover {
-  border-color: var(--color-blue);
+.lightbox-close {
+  flex-shrink: 0;
+}
+
+.lightbox-close:hover,
+.lightbox-close:focus-visible,
+.lightbox-action:hover,
+.lightbox-action:focus-visible {
   color: var(--color-blue);
+  border-color: var(--color-blue);
+  background-color: var(--color-white);
+}
+
+.lightbox-dialog:focus {
+  outline: none;
 }
 
 .lightbox-media {
@@ -1570,77 +1621,139 @@
   color: var(--color-white);
 }
 
-/* Skills Category Cards & Individual Skill Tiles (Clean 2x2 Visual Hierarchy) */
-.skills-categories {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 1.25rem;
-  margin-top: 1.25rem;
+/* Skills: category tabs with icon cards */
+.skills-tabs {
+  margin-top: 1.5rem;
 }
 
-.skill-category-block {
-  background-color: var(--color-white);
-  border: 1px solid var(--border-subtle);
-  border-top: 3px solid var(--color-blue);
-  border-radius: 14px;
-  padding: 1.25rem;
-  box-shadow: 0 2px 10px rgba(16, 45, 80, 0.04);
+.skills-tablist {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  gap: 0.35rem 1.75rem;
+  margin-bottom: 1.75rem;
+}
+
+.skills-tab {
+  position: relative;
+  padding: 0.55rem 0.1rem;
+  border: 0;
+  background: none;
+  font-family: var(--font-sans);
+  font-size: 0.84rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--color-text);
+  cursor: pointer;
+  transition: color var(--transition-fast);
+}
+
+.skills-tab::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 2px;
+  border-radius: 2px;
+  background-color: var(--color-blue);
+  transform: scaleX(0);
+  transition: transform 250ms ease;
+}
+
+.skills-tab:hover,
+.skills-tab[aria-selected="true"] {
+  color: var(--color-blue);
+}
+
+.skills-tab[aria-selected="true"]::after {
+  transform: scaleX(1);
+}
+
+.skills-panel:focus-visible {
+  outline-offset: 6px;
+  border-radius: var(--radius-md);
+}
+
+.skill-grid {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 1rem;
+}
+
+.skill-card {
   display: flex;
   flex-direction: column;
-}
-
-.skill-category-header {
-  display: flex;
   align-items: center;
-  gap: 0.9rem;
-  margin-bottom: 1rem;
-  padding-bottom: 0.8rem;
-  border-bottom: 1px solid var(--border-subtle);
-}
-
-.skill-category-img {
-  width: 60px;
-  height: 60px;
+  justify-content: center;
+  gap: 0.85rem;
+  min-height: 150px;
+  padding: 1.35rem 0.75rem 1.1rem;
   border-radius: 12px;
-  object-fit: contain;
-  flex-shrink: 0;
-  border: 1px solid var(--border-subtle);
-  background-color: var(--color-offwhite);
-  padding: 0.25rem;
-}
-
-.skill-tiles-grid {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 0.65rem;
-}
-
-.skill-tile {
-  background-color: var(--color-offwhite);
-  border: 1px solid var(--border-subtle);
-  border-radius: 10px;
-  padding: 0.82rem 0.75rem;
-  text-align: center;
-  font-size: 0.86rem;
-  font-weight: 600;
-  color: var(--color-navy);
-  transition: transform var(--transition-fast), border-color var(--transition-fast),
-    background-color var(--transition-fast), box-shadow var(--transition-fast);
-}
-
-.skill-tile:hover {
-  transform: translateY(-2px);
-  border-color: var(--color-blue);
   background-color: var(--color-white);
-  box-shadow: 0 4px 12px rgba(16, 45, 80, 0.06);
+  border: 1px solid transparent;
+  box-shadow: 0 6px 24px rgba(16, 45, 80, 0.06);
+  text-align: center;
+  transition: transform 250ms ease, box-shadow 250ms ease, border-color 250ms ease;
 }
 
-.skill-tile small {
-  display: block;
-  margin-top: 0.2rem;
-  font-size: 0.74rem;
+.skill-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--border-subtle);
+  box-shadow: 0 12px 28px rgba(16, 45, 80, 0.1);
+}
+
+.skill-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 64px;
+  height: 64px;
+}
+
+.skill-icon img {
+  width: 56px;
+  height: 56px;
+  object-fit: contain;
+}
+
+/* Generic line icons sit on a soft tile so they match the brand logos in weight */
+.skill-icon--glyph {
+  border-radius: 16px;
+  background-color: var(--color-light-blue);
+}
+
+.skill-icon--glyph img {
+  width: 34px;
+  height: 34px;
+}
+
+.skill-name {
+  font-size: 0.95rem;
   font-weight: 500;
-  color: var(--color-muted);
+  color: var(--color-text);
+  line-height: 1.3;
+}
+
+/* Cards rise in one after another when a tab or the section opens */
+.skills-panel.is-animating .skill-card {
+  animation: skill-in 520ms cubic-bezier(0.22, 1, 0.36, 1) both;
+  animation-delay: calc(var(--i, 0) * 60ms);
+}
+
+@keyframes skill-in {
+  from {
+    opacity: 0;
+    transform: translateY(16px) scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
 }
 
 /* Mentorship Output Box Inside Certificate Card */
@@ -1676,4 +1789,564 @@
   color: var(--color-muted);
   line-height: 1.48;
   margin-bottom: 0.55rem;
+}
+
+/* ==========================================================================
+   Projects & Technical Work: minimal cards
+   One cover, one meta line, title, one sentence, tags, one action.
+   The title link stretches over the whole card; the GitHub icon sits above it.
+   ========================================================================== */
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 1.25rem;
+}
+
+.project-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  background-color: var(--color-white);
+  border: 1px solid var(--border-subtle);
+  border-radius: 12px;
+  overflow: hidden;
+  transition: transform 200ms ease, box-shadow 200ms ease, border-color 200ms ease;
+}
+
+.project-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--border-strong);
+  box-shadow: 0 10px 24px rgba(16, 45, 80, 0.08);
+}
+
+.project-cover {
+  aspect-ratio: 400 / 220;
+  overflow: hidden;
+  background-color: var(--color-navy);
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+/* Photos and drawn banners share one frame: same ratio, cropped to fill */
+.project-cover img,
+.project-cover svg {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 400ms ease;
+}
+
+.project-cover--photo img {
+  object-position: center 30%;
+}
+
+/* Per-photo crop so the key part of each image stays in frame */
+.project-cover img[src*="vcsp-team-geovator"] {
+  object-position: center 8%;
+}
+
+.project-cover img[src*="fmtm-hackathon"] {
+  object-position: center 4%;
+}
+
+.project-card:hover .project-cover img,
+.project-card:hover .project-cover svg {
+  transform: scale(1.04);
+}
+
+.project-body {
+  flex: 1;
+  padding: 1.1rem 1.2rem 0;
+}
+
+.project-meta {
+  margin: 0 0 0.45rem;
+  font-size: 0.76rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--color-muted);
+  line-height: 1.45;
+}
+
+.project-title {
+  font-size: 1.05rem;
+  line-height: 1.35;
+  margin-bottom: 0.45rem;
+}
+
+.project-link {
+  color: var(--color-navy);
+}
+
+.project-link::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+}
+
+.project-card:hover .project-link {
+  color: var(--color-blue);
+}
+
+.project-desc {
+  margin: 0 0 0.6rem;
+  font-size: 0.88rem;
+  line-height: 1.6;
+  color: var(--color-text);
+}
+
+.project-tags {
+  margin: 0;
+  font-size: 0.8rem;
+  color: var(--color-muted);
+}
+
+.project-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  min-height: 34px;
+  padding: 1rem 1.2rem 1.1rem;
+}
+
+.project-more {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--color-blue);
+  transition: transform 200ms ease;
+}
+
+.project-card:hover .project-more {
+  transform: translateX(3px);
+}
+
+/* GitHub icon: same look as the experience card, kept clickable above the card link */
+.project-github {
+  position: relative;
+  z-index: 2;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 34px;
+  height: 34px;
+  border-radius: 8px;
+  border: 1px solid var(--border-subtle);
+  background-color: var(--color-offwhite);
+  color: var(--color-navy);
+  transition: color var(--transition-fast), border-color var(--transition-fast), background-color var(--transition-fast);
+}
+
+.project-github svg {
+  width: 18px;
+  height: 18px;
+}
+
+.project-github:hover,
+.project-github:focus-visible {
+  color: var(--color-blue);
+  border-color: var(--color-blue);
+  background-color: var(--color-white);
+}
+
+/* Keyboard focus: ring the whole card instead of the title text */
+@supports selector(:has(a)) {
+  .project-link:focus-visible {
+    outline: none;
+  }
+
+  .project-card:has(.project-link:focus-visible) {
+    outline: 2px solid var(--color-blue);
+    outline-offset: 3px;
+  }
+}
+
+/* Filters shown as text tabs (same pattern as the Skills tabs) */
+.filter-bar--tabs {
+  gap: 0.35rem 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.filter-bar--tabs .filter-btn,
+.filter-bar--tabs .filter-btn:hover,
+.filter-bar--tabs .filter-btn.is-active {
+  position: relative;
+  padding: 0.45rem 0;
+  border: 0;
+  border-radius: 0;
+  background: none;
+}
+
+.filter-bar--tabs .filter-btn {
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--color-text);
+}
+
+.filter-bar--tabs .filter-btn::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 2px;
+  border-radius: 2px;
+  background-color: var(--color-blue);
+  transform: scaleX(0);
+  transition: transform 250ms ease;
+}
+
+.filter-bar--tabs .filter-btn:hover,
+.filter-bar--tabs .filter-btn.is-active {
+  color: var(--color-blue);
+}
+
+.filter-bar--tabs .filter-btn.is-active::after {
+  transform: scaleX(1);
+}
+
+/* Publications reuse the project card; map figures are shown whole on white */
+.pub-cover--figure {
+  background-color: var(--color-white);
+}
+
+.pub-cover--figure img {
+  object-fit: contain;
+  padding: 0.5rem;
+}
+
+.pub-card .pub-authors {
+  margin-bottom: 0.5rem;
+}
+
+/* Conference cards reuse the project card; role line sits under the title */
+.event-role {
+  margin: 0 0 0.5rem;
+  font-size: 0.84rem;
+  font-weight: 500;
+  line-height: 1.45;
+  color: var(--color-navy);
+}
+
+/* Workshop cards reuse the project card; the whole card opens the certificate viewer */
+.project-card.gallery-card:hover .project-title {
+  color: var(--color-blue);
+}
+
+.project-card.gallery-card:focus-visible {
+  outline: 2px solid var(--color-blue);
+  outline-offset: 3px;
+}
+
+/* OpenStreetMap banner: plain title and a quiet outlined link, like the card icon buttons */
+.osm-profile-title {
+  font-size: 1.05rem;
+  line-height: 1.35;
+  color: var(--color-navy);
+  margin-bottom: 0.15rem;
+}
+
+.osm-profile-text {
+  margin: 0;
+  font-size: 0.88rem;
+  line-height: 1.55;
+  color: var(--color-muted);
+}
+
+.osm-profile-link {
+  display: inline-flex;
+  align-items: center;
+  flex-shrink: 0;
+  padding: 0.45rem 0.9rem;
+  border: 1px solid var(--border-subtle);
+  border-radius: 8px;
+  background-color: var(--color-offwhite);
+  color: var(--color-navy);
+  font-size: 0.85rem;
+  font-weight: 600;
+  transition: color var(--transition-fast), border-color var(--transition-fast), background-color var(--transition-fast);
+}
+
+.osm-profile-link:hover,
+.osm-profile-link:focus-visible {
+  color: var(--color-blue);
+  border-color: var(--color-blue);
+  background-color: var(--color-white);
+}
+
+/* Certificate cards: the original-file link underlines on hover */
+.project-actions a.project-more:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+/* Awards reuse the project card; the VCSP slider sits in the same cover frame */
+.awards-group {
+  margin: 1.35rem 0 2rem;
+}
+
+.project-card .project-slider {
+  margin: 0;
+  aspect-ratio: 400 / 220;
+  border-radius: 0;
+  border-bottom: 1px solid var(--border-subtle);
+  background-color: var(--color-white);
+}
+
+.project-slider .slider-slide.gallery-card:hover {
+  transform: none;
+}
+
+/* Two wider cards per row (Hackathon Achievements) */
+.project-grid--2 {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+@media (max-width: 680px) {
+  .project-grid--2 {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Contact: plain email line and a 2x2 list of labelled profile links */
+.contact-email {
+  margin: 0;
+  font-size: 0.92rem;
+}
+
+.contact-channel-body {
+  flex: 1;
+  min-width: 0;
+}
+
+.profile-list {
+  list-style: none;
+  margin: 0.35rem 0 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.5rem;
+}
+
+.profile-link {
+  --brand: var(--color-navy);
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  padding: 0.5rem 0.75rem;
+  border: 1px solid var(--border-subtle);
+  border-radius: 8px;
+  background-color: var(--color-offwhite);
+  color: var(--color-navy);
+  font-size: 0.86rem;
+  font-weight: 600;
+  transition: color var(--transition-fast), border-color var(--transition-fast), background-color var(--transition-fast);
+}
+
+.profile-link svg {
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+  color: var(--brand);
+}
+
+.profile-link:hover,
+.profile-link:focus-visible {
+  color: var(--color-blue);
+  border-color: var(--color-blue);
+  background-color: var(--color-white);
+}
+
+.profile-link--linkedin { --brand: #0A66C2; }
+.profile-link--github { --brand: #181717; }
+.profile-link--scholar { --brand: #4285F4; }
+.profile-link--website { --brand: var(--color-blue); }
+
+@media (max-width: 480px) {
+  .profile-list {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Contact: one card, email on top, profiles below */
+.contact-card {
+  padding: 0;
+}
+
+.contact-row {
+  padding: 1.15rem 1.25rem;
+}
+
+.contact-row + .contact-row {
+  border-top: 1px solid var(--border-subtle);
+}
+
+.contact-label {
+  margin: 0 0 0.6rem;
+  font-family: var(--font-sans);
+  font-size: 0.76rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--color-muted);
+}
+
+.contact-card .profile-link--email {
+  display: inline-flex;
+  --brand: var(--color-blue);
+}
+
+.contact-card .profile-list {
+  margin: 0;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+@media (max-width: 960px) {
+  .contact-card .profile-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 480px) {
+  .contact-card .profile-list {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Case-study detail pages: header, one row of links, then plain text blocks */
+.detail-head .project-meta {
+  margin-bottom: 0.5rem;
+}
+
+.detail-head .lead {
+  margin-bottom: 0.75rem;
+}
+
+.detail-head .event-role {
+  margin-bottom: 1.1rem;
+}
+
+.detail-head .event-role:last-child {
+  margin-bottom: 0;
+}
+
+.detail-links {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.detail-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem 0.85rem;
+  border: 1px solid var(--border-subtle);
+  border-radius: 8px;
+  background-color: var(--color-offwhite);
+  color: var(--color-navy);
+  font-size: 0.86rem;
+  font-weight: 600;
+  transition: color var(--transition-fast), border-color var(--transition-fast), background-color var(--transition-fast);
+}
+
+.detail-link svg {
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+}
+
+.detail-link:hover,
+.detail-link:focus-visible {
+  color: var(--color-blue);
+  border-color: var(--color-blue);
+  background-color: var(--color-white);
+}
+
+.detail-body .photo-slider--standalone {
+  margin-bottom: 1.75rem;
+  border-radius: 12px;
+  aspect-ratio: 2 / 1;
+}
+
+.detail-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.5rem 2.5rem;
+}
+
+.detail-heading {
+  margin: 0 0 0.5rem;
+  font-size: 1.05rem;
+  line-height: 1.35;
+  color: var(--color-navy);
+}
+
+main .detail-block p {
+  margin: 0 0 0.6rem;
+  text-align: left;
+  font-size: 0.92rem;
+  line-height: 1.65;
+}
+
+@media (max-width: 680px) {
+  .detail-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .detail-body .photo-slider--standalone {
+    aspect-ratio: 16 / 10;
+  }
+}
+
+.detail-list {
+  margin: 0;
+  padding-left: 1.1rem;
+  font-size: 0.92rem;
+  line-height: 1.65;
+}
+
+.detail-list li + li {
+  margin-top: 0.35rem;
+}
+
+/* Single image on a detail page: same frame as the slider, opens the viewer */
+.detail-media {
+  margin-bottom: 1.75rem;
+  aspect-ratio: 2 / 1;
+  border: 1px solid var(--border-subtle);
+  border-radius: 12px;
+  overflow: hidden;
+  background-color: var(--color-white);
+  cursor: pointer;
+}
+
+.detail-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  padding: 0.5rem;
+}
+
+.detail-media.gallery-card:hover {
+  transform: none;
+  box-shadow: none;
+}
+
+.detail-media:focus-visible {
+  outline: 2px solid var(--color-blue);
+  outline-offset: 3px;
+}
+
+@media (max-width: 680px) {
+  .detail-media {
+    aspect-ratio: 4 / 3;
+  }
 }

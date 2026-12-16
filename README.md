@@ -28,25 +28,24 @@ Static, responsive academic ePortfolio for **Rabina Poudyal** (Geomatics Enginee
 
 ```text
 /
-├── index.html                  # Home: Intro, Salzburg Location, Dual Education, Mobility Map, Download CV, Skills
-├── contact.html                # Email (mailto: & copy), LinkedIn, GitHub, Google Scholar, Message Form
+├── index.html                  # Single page: Home, CDE Journey, Previous Work, Research, Engagements,
+│                               #   Certificates, Awards, Skills (tabbed icons), Contact — header links use #anchors
+├── contact.html                # Redirect to index.html#contact
 ├── cde-journey/
-│   ├── index.html              # Two-Year Mobility Timeline, CDE GeoData Science, Semester Stages, Bottom Logos, Placements
+│   ├── index.html              # Redirect to index.html#cde-journey
 │   ├── semester-1.html         # Semester 1 Coursework & Reflection Template
 │   └── thesis.html             # Future Master's Thesis Placeholder
 ├── previous-work/
-│   ├── index.html              # KMC, Genesis, KLL, KU Foundation & Filterable Projects
+│   ├── index.html              # Redirect to index.html#previous-work
 │   ├── geoclimate.html         # GeoClimate / VCSP Hackathon 2025 Case Study
 │   ├── flood-landslide-unet.html
 │   ├── rusle-kavrepalanchowk.html
 │   └── dumpsite-mcda-palpa.html
-├── research/index.html         # Research Interests & 3-Column Visual Publication Cards (Authors, Maps, Tags, DOI/Scholar)
-├── engagements/index.html      # Interactive Conference & Summer School Gallery (Lightbox)
-├── certificates/index.html     # 11 Filterable Verified Certificates from PROT Folder (Lightbox + Original PDFs)
-├── awards/index.html           # Visual Awards & Recognition Cards
-├── skills/index.html           # Grouped Technical & Language Skills (no percentage bars)
+├── research/, engagements/,    # Redirects to the matching #section of index.html
+│   certificates/, awards/, skills/
 ├── css/                        # tokens.css, style.css, components.css, responsive.css
-├── js/                         # navigation.js, projects.js, content.js, main.js
+├── js/                         # navigation.js (header menu), interactions.js (skills tabs, section reveal), projects.js, content.js, main.js
+├── assets/images/skills/icons/ # Skill icons: Devicon & Simple Icons (brand logos), Tabler Icons (generic), official JOSM, pgAdmin & GeoServer logos
 └── data/                       # projects.json, publications.json, engagements.json, awards.json
 ```
 
@@ -71,7 +70,7 @@ Static, responsive academic ePortfolio for **Rabina Poudyal** (Geomatics Enginee
 - [ ] **2. Descriptive Text:** Every uploaded artifact includes a caption explaining its importance with **title, author, and date**.
 - [ ] **3. Reflective Commentary:** Reflections clearly show growth, competencies, accomplishments, **short- and long-term learning goals**, and **constructive critique / practical alternatives**.
 - [ ] **4. Citations:** All external images, media, and text include properly formatted citations.
-- [x] **5. Navigation:** Intuitive slim sidebar + mobile drawer; all internal pages and external links verified.
+- [x] **5. Navigation:** Single page with a sticky header menu (#anchor links, collapsible on mobile); detail pages share the same header.
 - [x] **6. Usability & Accessibility (Text Elements, Layout, Color):** Clear typographic hierarchy, consistent whitespace, readable contrast, and `alt` text on all images.
 - [x] **7. Writing Conventions:** British/international English checked across all static pages (re-check whenever you add new text).
 - [ ] **8. Multimedia Elements (Optional):** Add project screenshots, concept maps, or conference photos with descriptive `alt` text.

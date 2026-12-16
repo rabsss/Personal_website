@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>GeoTrace â€” Open-Source Android GPS Logger | Rabina Poudyal</title>
+  <title>GeoTrace — Open-Source Android GPS Logger | Rabina Poudyal</title>
   <meta name="description" content="GeoTrace open-source Android GPS logging application built with LambdaNative and supported by the NLnet Foundation.">
   <link rel="canonical" href="https://rabinapoudyal.com.np/previous-work/geotrace.html">
   <meta property="og:image" content="https://rabinapoudyal.com.np/assets/images/profile-portrait.jpg">
@@ -14,7 +14,7 @@
   <link rel="apple-touch-icon" sizes="180x180" href="../assets/images/apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Newsreader:opsz,wght@6..72,500;6..72,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..700&family=Figtree:wght@400..700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../css/tokens.css">
   <link rel="stylesheet" href="../css/style.css">
   <link rel="stylesheet" href="../css/components.css">
@@ -22,75 +22,69 @@
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to main content</a>
-  <header class="mobile-bar">
-    <a class="mobile-brand" href="../index.html">Rabina Poudyal</a>
-    <button class="menu-btn" type="button" data-menu-toggle aria-controls="sidebar-nav" aria-expanded="false">Menu</button>
-  </header>
-  <div class="sidebar-backdrop" data-sidebar-backdrop></div>
-
-  <div class="site-shell">
-    <aside class="sidebar" id="sidebar-nav" data-sidebar aria-label="Primary navigation">
-      <div class="sidebar-profile">
-        <img class="sidebar-avatar" src="../assets/images/profile-portrait.jpg" alt="Portrait of Rabina Poudyal">
-        <div class="sidebar-name">Rabina Poudyal</div>
-        <div class="sidebar-role">Geomatics Engineer | Geodata Science Master's Student</div>
-      </div>
-      <nav class="sidebar-nav">
+  <header class="site-header" data-site-header>
+    <div class="header-inner">
+      <a class="site-brand" href="../index.html#home" aria-label="Rabina Poudyal, back to top">Rabina</a>
+      <button class="nav-toggle" type="button" data-nav-toggle aria-controls="site-nav" aria-expanded="false">
+        <span class="nav-toggle-bars" aria-hidden="true"></span>
+        <span class="visually-hidden">Menu</span>
+      </button>
+      <nav class="site-nav" id="site-nav" data-site-nav aria-label="Primary">
         <ul class="nav-list">
-          <li><a class="nav-link" href="../index.html">Home</a></li>
-          <li><a class="nav-link" href="../cde-journey/index.html">CDE Journey</a></li>
-          <li><a class="nav-link is-active" href="index.html">Previous Work</a></li>
-          <li><a class="nav-link" href="../research/index.html">Research &amp; Publications</a></li>
-          <li><a class="nav-link" href="../engagements/index.html">Conferences &amp; Engagements</a></li>
-          <li><a class="nav-link" href="../certificates/index.html">Certificates</a></li>
-          <li><a class="nav-link" href="../awards/index.html">Awards &amp; Recognition</a></li>
-          <li><a class="nav-link" href="../skills/index.html">Skills</a></li>
-          <li><a class="nav-link" href="../contact.html">Contact</a></li>
+          <li><a class="nav-link" href="../index.html#home">Home</a></li>
+          <li><a class="nav-link" href="../index.html#cde-journey">CDE Journey</a></li>
+          <li><a class="nav-link is-active" href="../index.html#previous-work" aria-current="true">Previous Work</a></li>
+          <li><a class="nav-link" href="../index.html#research">Research</a></li>
+          <li><a class="nav-link" href="../index.html#engagements">Engagements</a></li>
+          <li><a class="nav-link" href="../index.html#certificates">Certificates</a></li>
+          <li><a class="nav-link" href="../index.html#awards">Awards</a></li>
+          <li><a class="nav-link" href="../index.html#skills">Skills</a></li>
+          <li><a class="nav-link" href="../index.html#contact">Contact</a></li>
         </ul>
       </nav>
-      <div class="sidebar-foot">Copernicus Master in Digital Earth</div>
-    </aside>
+    </div>
+  </header>
 
-    <div class="main-wrap">
-      <main class="page-container" id="main-content">
-        <section class="section">
-          <div class="breadcrumb"><a href="index.html">Previous Work</a> / <span>GeoTrace</span></div>
-          <div class="badge-row">
-            <span class="badge badge--blue">Open Source &bull; MIT License</span>
-            <span class="badge">LambdaNative (Scheme)</span>
-            <span class="badge badge--amber">Supported by NLnet Foundation</span>
-          </div>
+      <main class="page-container page-container--detail" id="main-content" tabindex="-1">
+        <section class="section detail-head">
+          <nav class="breadcrumb" aria-label="Breadcrumb"><a href="../index.html#previous-work">Previous Work</a> / <span aria-current="page">GeoTrace</span></nav>
+          <p class="project-meta">Open Source &middot; MIT License &middot; LambdaNative (Scheme)</p>
           <h1 class="page-title">GeoTrace &mdash; Open-Source Android GPS Logger</h1>
           <p class="lead">Open-source geospatial Android application built with LambdaNative for continuous real-time GPS logging, supported by the NLnet Foundation.</p>
-          <div class="btn-row">
-            <a class="btn btn-primary btn-sm" href="https://github.com/rabsss/GeoTrace" target="_blank" rel="noopener">GitHub Repository &nearr;</a>
-            <a class="btn btn-outline btn-sm" href="https://nlnet.nl/" target="_blank" rel="noopener">NLnet Foundation &nearr;</a>
-            <a class="btn btn-outline btn-sm" href="index.html#projects-technical-work">&larr; All Projects</a>
-          </div>
+          <p class="event-role">Supported by NLnet Foundation</p>
+          <ul class="detail-links">
+            <li><a class="detail-link" href="https://github.com/rabsss/GeoTrace" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"/></svg><span>GitHub Repository</span><span class="visually-hidden"> (opens in a new tab)</span></a></li>
+            <li><a class="detail-link" href="https://nlnet.nl/" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg><span>NLnet Foundation</span><span class="visually-hidden"> (opens in a new tab)</span></a></li>
+          </ul>
         </section>
 
-        <section class="section">
-          <div class="grid-2">
-            <div class="card">
-              <h2 class="card-title">Core Capabilities</h2>
-              <ul class="clean-list">
+        <section class="section detail-body">
+          <div class="detail-grid">
+            <div class="detail-block">
+              <h2 class="detail-heading">Core Capabilities</h2>
+              <ul class="detail-list">
                 <li>Real-time GPS location logging on Android devices built with LambdaNative.</li>
                 <li>Latitude and longitude coordinate capture with timestamped entries for each location fix.</li>
-                <li>Local structured storage (<code>gps_log.csv</code>) for offline reliability.</li>
+                <li>Local structured storage for offline reliability.</li>
                 <li>Export and external GIS or Google Earth trajectory visualisation.</li>
               </ul>
             </div>
-            <div class="card">
-              <h2 class="card-title">Architecture &amp; Support</h2>
-              <p class="card-body">Implemented in Scheme (<code>gps.scm</code> and <code>main.scm</code>) using the cross-platform LambdaNative framework under the MIT license.</p>
-              <p class="card-body">GeoTrace is an open-source geospatial project supported by the <a class="text-link" href="https://nlnet.nl/" target="_blank" rel="noopener">NLnet Foundation &nearr;</a>.</p>
+            <div class="detail-block">
+              <h2 class="detail-heading">Architecture &amp; Support</h2>
+              <p>Implemented in Scheme using the cross-platform LambdaNative framework under the MIT license.</p>
+              <p>GeoTrace is an open-source geospatial project supported by the NLnet Foundation.</p>
             </div>
           </div>
         </section>
       </main>
-      <footer class="site-footer"><div class="footer-inner"><span>&copy; 2026 Rabina Poudyal &bull; Personal Academic ePortfolio</span><div class="footer-links"><a href="index.html">Back to Previous Work</a></div></div></footer>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p class="footer-name">Rabina Poudyal</p>
+      <p class="footer-text">Geomatics Engineer &middot; Copernicus Master in Digital Earth (GeoData Science)</p>
+      <p class="footer-copy">&copy; 2026 Rabina Poudyal. Personal Academic ePortfolio.</p>
     </div>
-  </div>
+  </footer>
   <script src="../js/navigation.js"></script>
   <script src="../js/projects.js"></script>
   <script src="../js/content.js"></script>
