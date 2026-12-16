@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Semester 1 Ã¢â‚¬â€ CDE Journey | Rabina Poudyal</title>
+  <title>Semester 1 — CDE Journey | Rabina Poudyal</title>
   <meta name="description" content="Semester 1 coursework and reflection space for Rabina Poudyal in the Copernicus Master in Digital Earth (Salzburg, Austria).">
   <link rel="canonical" href="https://rabinapoudyal.com.np/cde-journey/semester-1.html">
   <meta property="og:image" content="https://rabinapoudyal.com.np/assets/images/profile-portrait.jpg">
@@ -14,7 +14,7 @@
   <link rel="apple-touch-icon" sizes="180x180" href="../assets/images/apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Newsreader:opsz,wght@6..72,500;6..72,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..700&family=Figtree:wght@400..700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../css/tokens.css">
   <link rel="stylesheet" href="../css/style.css">
   <link rel="stylesheet" href="../css/components.css">
@@ -23,50 +23,32 @@
 <body>
   <a class="skip-link" href="#main-content">Skip to main content</a>
 
-  <header class="mobile-bar">
-    <a class="mobile-brand" href="../index.html">Rabina Poudyal</a>
-    <button class="menu-btn" type="button" data-menu-toggle aria-controls="sidebar-nav" aria-expanded="false">Menu</button>
-  </header>
-
-  <div class="sidebar-backdrop" data-sidebar-backdrop></div>
-
-  <div class="site-shell">
-    <aside class="sidebar" id="sidebar-nav" data-sidebar aria-label="Primary navigation">
-      <div class="sidebar-profile">
-        <img class="sidebar-avatar" src="../assets/images/profile-portrait.jpg" alt="Portrait of Rabina Poudyal">
-        <div class="sidebar-name">Rabina Poudyal</div>
-        <div class="sidebar-role">Geomatics Engineer | Geodata Science Master's Student</div>
-      </div>
-
-      <nav class="sidebar-nav">
+  <header class="site-header" data-site-header>
+    <div class="header-inner">
+      <a class="site-brand" href="../index.html#home" aria-label="Rabina Poudyal, back to top">Rabina</a>
+      <button class="nav-toggle" type="button" data-nav-toggle aria-controls="site-nav" aria-expanded="false">
+        <span class="nav-toggle-bars" aria-hidden="true"></span>
+        <span class="visually-hidden">Menu</span>
+      </button>
+      <nav class="site-nav" id="site-nav" data-site-nav aria-label="Primary">
         <ul class="nav-list">
-          <li><a class="nav-link" href="../index.html">Home</a></li>
-          <li>
-            <a class="nav-link" href="index.html">CDE Journey</a>
-            <ul class="nav-sublist">
-              <li><a class="nav-sublink is-active" href="semester-1.html" aria-current="page">Semester 1</a></li>
-              <li><a class="nav-sublink" href="thesis.html">Master's Thesis</a></li>
-            </ul>
-          </li>
-          <li><a class="nav-link" href="../previous-work/index.html">Previous Work</a></li>
-          <li><a class="nav-link" href="../research/index.html">Research &amp; Publications</a></li>
-          <li><a class="nav-link" href="../engagements/index.html">Conferences &amp; Engagements</a></li>
-          <li><a class="nav-link" href="../certificates/index.html">Certificates</a></li>
-          <li><a class="nav-link" href="../awards/index.html">Awards &amp; Recognition</a></li>
-          <li><a class="nav-link" href="../skills/index.html">Skills</a></li>
-          <li><a class="nav-link" href="../contact.html">Contact</a></li>
+          <li><a class="nav-link" href="../index.html#home">Home</a></li>
+          <li><a class="nav-link is-active" href="../index.html#cde-journey" aria-current="true">CDE Journey</a></li>
+          <li><a class="nav-link" href="../index.html#previous-work">Previous Work</a></li>
+          <li><a class="nav-link" href="../index.html#research">Research</a></li>
+          <li><a class="nav-link" href="../index.html#engagements">Engagements</a></li>
+          <li><a class="nav-link" href="../index.html#certificates">Certificates</a></li>
+          <li><a class="nav-link" href="../index.html#awards">Awards</a></li>
+          <li><a class="nav-link" href="../index.html#skills">Skills</a></li>
+          <li><a class="nav-link" href="../index.html#contact">Contact</a></li>
         </ul>
       </nav>
+    </div>
+  </header>
 
-      <div class="sidebar-foot">
-        Copernicus Master in Digital Earth
-      </div>
-    </aside>
-
-    <div class="main-wrap">
-      <main class="page-container" id="main-content">
+      <main class="page-container page-container--detail" id="main-content" tabindex="-1">
         <section class="section">
-          <div class="breadcrumb"><a href="index.html">CDE Journey</a> / <span>Semester 1</span></div>
+          <div class="breadcrumb"><a href="../index.html#cde-journey">CDE Journey</a> / <span>Semester 1</span></div>
           <div class="semester-tabs" role="navigation" aria-label="CDE Semesters">
             <a class="semester-tab is-active" href="semester-1.html" aria-current="page">Semester 1</a>
             <a class="semester-tab" href="semester-2.html">Semester 2</a>
@@ -121,18 +103,13 @@
         </section>
       </main>
 
-      <footer class="site-footer">
-        <div class="footer-inner">
-          <span>&copy; 2026 Rabina Poudyal &bull; Personal Academic ePortfolio</span>
-          <div class="footer-links">
-            <a href="index.html">CDE Journey</a>
-            <a href="thesis.html">Master's Thesis</a>
-            <a href="../index.html">Home</a>
-          </div>
-        </div>
-      </footer>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p class="footer-name">Rabina Poudyal</p>
+      <p class="footer-text">Geomatics Engineer &middot; Copernicus Master in Digital Earth (GeoData Science)</p>
+      <p class="footer-copy">&copy; 2026 Rabina Poudyal. Personal Academic ePortfolio.</p>
     </div>
-  </div>
+  </footer>
 
   <script src="../js/navigation.js"></script>
   <script src="../js/projects.js"></script>

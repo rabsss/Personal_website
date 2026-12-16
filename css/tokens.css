@@ -16,12 +16,14 @@
   --border-subtle: #E6ECF2;
   --border-strong: #CBD5E1;
 
-  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-  --font-serif: "Newsreader", Georgia, "Times New Roman", serif;
-  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  /* Two clean typefaces: Figtree for text, Bricolage Grotesque for the header and headings */
+  --font-sans: "Figtree", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-heading: "Bricolage Grotesque", var(--font-sans);
+  --font-serif: var(--font-heading);  /* legacy alias: page and section titles */
+  --font-mono: var(--font-sans);      /* legacy alias: small labels and dates */
 
-  --sidebar-width: 248px;
-  --content-max: 940px;
+  --header-height: 68px;
+  --content-max: 1040px;
   --radius-sm: 6px;
   --radius-md: 8px;
 
