@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Semester 1 — CDE Journey | Rabina Poudyal</title>
-  <meta name="description" content="Semester 1 coursework and reflection space for Rabina Poudyal in the Copernicus Master in Digital Earth (Salzburg, Austria).">
+  <meta name="description" content="Semester 1 academic assignments and projects for Rabina Poudyal in the Copernicus Master in Digital Earth (Salzburg, Austria).">
   <link rel="canonical" href="https://rabinapoudyal.com.np/cde-journey/semester-1.html">
   <meta property="og:image" content="https://rabinapoudyal.com.np/assets/images/profile-portrait.jpg">
   <meta property="og:image:alt" content="Portrait of Rabina Poudyal">
@@ -46,7 +46,7 @@
     </div>
   </header>
 
-      <main class="page-container page-container--detail" id="main-content" tabindex="-1">
+      <main class="page-container" id="main-content" tabindex="-1">
         <section class="section">
           <div class="breadcrumb"><a href="../index.html#cde-journey">CDE Journey</a> / <span>Semester 1</span></div>
           <div class="semester-tabs" role="navigation" aria-label="CDE Semesters">
@@ -58,27 +58,156 @@
           <span class="eyebrow">Paris-Lodron University of Salzburg, Austria &bull; Sept 2026 &ndash; Current</span>
           <h1 class="page-title">Semester 1</h1>
           <p class="lead">
-            Currently in the first year of the Copernicus Master in Digital Earth programme. Semester 1 details and projects will be added progressively as I continue through the programme.
+            First-year academic projects completed during Semester 1 of the Copernicus Master in Digital Earth programme (GeoData Science track). Remaining Semester 1 and programme content will be updated progressively.
           </p>
-
-          <div class="callout">
-            <strong>Content to be updated.</strong> Semester 1 projects and coursework details will be added here progressively.
-          </div>
         </section>
 
-        <section class="section">
-          <h2 class="section-title">Semester 1 Projects &amp; Updates</h2>
-          <article class="timeline-item" style="margin-top: 1.25rem;">
-            <div class="badge-row">
-              <span class="badge badge--pending">Content to be updated.</span>
-              <span class="badge">Semester 1</span>
-            </div>
-            <div class="timeline-head">
-              <h3 class="card-title">Semester 1 Coursework &amp; Projects</h3>
-              <span class="timeline-date">Paris-Lodron University of Salzburg</span>
-            </div>
-            <p class="card-body" style="color: var(--color-muted); margin-top: 0.5rem;">Content to be updated.</p>
-          </article>
+        <section class="section" id="semester-1-projects">
+          <h2 class="subsection-title">Academic Projects</h2>
+
+          <div class="project-grid">
+            <!-- Assignment 1: Image Segmentation -->
+            <article class="project-card">
+              <div class="photo-slider project-slider" data-slider data-slider-interval="4000" aria-label="Image Segmentation outputs slider">
+                <div class="slider-viewport">
+                  <div class="slider-track" data-slider-track>
+                    <div class="slider-slide slider-slide--contain gallery-card" data-slider-slide tabindex="0"
+                      data-lightbox-title="Image Segmentation: ArcGISPro VS eCognition — ArcGIS Pro"
+                      data-lightbox-meta="Advanced Remote Sensing"
+                      data-lightbox-desc="Figure 1: Segment Mean Shift result in ArcGIS Pro using 3 Sentinel-2 RGB bands (spectral detail 16, spatial detail 17, minimum segment size 20)."
+                      data-lightbox-img="../assets/images/cde-semester-1/ars1-segmentation-p1-1.png"
+                      data-lightbox-alt="Figure 1: Segment Mean Shift result in ArcGIS Pro"
+                      data-lightbox-page="semester-1-image-segmentation.html"
+                      data-lightbox-page-label="View Project">
+                      <img src="../assets/images/cde-semester-1/ars1-segmentation-p1-1.png" alt="Figure 1: Segment Mean Shift result in ArcGIS Pro" loading="lazy" decoding="async">
+                    </div>
+                    <div class="slider-slide slider-slide--contain gallery-card" data-slider-slide tabindex="0"
+                      data-lightbox-title="Image Segmentation: ArcGISPro VS eCognition — eCognition (MRS)"
+                      data-lightbox-meta="Advanced Remote Sensing"
+                      data-lightbox-desc="Figure 2: Multiresolution segmentation (MRS) result in eCognition using 10 Sentinel-2 bands (scale 500, shape 0.2, compactness 0.5)."
+                      data-lightbox-img="../assets/images/cde-semester-1/ars1-segmentation-p1-2.jpeg"
+                      data-lightbox-alt="Figure 2: Multiresolution segmentation (MRS) result in eCognition"
+                      data-lightbox-page="semester-1-image-segmentation.html"
+                      data-lightbox-page-label="View Project">
+                      <img src="../assets/images/cde-semester-1/ars1-segmentation-p1-2.jpeg" alt="Figure 2: Multiresolution segmentation (MRS) result in eCognition" loading="lazy" decoding="async">
+                    </div>
+                  </div>
+                </div>
+                <button class="slider-nav slider-nav--prev" type="button" data-slider-prev aria-label="Previous image">&lsaquo;</button>
+                <button class="slider-nav slider-nav--next" type="button" data-slider-next aria-label="Next image">&rsaquo;</button>
+                <div class="slider-dots">
+                  <button class="slider-dot is-active" type="button" data-slider-dot aria-label="Slide 1" aria-pressed="true"></button>
+                  <button class="slider-dot" type="button" data-slider-dot aria-label="Slide 2" aria-pressed="false"></button>
+                  <span class="slider-counter" data-slider-counter>1 / 2</span>
+                </div>
+              </div>
+              <div class="project-body">
+                <p class="project-meta">Advanced Remote Sensing</p>
+                <h3 class="project-title"><a href="semester-1-image-segmentation.html" style="color: inherit;">Image Segmentation: ArcGISPro VS eCognition</a></h3>
+                <p class="project-desc">Visual comparison of Segment Mean Shift in ArcGIS Pro (RGB) and Multiresolution Segmentation in eCognition (10 bands) on 10 m Sentinel-2 imagery; eCognition produced larger object groupings, neat farmland/forest edges, and nested lake depth segments.</p>
+                <p class="project-tags"><span class="visually-hidden">Tags: </span>ArcGIS Pro &middot; eCognition &middot; Sentinel-2 (10 m)</p>
+              </div>
+              <div class="project-actions">
+                <a class="project-more" href="semester-1-image-segmentation.html">View Project &rarr;</a>
+              </div>
+            </article>
+
+            <!-- Assignment 2: Sentinel-1 SAR Flood Hazard Mapping -->
+            <article class="project-card">
+              <div class="photo-slider project-slider" data-slider data-slider-interval="4000" aria-label="Sentinel-1 SAR Rasuwa flood mapping outputs slider">
+                <div class="slider-viewport">
+                  <div class="slider-track" data-slider-track>
+                    <div class="slider-slide slider-slide--contain gallery-card" data-slider-slide tabindex="0"
+                      data-lightbox-title="Final Map with Layout — Rasuwa Flood Change Mask"
+                      data-lightbox-meta="Advanced Remote Sensing • 2026-12-11"
+                      data-lightbox-desc="QGIS final map layout showing Sentinel-1 IW GRD backscatter change pixels (thresholds VV 0.30, VH 0.33; Copernicus 30 m DEM; EPSG:32645)."
+                      data-lightbox-img="../assets/images/cde-semester-1/ars2-rasuwa-sar-p9-2.png"
+                      data-lightbox-alt="Final QGIS map layout showing Sentinel-1 flood change pixels in Rasuwa, Nepal"
+                      data-lightbox-page="semester-1-rasuwa-sar-flood.html"
+                      data-lightbox-page-label="View Project">
+                      <img src="../assets/images/cde-semester-1/ars2-rasuwa-sar-p9-2.png" alt="Final QGIS map layout showing Sentinel-1 flood change pixels in Rasuwa, Nepal" loading="lazy" decoding="async">
+                    </div>
+                    <div class="slider-slide slider-slide--contain gallery-card" data-slider-slide tabindex="0"
+                      data-lightbox-title="Binary Flood Change Masks (VH & VV)"
+                      data-lightbox-meta="Advanced Remote Sensing"
+                      data-lightbox-desc="Binary change masks (Flood_mask_VH and Flood_mask_VV) generated prior to Range-Doppler terrain correction at 10 m pixel spacing."
+                      data-lightbox-img="../assets/images/cde-semester-1/ars2-rasuwa-sar-p7-1.png"
+                      data-lightbox-alt="Binary Flood_mask_VH and Flood_mask_VV outputs in SNAP 14"
+                      data-lightbox-page="semester-1-rasuwa-sar-flood.html"
+                      data-lightbox-page-label="View Project">
+                      <img src="../assets/images/cde-semester-1/ars2-rasuwa-sar-p7-1.png" alt="Binary Flood_mask_VH and Flood_mask_VV outputs in SNAP 14" loading="lazy" decoding="async">
+                    </div>
+                  </div>
+                </div>
+                <button class="slider-nav slider-nav--prev" type="button" data-slider-prev aria-label="Previous image">&lsaquo;</button>
+                <button class="slider-nav slider-nav--next" type="button" data-slider-next aria-label="Next image">&rsaquo;</button>
+                <div class="slider-dots">
+                  <button class="slider-dot is-active" type="button" data-slider-dot aria-label="Slide 1" aria-pressed="true"></button>
+                  <button class="slider-dot" type="button" data-slider-dot aria-label="Slide 2" aria-pressed="false"></button>
+                  <span class="slider-counter" data-slider-counter>1 / 2</span>
+                </div>
+              </div>
+              <div class="project-body">
+                <p class="project-meta">Advanced Remote Sensing</p>
+                <h3 class="project-title"><a href="semester-1-rasuwa-sar-flood.html" style="color: inherit;">Sentinel-1 SAR for Flood Hazard Mapping: Rasuwa, Nepal (August-September 2026)</a></h3>
+                <p class="project-desc">Pre- and post-flood Sentinel-1 IW GRDH SAR analysis across a 77.6 km Rasuwa corridor in SNAP 14 and QGIS; histogram thresholds (VV 0.30, VH 0.33) generated 10 m terrain-corrected flood change masks.</p>
+                <p class="project-tags"><span class="visually-hidden">Tags: </span>Sentinel-1 SAR &middot; SNAP 14 &middot; QGIS</p>
+              </div>
+              <div class="project-actions">
+                <a class="project-more" href="semester-1-rasuwa-sar-flood.html">View Project &rarr;</a>
+              </div>
+            </article>
+
+            <!-- Assignment 3: Big Earth Data Concepts - Budhi Gandaki -->
+            <article class="project-card">
+              <div class="photo-slider project-slider" data-slider data-slider-interval="4000" aria-label="Budhi Gandaki Sentinel-2 before and after flood slider">
+                <div class="slider-viewport">
+                  <div class="slider-track" data-slider-track>
+                    <div class="slider-slide slider-slide--contain gallery-card" data-slider-slide tabindex="0"
+                      data-lightbox-title="After the Flood — 26 October 2026 (Budhi Gandaki River)"
+                      data-lightbox-meta="Digital Earth: Big Earth Data Concepts"
+                      data-lightbox-desc="Post-flood Sentinel-2 L2A custom script output (26 October 2026) showing widened blue river channel (NDWI > 0.0) between Philim and Sirdibas and brown sediment deposits (NDVI < 0.15)."
+                      data-lightbox-img="../assets/images/cde-semester-1/bigdata4-budhi-gandaki-p2-2.jpeg"
+                      data-lightbox-alt="Sentinel-2 custom script output after the Budhi Gandaki flood on 26 October 2026"
+                      data-lightbox-page="semester-1-budhi-gandaki-big-data.html"
+                      data-lightbox-page-label="View Project">
+                      <img src="../assets/images/cde-semester-1/bigdata4-budhi-gandaki-p2-2.jpeg" alt="Sentinel-2 custom script output after the Budhi Gandaki flood on 26 October 2026" loading="lazy" decoding="async">
+                    </div>
+                    <div class="slider-slide slider-slide--contain gallery-card" data-slider-slide tabindex="0"
+                      data-lightbox-title="Before the Flood — 1 October 2026 (Budhi Gandaki River)"
+                      data-lightbox-meta="Digital Earth: Big Earth Data Concepts"
+                      data-lightbox-desc="Pre-flood Sentinel-2 L2A custom script baseline (1 October 2026) showing river channel and green valley vegetation around Philim, Ghatte Khola, and Sirdibas."
+                      data-lightbox-img="../assets/images/cde-semester-1/bigdata4-budhi-gandaki-p2-1.jpeg"
+                      data-lightbox-alt="Sentinel-2 custom script baseline before the Budhi Gandaki flood on 1 October 2026"
+                      data-lightbox-page="semester-1-budhi-gandaki-big-data.html"
+                      data-lightbox-page-label="View Project">
+                      <img src="../assets/images/cde-semester-1/bigdata4-budhi-gandaki-p2-1.jpeg" alt="Sentinel-2 custom script baseline before the Budhi Gandaki flood on 1 October 2026" loading="lazy" decoding="async">
+                    </div>
+                  </div>
+                </div>
+                <button class="slider-nav slider-nav--prev" type="button" data-slider-prev aria-label="Previous image">&lsaquo;</button>
+                <button class="slider-nav slider-nav--next" type="button" data-slider-next aria-label="Next image">&rsaquo;</button>
+                <div class="slider-dots">
+                  <button class="slider-dot is-active" type="button" data-slider-dot aria-label="Slide 1" aria-pressed="true"></button>
+                  <button class="slider-dot" type="button" data-slider-dot aria-label="Slide 2" aria-pressed="false"></button>
+                  <span class="slider-counter" data-slider-counter>1 / 2</span>
+                </div>
+              </div>
+              <div class="project-body">
+                <p class="project-meta">Digital Earth: Big Earth Data Concepts</p>
+                <h3 class="project-title"><a href="semester-1-budhi-gandaki-big-data.html" style="color: inherit;">A before and after Analysis of the Budhi Gandaki River, Nepal (October 2026)</a></h3>
+                <p class="project-desc">Pre- and post-flood Sentinel-2 L2A NDWI (&gt; 0.0) and NDVI (&lt; 0.15) custom script comparison in Gorkha District, revealing river widening between Philim and Sirdibas, riverbank sediment deposits, and vegetation loss.</p>
+                <p class="project-tags"><span class="visually-hidden">Tags: </span>Sentinel-2 L2A &middot; Copernicus Browser &middot; NDWI &amp; NDVI</p>
+              </div>
+              <div class="project-actions">
+                <a class="project-more" href="semester-1-budhi-gandaki-big-data.html">View Project &rarr;</a>
+              </div>
+            </article>
+          </div>
+
+          <div class="callout" style="margin-top: 2rem;">
+            <strong>Progressive Updates:</strong> Additional Semester 1 modules and remaining semester content will be updated progressively as I continue through the Copernicus Master in Digital Earth programme.
+          </div>
         </section>
       </main>
 
@@ -93,6 +222,8 @@
   <script src="../js/navigation.js"></script>
   <script src="../js/projects.js"></script>
   <script src="../js/content.js"></script>
+  <script src="../js/slider.js"></script>
+  <script src="../js/lightbox.js"></script>
   <script src="../js/main.js"></script>
 </body>
 </html>
